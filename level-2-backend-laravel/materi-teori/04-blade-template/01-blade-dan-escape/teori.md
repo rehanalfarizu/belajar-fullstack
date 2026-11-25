@@ -1,7 +1,7 @@
 # Blade: Menampilkan Data dengan Aman dan Rapi
 
 > Waktu baca: 20 menit. Prasyarat: [route dan controller](../../03-routing-controller/01-route-controller-dan-middleware/teori.md)
-> dan [HTML](../../../../level-1-dasar-web/materi-teori/01-html-fundamental/01-struktur-dokumen-dan-teks/teori.md).
+> dan [HTML](../../../../level-1-dasar-web/kelas-html/bab-03-heading-paragraf-spasi/materi.md).
 
 ## Kenapa ini penting
 

@@ -2,25 +2,28 @@
 
 > Fondasi web: HTML, CSS, JavaScript, aksesibilitas, debugging, dan TypeScript.
 
+> **HTML: hanya satu jalur, [Kelas HTML](kelas-html/README.md).** 15 bab, setiap bab satu folder berisi
+> `materi.md`, `contoh/`, `latihan/` (file soal siap diisi), dan `kunci.md`. Materi HTML lama sudah
+> dipindah ke `_arsip/html-lama/`.
+
 ---
 
 ## 📋 Struktur Folder
 
 ```
 LEVEL-1/
+├── kelas-html/                            → HTML: materi + latihan per bab (mulai di sini)
 ├── materi-teori/                          → Konsep fundamental
-│   ├── 01-html-fundamental/
 │   ├── 02-css-fundamental/
 │   ├── 03-git-github-fundamental/         → materi Git historis (urutan utama ada di Level 0)
 │   ├── 03-javascript-fundamental/
 │   ├── 04-typescript-fundamental/
 │   └── 05-web-quality-performance-security/
 ├── materi-praktikum/                      → Latihan fundamental
-│   ├── 01-latihan-html/                   → 10 soal HTML (punya folder contoh/)
 │   ├── 02-latihan-css/                    → 10 soal CSS
 │   ├── 03-latihan-javascript/             → 10 soal JS
 │   └── 04-latihan-typescript/             → latihan contract dan narrowing (punya folder contoh/)
-├── tutorial/                              → 12 file tutorial (lihat tutorial/README.md)
+├── tutorial/                              → tutorial CSS, JS, DevTools, Git (lihat tutorial/README.md)
 ├── software/                              → Install & setup tools
 │   ├── 02-git-github.md
 │   └── 02-git-install.md
@@ -36,7 +39,7 @@ Panduan install VS Code, Node.js, dan Chrome DevTools ada di
 
 Modul disusun dari markup sampai type safety:
 
-1. **Modul 01 — HTML** (`01-html-fundamental`): Element, semantic HTML, dan form.
+1. **HTML**: lihat [Kelas HTML](kelas-html/README.md).
 2. **Modul 02 — CSS** (`02-css-fundamental`): Selector, box model, flexbox, dan responsive design.
 3. **Modul 03 — JavaScript**: Variable, function, DOM, dan event.
 4. **Modul 04 — TypeScript**: union, generic, narrowing, dan runtime boundary.
@@ -55,18 +58,10 @@ Materi optimasi/security ada di
 
 ## 🏋️ Praktikum
 
-### HTML (01-latihan-html)
+### HTML
 
-1. **Biodata Diri** — Heading, paragraf, dan list dasar.
-2. **Artikel Blog** — Semantic HTML (`<article>`, `<section>`, `<header>`, `<footer>`).
-3. **Tabel Jadwal** — `<table>`, `<thead>`, `<tbody>`, `<tfoot>`, `colspan`, dan `rowspan`.
-4. **Form Pendaftaran** — `<form>`, `<input>`, `<label>`, `<select>`, `<textarea>`, dan `<fieldset>`.
-5. **Halaman Portfolio** — `<img>`, `<iframe>`, `<audio>`, dan multimedia embedding.
-6. **Layout Artikel** — Semantic HTML lengkap: `<main>`, `<aside>`, dan `<nav>`.
-7. **Navigasi & Dropdown** — `<nav>`, anchor links, relative URL, dan href.
-8. **SEO & Accessibility** — Meta tags, `alt`, `aria-label`, dan heading hierarchy.
-9. **Form Lanjutan** — Input types, `required`, `pattern`, dan validation.
-10. **Document Flow** — Block vs inline, `<div>`, `<span>`, dan konsep box model.
+Semua latihan HTML ada di [Kelas HTML](kelas-html/README.md): latihan per bab di folder `latihan/`
+setiap bab, dan 10 soal gabungan di [Bab 15](kelas-html/bab-15-proyek-latihan/materi.md).
 
 ### CSS (02-latihan-css)
 

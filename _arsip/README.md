@@ -59,3 +59,18 @@ juga disalin ke `solusi-jangan-dibuka-dulu.md` di folder topiknya.
 | `level-5-expert/materi-praktikum/03-latihan-docker/code/03-.dockerignore` | `_arsip/level-5-file-kembar/03-latihan-docker/03-.dockerignore` | Versi jadi (jawaban) dari starter `03-dockerignore` |
 
 Restore: `git mv _arsip/level-5-file-kembar/03-latihan-docker/<file> level-5-expert/materi-praktikum/03-latihan-docker/code/<file>`
+
+### html-lama/ (dipindah 26 Nov 2026)
+
+Materi HTML lama yang digantikan oleh `level-1-dasar-web/kelas-html/`:
+`materi-teori-01-html-fundamental/`, tutorial `01-membuat-website-pertama.md` dan
+`02-html-dari-nol.md`, serta file pendukung praktikum HTML lama (`01-latihan-html-lama/`:
+TUGAS, README, CHECKLIST, template). Soal, starter, dan solusi praktikum HTML lama tidak
+diarsip, tapi dipindah menjadi Bab 15 Kelas HTML.
+
+### root-lama/ (dipindah 26 Nov 2026)
+
+File peta dan jadwal di root yang saling tumpang tindih: `JADWAL-12-MINGGU.md`,
+`PETA-BELAJAR.md`, `PETA-PADANAN.md`, `PETA-FOLDER.md`, `PANDUAN_BELAJAR.md`,
+`KOMPETENSI_BERTINGKAT.md`, `CATATAN-HARIAN.md`, `AUDIT_REPOSITORY.md`, `prompt.txt`.
+Penggantinya satu file: `MULAI-DI-SINI.md`. Jadwal per minggu ada di dokumen Rencana 20 Minggu.

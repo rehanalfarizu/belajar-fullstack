@@ -1,7 +1,7 @@
 # Form Terkendali dan Validasi
 
 > Waktu baca: 25 menit. Prasyarat: [state dan event](../../02-react-hooks/01-state-dan-event/teori.md)
-> dan [form dan input HTML](../../../../level-1-dasar-web/materi-teori/01-html-fundamental/02-form-dan-input/teori.md).
+> dan [form dan input HTML](../../../../level-1-dasar-web/kelas-html/bab-12-form/materi.md).
 > Contoh dicek dengan React 19 dan server API lokal, dengan isian dan klik sungguhan.
 
 ## Kenapa ini penting

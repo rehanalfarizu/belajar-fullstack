@@ -220,10 +220,17 @@ function validateCurriculumDirectories() {
   }
 }
 
+const binaryExtensions = new Set([
+  ".png", ".jpg", ".jpeg", ".gif", ".webp", ".avif", ".ico",
+  ".mp3", ".mp4", ".webm", ".ogg", ".wav", ".pdf", ".zip",
+]);
+
 const files = walk(root);
 
 for (const filePath of files) {
   const extension = path.extname(filePath).toLowerCase();
+  // file media (gambar, audio, video) bukan teks, jangan dibaca sebagai UTF-8
+  if (binaryExtensions.has(extension)) continue;
   const text = fs.readFileSync(filePath, "utf8");
 
   statistics.files += 1;

@@ -40,5 +40,5 @@ Mengecek rahasia yang bocor adalah bagian dari review. Bahan lengkapnya di
 ## Siap Lanjut?
 
 Kalau semua item di "Pemahaman Konsep" dan "Kemampuan Praktis" sudah tercentang, mulai jalur web di
-[Latihan HTML](../../../../level-1-dasar-web/materi-praktikum/01-latihan-html/README.md). Mulai
+[Latihan HTML](../../../../level-1-dasar-web/kelas-html/bab-15-proyek-latihan/materi.md). Mulai
 sekarang, simpan semua kode latihanmu di `latihan-saya/` dan commit setiap sesi.

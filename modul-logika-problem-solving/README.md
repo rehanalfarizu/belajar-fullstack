@@ -53,7 +53,7 @@ bahan dibaca, folder `latihan-saya` milikmu.
 6. Lulus? Jelaskan dengan suara 2 menit.
 7. Besok: `cek.mjs ulang NN`, tulis lagi dari kosong.
 
-## Aturan AI (sama dengan JADWAL-12-MINGGU.md)
+## Aturan AI (sama dengan MULAI-DI-SINI.md)
 
 - Saat mengerjakan: **tidak boleh**.
 - Buntu lebih dari 15 menit: buka petunjuk bertingkat di soal, satu per satu.
@@ -62,7 +62,7 @@ bahan dibaca, folder `latihan-saya` milikmu.
 - Setelah tes lulus: boleh minta review, kasus tepi yang terlewat, atau cara lain.
 
 Ukuran jujurnya: berapa soal yang lulus tanpa bantuan? Catat di ulasan
-mingguan `CATATAN-HARIAN.md`.
+mingguan `latihan-saya/JURNAL.md`.
 
 ## Menyisipkan ke jadwal
 

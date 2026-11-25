@@ -18,7 +18,7 @@ menunjukkan di mana kamu melatihnya di repo ini.
 | **Git dan kolaborasi** | Commit kecil dengan pesan jelas, branch, pull request | Level 0 materi Git |
 | **Membaca dokumentasi** | Mencari jawaban di dokumentasi resmi, bukan hanya bertanya | `05-membaca-dokumen-teknis.md` Level 0 |
 | **Komunikasi** | Menjelaskan solusi dan keputusan dengan jelas, termasuk dalam bahasa Inggris | Penjelasan 2 menit di tiap soal, `latihan-saya/inggris-tmu/` |
-| **Belajar mandiri** | Mau buntu sebentar sebelum minta bantuan; tahu apa yang belum dipahami | Aturan AI di `JADWAL-12-MINGGU.md`, jurnal harian |
+| **Belajar mandiri** | Mau buntu sebentar sebelum minta bantuan; tahu apa yang belum dipahami | Aturan AI di `MULAI-DI-SINI.md`, jurnal harian |
 
 ## Pertanyaan wawancara yang sering muncul untuk junior
 

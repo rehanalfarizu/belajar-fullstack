@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video</title>
+</head>
+<body>
+  <h1>Video Tur Perpustakaan</h1>
+  <video width="320" height="180" controls poster="media/poster.png">
+    <!-- browser memakai source pertama yang formatnya dia dukung -->
+    <source src="media/video-contoh.webm" type="video/webm">
+    <source src="media/video-contoh.mp4" type="video/mp4">
+    Browser kamu tidak mendukung video.
+  </video>
+
+  <h2>Putar otomatis (wajib muted)</h2>
+  <video width="320" height="180" autoplay muted loop playsinline>
+    <source src="media/video-contoh.mp4" type="video/mp4">
+  </video>
+</body>
+</html>

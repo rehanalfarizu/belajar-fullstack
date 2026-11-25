@@ -1,0 +1,30 @@
+<!--
+  Bab 14 · Level 1: Perbaiki halaman
+
+  File ini salinan contoh/01-sebelum.html. Tanpa melihat contoh/02-sesudah.html, perbaiki
+  semua masalah di tabel 14.1. Baru setelah selesai, bandingkan.
+
+  (Soal yang sama ada di materi.md, bagian Latihan.)
+
+  Selesai kalau:
+  - Semua elemen interaktif bisa dicapai dengan Tab.
+  - Validator bersih.
+  - Lighthouse Accessibility 100.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Halaman</title>
+</head>
+<body>
+  <div style="font-size: 32px; font-weight: bold;">Perpustakaan Kampus</div>
+  <div style="font-size: 24px; font-weight: bold;">Katalog</div>
+  <img src="../contoh/gambar/gedung-kecil.svg">
+  <p>Untuk info lebih lanjut <a href="../../bab-06-tautan/contoh/halaman/jam-buka.html">klik di sini</a>.</p>
+  <form>
+    Email <input type="email" name="email">
+    <div onclick="alert('dikirim')">Kirim</div>
+  </form>
+</body>
+</html>

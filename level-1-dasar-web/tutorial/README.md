@@ -9,7 +9,7 @@ Folder ini berisi panduan **tutorial step-by-step** untuk belajar HTML, CSS, dan
 | # | Judul Tutorial | Deskripsi |
 |---|---------------|-----------|
 | 01 | [Setup Workspace Web Developer](./01-setup-workspace.md) | Install semua software & konfigurasi VSCode |
-| 02 | [HTML dari Nol](./02-html-dari-nol.md) | Buat file HTML pertama, buka di browser |
+| 02 | HTML: pakai [Kelas HTML](../kelas-html/README.md) | Tutorial HTML lama sudah diganti kelas ini |
 | 03 | [CSS Styling Dasar](./03-css-styling-dasar.md) | Tambahkan CSS ke HTML, ubah warna & font |
 | 04 | [JavaScript Interaktif](./04-javascript-interaktif.md) | Tambah interaksi dengan JS |
 | 05 | [Debug dengan Chrome DevTools](./05-debug-chrome-devtools.md) | Inspect element, read console, breakpoint |
@@ -19,11 +19,10 @@ Folder ini berisi panduan **tutorial step-by-step** untuk belajar HTML, CSS, dan
 
 ### Tutorial tambahan di folder ini
 
-Selain tabel di atas, folder ini punya lima tutorial lain (penomoran awalnya tumpang tindih, jadi urutkan sendiri sesuai kebutuhanmu):
+Selain tabel di atas, folder ini punya empat tutorial lain (penomoran awalnya tumpang tindih, jadi urutkan sendiri sesuai kebutuhanmu):
 
 - [Memulai Perjalanan Web Development](./01-memulai-perjalanan.md)
 - [Command Line Fundamental](./01-command-line-fundamental.md)
-- [Membuat Website Pertama dari 0](./01-membuat-website-pertama.md)
 - [CSS: Memberi Warna dan Gaya](./02-belajar-css-dasar.md)
 - [JavaScript untuk Pemula](./03-javascript-untuk-pemula.md)
 
@@ -45,7 +44,6 @@ Selain tabel di atas, folder ini punya lima tutorial lain (penomoran awalnya tum
 ```
 tutorial/
 ├── 01-setup-workspace.md        → Teori + Langkah installasi
-├── 02-html-dari-nol.md          → Teori + Praktik
 ├── 03-css-styling-dasar.md      → Teori + Praktik
 ├── 04-javascript-interaktif.md  → Teori + Praktik
 ├── 05-debug-chrome-devtools.md  → Teori + Praktik

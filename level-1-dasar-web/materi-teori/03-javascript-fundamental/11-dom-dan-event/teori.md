@@ -4,7 +4,7 @@
 > HTML, pasang `<script src="app.js" defer></script>`, lalu buka Console di DevTools.
 >
 > Prasyarat: [callback dan higher-order function](../07-callback-dan-higher-order/teori.md) dan
-> [struktur dokumen HTML](../../01-html-fundamental/01-struktur-dokumen-dan-teks/teori.md).
+> [struktur dokumen HTML](../../../kelas-html/bab-03-heading-paragraf-spasi/materi.md).
 
 ## Kenapa ini penting
 

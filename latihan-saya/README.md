@@ -19,10 +19,7 @@ latihan-saya/
 │
 ├── 01-fondasi/              Minggu 1–2
 │   ├── minggu-01/
-│   │   ├── catatan-git.md          perintah Git yang dicoba + hasilnya
-│   │   ├── 01-form-diri.html
-│   │   ├── 04-form-pendaftaran.html
-│   │   └── 05-halaman-portfolio.html
+│   │   └── catatan-git.md          perintah Git yang dicoba + hasilnya
 │   └── minggu-02/
 │
 ├── 02-javascript/           Minggu 3–7
@@ -51,6 +48,10 @@ latihan-saya/
 
 Proyek portofolio (Minggu 15–18) dibuat di **repo GitHub terpisah**, karena itu
 yang akan kamu tunjukkan ke perusahaan.
+
+**Pengecualian: HTML.** Latihan HTML dikerjakan langsung di folder `latihan/` setiap bab
+[Kelas HTML](../level-1-dasar-web/kelas-html/README.md), karena file soalnya sudah disiapkan di sana.
+Folder ini tetap dipakai untuk `JURNAL.md` dan latihan topik lain.
 
 ## Aturan penamaan
 

@@ -71,7 +71,7 @@ Daftar yang hampir selalu perlu dicek:
 2. Buat masalahnya sekecil mungkin: input paling sederhana yang masih salah.
 3. Tulis **dua dugaan** penyebabnya.
 4. Uji satu per satu (misalnya dengan `console.log` di titik yang dicurigai).
-5. Catat penyebab sebenarnya di Log Bug (`CATATAN-HARIAN.md`).
+5. Catat penyebab sebenarnya di Log Bug (`latihan-saya/JURNAL.md`).
 
 Menulis langkah 1 saja sering sudah membuat jawabannya ketemu.
 

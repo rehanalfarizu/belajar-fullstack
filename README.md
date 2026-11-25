@@ -11,30 +11,16 @@ sesuai README modul.
 
 ## Mulai di sini
 
-0. Ikuti [Jadwal 12 Minggu](JADWAL-12-MINGGU.md) untuk urutan dan tanggalnya,
-   baca aturan pemakaian AI di bagian atasnya, lalu isi
-   [Peta Padanan](PETA-PADANAN.md) sambil belajar. Buka [Peta Belajar](PETA-BELAJAR.md)
-   untuk mencatat status tiap topik, dan pakai [Catatan Harian](CATATAN-HARIAN.md)
-   setiap selesai sesi.
-   Setiap folder latihan punya `TUGAS.md` (apa yang dikerjakan dan di file mana)
-   dan `CHECKLIST.md` (cek jujur "aku sudah bisa...").
-1. Baca [Panduan Belajar](PANDUAN_BELAJAR.md).
-2. Pahami [Peta Kompetensi Bertingkat](KOMPETENSI_BERTINGKAT.md).
-3. Baca README level dan `SELF_PROBLEM_SOLVING.md` yang sedang dikerjakan.
-4. Pelajari teori, lalu tutup materi.
-5. Buka `soal/` dan kerjakan file di `code/`.
-6. Jalankan program dan tulis test/kasus uji.
-7. Gunakan `contoh/` hanya setelah memiliki solusi sendiri.
-8. Bandingkan keputusan, bukan sekadar hasil akhir.
-9. Jalankan pemeriksaan repository:
+Buka **[MULAI-DI-SINI.md](MULAI-DI-SINI.md)**. Isinya langkah yang sedang dikerjakan, urutan
+keseluruhan, dan aturan memakai AI. Itu satu-satunya file yang perlu dibuka untuk tahu harus
+mengerjakan apa.
+
+Pemeriksaan repository (opsional, butuh Node.js 22.18 atau lebih baru):
 
 ```bash
 npm install
 npm run validate
 ```
-
-Gunakan Node.js 24 LTS untuk lingkungan utama. Package ini menerima Node
-`>=22.18.0`. PHP dan Composer diperlukan hanya untuk track Laravel.
 
 ## Peta kurikulum
 
@@ -96,9 +82,6 @@ harus dapat:
 - menjelaskan trade-off, risiko, dan cara rollback;
 - menemukan jawaban dari dokumentasi resmi.
 
-Nilai proyek dengan rubrik di [Panduan Belajar](PANDUAN_BELAJAR.md), lalu gunakan
-[Audit Repository](AUDIT_REPOSITORY.md) untuk memahami cakupan serta batas materi.
-
 ## Pemeriksaan kualitas
 
 ```bash
@@ -122,6 +105,4 @@ tetap memerlukan dependency sendiri, test runtime, database, dan threat model.
   rate limiting, logging yang tidak membocorkan secret, dan backup yang diuji.
 - Contoh kode vulnerable hanya untuk latihan security dan harus diberi label jelas.
 
-Mulai dari [Level 0](level-0-dasar-engineering/) jika benar-benar baru, atau
-gunakan placement test pada [Panduan Belajar](PANDUAN_BELAJAR.md) jika sudah punya
-pengalaman.
+Urutan belajar dan langkah yang sedang dikerjakan ada di [MULAI-DI-SINI.md](MULAI-DI-SINI.md).

@@ -441,4 +441,4 @@ Git & GitHub
 
 ---
 
-**Lanjut ke:** level-1-dasar-web/materi-teori/01-html-fundamental/
+**Lanjut ke:** [Kelas HTML](../../level-1-dasar-web/kelas-html/README.md)

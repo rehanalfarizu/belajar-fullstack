@@ -223,4 +223,4 @@ git remote -v
 
 ---
 
-**Lanjut ke:** `materi-praktikum/01-latihan-html/` untuk mulai belajar HTML.
+**Lanjut ke:** [Kelas HTML](../kelas-html/README.md) untuk mulai belajar HTML.

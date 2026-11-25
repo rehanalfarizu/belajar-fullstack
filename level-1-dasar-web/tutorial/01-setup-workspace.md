@@ -146,4 +146,4 @@ Folder kerja:
 
 ---
 
-**Lanjut ke:** [02-html-dari-nol.md](./02-html-dari-nol.md)
+**Lanjut ke:** [Kelas HTML](../kelas-html/README.md)
