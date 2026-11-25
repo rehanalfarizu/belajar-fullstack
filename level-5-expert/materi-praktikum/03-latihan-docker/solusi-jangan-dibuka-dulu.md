@@ -5,9 +5,7 @@
 > bandingkan di sini. Kalau cara kamu beda tapi image-nya jalan, kecil, dan
 > non-root, itu tidak salah.
 
-Isi di bawah dipindahkan apa adanya dari starter lama. Salinan file kembar
-`02-multi-stage-Dockerfile` dan `03-.dockerignore` juga ada di
-`_arsip/level-5-file-kembar/03-latihan-docker/`.
+Isi di bawah dipindahkan apa adanya dari starter lama.
 
 ---
 

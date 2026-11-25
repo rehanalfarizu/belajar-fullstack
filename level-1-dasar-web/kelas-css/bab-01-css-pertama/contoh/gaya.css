@@ -1,0 +1,9 @@
+/* gaya.css: satu file CSS bisa dipakai banyak halaman */
+h1 {
+  color: darkblue;
+  font-size: 40px;
+}
+
+p {
+  color: gray;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transisi</title>
+  <style>
+    .tombol {
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      background-color: #1d4ed8;
+      color: white;
+      transition: background-color 200ms ease, transform 200ms ease;
+    }
+
+    .tombol:hover,
+    .tombol:focus-visible {
+      background-color: #1e3a8a;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <button type="button" class="tombol">Arahkan kursor</button>
+</body>
+</html>

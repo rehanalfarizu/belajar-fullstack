@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relative dan Absolute</title>
+  <style>
+    .kartu {
+      position: relative;      /* jadi patokan untuk anak yang absolute */
+      max-width: 300px;
+      padding: 24px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+    }
+
+    .lencana {
+      position: absolute;      /* keluar dari alur, ditempatkan relatif ke .kartu */
+      top: -10px;
+      right: -10px;
+      padding: 4px 8px;
+      background-color: #dc2626;
+      color: white;
+      border-radius: 999px;
+      font-size: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <article class="kartu">
+    <span class="lencana">Baru</span>
+    <h2>Filosofi Teras</h2>
+    <p>Henry Manampiring</p>
+  </article>
+</body>
+</html>

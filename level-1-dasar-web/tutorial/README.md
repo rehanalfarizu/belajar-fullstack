@@ -10,20 +10,19 @@ Folder ini berisi panduan **tutorial step-by-step** untuk belajar HTML, CSS, dan
 |---|---------------|-----------|
 | 01 | [Setup Workspace Web Developer](./01-setup-workspace.md) | Install semua software & konfigurasi VSCode |
 | 02 | HTML: pakai [Kelas HTML](../kelas-html/README.md) | Tutorial HTML lama sudah diganti kelas ini |
-| 03 | [CSS Styling Dasar](./03-css-styling-dasar.md) | Tambahkan CSS ke HTML, ubah warna & font |
+| 03 | CSS: pakai [Kelas CSS](../kelas-css/README.md) | Tutorial CSS lama sudah diganti kelas ini |
 | 04 | [JavaScript Interaktif](./04-javascript-interaktif.md) | Tambah interaksi dengan JS |
 | 05 | [Debug dengan Chrome DevTools](./05-debug-chrome-devtools.md) | Inspect element, read console, breakpoint |
 | 06 | [Project Pertama: Portfolio Sederhana](./06-project-portfolio.md) | Gabungkan HTML + CSS + JS |
-| 07 | [Git & GitHub Fundamental](./02-git-github-fundamental.md) | Version control dengan Git & GitHub |
+| 07 | [Git & GitHub Fundamental](../../level-0-dasar-engineering/tutorial/02-git-collaboration-workflow.md) | Version control dengan Git & GitHub |
 | 08 | Deploy Website ke GitHub Pages *(materi lanjutan; belum tersedia)* | Hosting website statis |
 
 ### Tutorial tambahan di folder ini
 
-Selain tabel di atas, folder ini punya empat tutorial lain (penomoran awalnya tumpang tindih, jadi urutkan sendiri sesuai kebutuhanmu):
+Selain tabel di atas, folder ini punya tiga tutorial lain (penomoran awalnya tumpang tindih, jadi urutkan sendiri sesuai kebutuhanmu):
 
 - [Memulai Perjalanan Web Development](./01-memulai-perjalanan.md)
-- [Command Line Fundamental](./01-command-line-fundamental.md)
-- [CSS: Memberi Warna dan Gaya](./02-belajar-css-dasar.md)
+- [Command Line Fundamental](../../level-0-dasar-engineering/tutorial/03-command-line-mastery.md)
 - [JavaScript untuk Pemula](./03-javascript-untuk-pemula.md)
 
 ---
@@ -44,7 +43,6 @@ Selain tabel di atas, folder ini punya empat tutorial lain (penomoran awalnya tu
 ```
 tutorial/
 ├── 01-setup-workspace.md        → Teori + Langkah installasi
-├── 03-css-styling-dasar.md      → Teori + Praktik
 ├── 04-javascript-interaktif.md  → Teori + Praktik
 ├── 05-debug-chrome-devtools.md  → Teori + Praktik
 └── 06-project-portfolio.md      → Mini project menggabungkan semua
@@ -55,7 +53,7 @@ tutorial/
 ## Tips Sebelum Memulai
 
 ```
-1. Pastikan VSCode sudah terinstall (baca [software/README.md](../software/README.md) atau panduan di Level 0)
+1. Pastikan VSCode sudah terinstall (baca [software/README.md](../../level-0-dasar-engineering/software/README.md) atau panduan di Level 0)
 2. Buat folder kerja: ~/belajar-web/
 3. Buat subfolder: ~/belajar-web/level-1/
 4. Ikuti setiap tutorial dari awal, jangan skip

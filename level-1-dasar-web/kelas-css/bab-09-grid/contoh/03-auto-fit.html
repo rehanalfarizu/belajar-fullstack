@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid auto-fit</title>
+  <style>
+    .kartu-kartu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+
+    .kartu {
+      padding: 24px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="kartu-kartu">
+    <article class="kartu">Buku 1</article>
+    <article class="kartu">Buku 2</article>
+    <article class="kartu">Buku 3</article>
+    <article class="kartu">Buku 4</article>
+    <article class="kartu">Buku 5</article>
+  </div>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>z-index</title>
+  <style>
+    .kotak {
+      position: absolute;
+      width: 160px;
+      height: 100px;
+      padding: 8px;
+      color: white;
+    }
+
+    .merah { top: 20px;  left: 20px;  background-color: #dc2626; z-index: 1; }
+    .biru  { top: 50px;  left: 80px;  background-color: #1d4ed8; z-index: 3; }
+    .hijau { top: 80px;  left: 140px; background-color: #16a34a; z-index: 2; }
+  </style>
+</head>
+<body>
+  <div class="kotak merah">merah (z-index: 1)</div>
+  <div class="kotak biru">biru (z-index: 3)</div>
+  <div class="kotak hijau">hijau (z-index: 2)</div>
+</body>
+</html>

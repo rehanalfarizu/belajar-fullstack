@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selector Dasar</title>
+  <style>
+    /* 1. selector elemen: semua p */
+    p {
+      color: #334155;
+    }
+
+    /* 2. selector class: semua elemen dengan class="catatan" */
+    .catatan {
+      font-style: italic;
+    }
+
+    /* 3. selector id: satu elemen dengan id="judul-utama" */
+    #judul-utama {
+      color: #1d4ed8;
+    }
+
+    /* 4. dua class sekaligus: elemen yang punya class habis DAN penting */
+    .habis.penting {
+      font-weight: bold;
+    }
+
+    /* 5. grup: aturan yang sama untuk beberapa selector */
+    .habis,
+    .catatan {
+      color: #b91c1c;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="judul-utama">Katalog Buku</h1>
+  <p>Semua buku bisa dipinjam tujuh hari.</p>
+  <p class="catatan">Buku referensi hanya dibaca di tempat.</p>
+  <ul>
+    <li class="habis">Laskar Pelangi</li>
+    <li>Bumi Manusia</li>
+    <li class="habis penting">Negeri 5 Menara</li>
+  </ul>
+</body>
+</html>

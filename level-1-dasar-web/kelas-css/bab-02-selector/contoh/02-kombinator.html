@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kombinator</title>
+  <style>
+    /* keturunan (spasi): semua p di dalam article, sedalam apa pun */
+    article p {
+      color: #1d4ed8;
+    }
+
+    /* anak langsung (>): hanya p yang induknya persis article */
+    article > p {
+      font-weight: bold;
+    }
+
+    /* saudara tepat sesudahnya (+): p pertama yang langsung setelah h2 */
+    h2 + p {
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+  <article>
+    <h2>Laskar Pelangi</h2>
+    <p>Paragraf langsung di dalam article.</p>
+    <div>
+      <p>Paragraf di dalam div di dalam article.</p>
+    </div>
+    <p>Paragraf kedua langsung di dalam article.</p>
+  </article>
+  <p>Paragraf di luar article.</p>
+</body>
+</html>

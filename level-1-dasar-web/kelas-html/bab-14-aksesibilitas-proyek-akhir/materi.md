@@ -196,6 +196,7 @@ Syarat: `head` lengkap dan `title` berbeda di setiap halaman; `header` + `nav` y
 Kamu sudah memegang seluruh dasar HTML. Langkah berikutnya:
 
 1. Kerjakan [Bab 15. Proyek latihan](../bab-15-proyek-latihan/materi.md): 10 halaman yang menggabungkan semua bab.
-2. Lanjut ke CSS, untuk membuat proyek akhirmu tampil menarik.
+2. Kerjakan [Bab 16. Proyek mandiri](../bab-16-proyek-mandiri/materi.md): website untuk usaha nyata.
+3. Lanjut ke [Kelas CSS](../../kelas-css/README.md), untuk membuat proyek akhirmu tampil menarik.
 
 Kembali ke [daftar bab](../README.md).

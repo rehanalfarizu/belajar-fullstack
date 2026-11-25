@@ -8,7 +8,7 @@ Folder ini berisi **panduan langkah demi langkah** untuk membangun frontend apli
 
 | # | File | Project | Topik Utama |
 |---|------|---------|-------------|
-| 01 | [01-membuat-aplikasi-react-pertama.md](01-membuat-aplikasi-react-pertama.md) | Todo App pertama | Vite, JSX, Component, useState |
+| 01 | [01-membuat-aplikasi-react-pertama.md](01-membuat-react-app-pertama.md) | Todo App pertama | Vite, JSX, Component, useState |
 | 01 | [01-membuat-react-app-pertama.md](01-membuat-react-app-pertama.md) | Komponen Card | Vite, struktur folder, Component, styling |
 | 02 | [02-react-dengan-api.md](02-react-dengan-api.md) | React + Express API | useEffect, useState, fetch data |
 

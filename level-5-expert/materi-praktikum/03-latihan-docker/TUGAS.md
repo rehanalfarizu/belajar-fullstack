@@ -34,9 +34,8 @@ paket itu dengan **kecil, cepat dibangun, dan aman**.
   [solusi-jangan-dibuka-dulu.md](solusi-jangan-dibuka-dulu.md). Buka hanya
   setelah mencoba sendiri.
 - Dulu ada file kembar `02-multi-stage-Dockerfile` dan `03-.dockerignore`
-  (versi jadi dari `02-Dockerfile` dan `03-dockerignore`). Keduanya dipindah
-  ke `_arsip/level-5-file-kembar/03-latihan-docker/` dan isinya ada di file
-  solusi di atas.
+  (versi jadi dari `02-Dockerfile` dan `03-dockerignore`). Keduanya sudah
+  dihapus, dan isinya ada di file solusi di atas.
 
 ---
 

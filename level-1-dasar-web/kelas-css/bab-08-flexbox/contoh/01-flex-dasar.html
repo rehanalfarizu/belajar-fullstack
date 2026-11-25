@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Dasar</title>
+  <style>
+    .baris {
+      display: flex;                    /* anak-anaknya disusun dalam satu baris */
+      gap: 16px;                        /* jarak antar item */
+      justify-content: space-between;   /* pembagian di sumbu utama (mendatar) */
+      align-items: center;              /* perataan di sumbu silang (tegak) */
+      height: 150px;
+      padding: 16px;
+      background-color: #f1f5f9;
+    }
+
+    .item {
+      padding: 16px;
+      background-color: #bfdbfe;
+    }
+  </style>
+</head>
+<body>
+  <div class="baris">
+    <div class="item">Satu</div>
+    <div class="item">Dua</div>
+    <div class="item">Tiga</div>
+  </div>
+</body>
+</html>

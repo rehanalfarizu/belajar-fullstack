@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo-class</title>
+  <style>
+    a:hover {
+      color: #b91c1c;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #f59e0b;
+      outline-offset: 2px;
+    }
+
+    button:active {
+      transform: scale(0.95);
+    }
+
+    .daftar li:nth-child(odd) {
+      background-color: #f1f5f9;
+    }
+
+    .daftar li:first-child {
+      font-weight: bold;
+    }
+
+    .daftar li:not(:last-child) {
+      border-bottom: 1px solid #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+  <p><a href="#">Arahkan kursor atau tekan Tab ke tautan ini</a></p>
+  <button type="button">Tombol</button>
+  <ul class="daftar">
+    <li>Satu</li>
+    <li>Dua</li>
+    <li>Tiga</li>
+    <li>Empat</li>
+    <li>Lima</li>
+  </ul>
+</body>
+</html>

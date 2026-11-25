@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Bab 3 Level 3: 03-tanpa-important</title>
+  <style>
+    #konten button { background-color: black; color: white; }
+    .tombol-utama { background-color: blue !important; }
+    .tombol-bahaya { background-color: red !important; }
+    .kartu-nonaktif button { background-color: gray !important; }
+  </style>
+</head>
+<body>
+  <!--
+    CSS Bab 3 · Level 3: Perbaiki tanpa !important
+
+    Gaya di file ini "diperbaiki" dengan banyak !important. Hapus semua !important, lalu ubah
+    selector atau urutan supaya tampilannya tetap sama: tombol utama biru, tombol bahaya
+    merah, tombol di dalam .kartu-nonaktif abu-abu.
+
+    (Soal yang sama ada di materi.md, bagian Latihan.)
+
+    Selesai kalau:
+    - Tidak ada !important tersisa.
+    - Tampilan ketiga jenis tombol sama seperti sebelum diubah.
+  -->
+
+  <!-- Kode awal, kerjakan sesuai soal di atas -->
+  <div id="konten">
+    <div class="kartu">
+      <button type="button" class="tombol-utama">Pinjam</button>
+      <button type="button" class="tombol-bahaya">Hapus</button>
+    </div>
+    <div class="kartu-nonaktif">
+      <button type="button" class="tombol-utama">Pinjam</button>
+      <button type="button" class="tombol-bahaya">Hapus</button>
+    </div>
+  </div>
+
+</body>
+</html>

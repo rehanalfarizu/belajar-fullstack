@@ -61,6 +61,7 @@ Di folder `latihan/`, setiap file `.html` sudah berisi soal di komentar paling a
 | [13. Head, SEO, viewport](bab-13-head-seo-viewport/materi.md) | `meta description`, Open Graph, viewport HP |
 | [14. Aksesibilitas, proyek akhir](bab-14-aksesibilitas-proyek-akhir/materi.md) | Memperbaiki halaman, proyek 5 halaman |
 | [15. Proyek latihan](bab-15-proyek-latihan/materi.md) | 10 halaman yang menggabungkan semua bab |
+| [16. Proyek mandiri](bab-16-proyek-mandiri/materi.md) | Website profil untuk usaha nyata di sekitarmu, tanpa kunci |
 
-Bab 1–7 kira-kira satu minggu, bab 8–14 minggu berikutnya, bab 15 setelahnya. Setelah kelas ini:
-CSS.
+Bab 1–7 kira-kira satu minggu, bab 8–14 minggu berikutnya, bab 15–16 setelahnya. Setelah kelas ini:
+[Kelas CSS](../kelas-css/README.md).

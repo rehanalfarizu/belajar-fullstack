@@ -89,6 +89,7 @@ Centang dengan jujur. "Bisa" artinya bisa tanpa melihat kunci dan tanpa bertanya
 - [ ] Aku bisa menambahkan meta tag SEO, Open Graph, dan menguji halaman dengan keyboard
 - [ ] Aku bisa menjalankan `npx html-validate` dan memperbaiki error-nya sendiri
 
-Kalau semua sudah tercentang, lanjut ke CSS.
+Kalau semua sudah tercentang, lanjut ke [Bab 16. Proyek mandiri](../bab-16-proyek-mandiri/materi.md), lalu
+[Kelas CSS](../../kelas-css/README.md).
 
 Kembali ke [daftar bab](../README.md).

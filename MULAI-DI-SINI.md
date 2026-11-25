@@ -5,41 +5,62 @@ apa.
 
 ## Langkah sekarang
 
-**HTML → [Kelas HTML](level-1-dasar-web/kelas-html/README.md)**, mulai dari Bab 1, kerjakan berurutan
-sampai Bab 15.
+**HTML → [Kelas HTML](level-1-dasar-web/kelas-html/README.md)**, mulai dari Bab 1, kerjakan berurutan.
 
-Setiap bab adalah satu folder dengan isi yang selalu sama:
+## Jalur dari awal sampai expert
+
+Setiap kelas memakai pola yang sama. Satu bab = satu folder:
 
 ```
-bab-01-web-dan-html/
-├── materi.md   1. baca
-├── contoh/     2. buka dengan Live Server, coba ubah-ubah
-├── latihan/    3. kerjakan: file soal sudah disiapkan, kamu tinggal menulis kodenya
+bab-01-.../
+├── materi.md   1. baca: penjelasan, kode contoh, penjelasan kode baris demi baris
+├── contoh/     2. jalankan dan ubah-ubah
+├── latihan/    3. kerjakan: file soal sudah disiapkan, pemanasan → Level 1 → 2 → 3
 └── kunci.md    4. buka terakhir
 ```
 
-Setelah satu bab selesai: commit, tulis satu entri di [latihan-saya/JURNAL.md](latihan-saya/JURNAL.md),
-lalu lanjut ke folder bab berikutnya.
+Tiga bab terakhir setiap kelas adalah proyek:
 
-## Urutan keseluruhan
+- **Proyek berkelanjutan:** satu aplikasi perpustakaan yang tumbuh dari kelas ke kelas. Di HTML masih
+  halaman polos, di CSS diberi tampilan, di JavaScript menjadi interaktif, lalu datanya pindah ke server
+  dan database buatanmu sendiri, sampai akhirnya online, teruji, dan terpantau.
+- **Proyek latihan:** soal panjang dengan kunci, menggabungkan beberapa bab.
+- **Proyek mandiri:** brief dari **usaha nyata** di sekitarmu, tanpa kunci, dinilai dengan rubrik dan
+  tanggapan pemiliknya. Usaha yang sama dipakai dari kelas ke kelas, jadi di akhir jalur kamu punya satu
+  produk nyata untuk portofolio.
+
+| Langkah | Kelas | Status |
+|---|---|---|
+| 1 | Git: [level-0-dasar-engineering/materi-git-github](level-0-dasar-engineering/materi-git-github/) | siap |
+| **2** | **[HTML](level-1-dasar-web/kelas-html/README.md)** ← sekarang | siap |
+| 3 | [CSS](level-1-dasar-web/kelas-css/README.md) | siap |
+| 4 | [JavaScript](level-1-dasar-web/kelas-javascript/README.md), dengan [modul logika](modul-logika-problem-solving/) | kerangka |
+| 5 | [TypeScript](level-1-dasar-web/kelas-typescript/README.md) | kerangka |
+| 6 | [Backend Node.js + SQL](level-2-backend-nodejs/kelas-node/README.md), atau [Laravel](level-2-backend-laravel/kelas-laravel/README.md) | kerangka |
+| 7 | [Frontend React](level-3-frontend-react/kelas-react/README.md), atau [Vue](level-3-frontend-vue/kelas-vue/README.md) | kerangka |
+| 8 | [Fullstack dan deploy](level-4-fullstack-integrasi/kelas-fullstack/README.md), dengan [modul keamanan](modul-keamanan-web/) | kerangka |
+| 9 | [Expert: kualitas dan skala](level-5-expert/kelas-expert/README.md) | kerangka |
+
+"Kerangka" artinya rencana bab dan proyeknya sudah ada, isinya dibuat sebelum kamu sampai di sana. Jangan
+buka dulu kelas yang belum waktunya.
 
 Jadwal per minggu ada di dokumen **Rencana 20 Minggu**
-([buka](https://claude.ai/artifact/KaJhiJsPkxKhs5RMYqa5Zk)). Pindah langkah hanya kalau bukti lulus di
-rencana itu sudah bisa kamu tunjukkan.
+([buka](https://claude.ai/artifact/KaJhiJsPkxKhs5RMYqa5Zk)). Pindah langkah hanya kalau bukti lulus kelas
+itu sudah bisa kamu tunjukkan. Kalau terlambat, geser jadwalnya, jangan lompati buktinya.
 
-| Langkah | Topik | Folder |
-|---|---|---|
-| 1 | Git | [level-0-dasar-engineering/materi-git-github](level-0-dasar-engineering/materi-git-github/) |
-| **2** | **HTML** ← sekarang | [level-1-dasar-web/kelas-html](level-1-dasar-web/kelas-html/README.md) |
-| 3 | CSS | [level-1-dasar-web/materi-praktikum/02-latihan-css](level-1-dasar-web/materi-praktikum/02-latihan-css/) |
-| 4 | JavaScript | [level-1-dasar-web/materi-praktikum/03-latihan-javascript](level-1-dasar-web/materi-praktikum/03-latihan-javascript/) |
-| 5 | Backend Node/Express + SQL | [level-2-backend-nodejs](level-2-backend-nodejs/) |
-| 6 | Frontend React | [level-3-frontend-react](level-3-frontend-react/) |
-| 7 | Proyek portofolio | repo GitHub terpisah, lihat Rencana 20 Minggu |
+## Cara belajar supaya masuk ke otak
 
-Langkah 3 dan seterusnya akan dirapikan dengan pola yang sama seperti Kelas HTML (materi, contoh, latihan,
-kunci dalam satu folder per bab) saat kamu sampai di sana. Sampai saat itu, jangan buka dulu, supaya yang
-terlihat hanya yang sedang dipelajari.
+1. **Tebak dulu, baru jalankan.** Sebelum membuka hasil di browser, tulis tebakanmu. Salah tebak adalah
+   saat paling banyak belajar.
+2. **Ketik sendiri.** Jangan copy-paste, termasuk dari contoh.
+3. **Tutup, lalu ulangi dari ingatan.** Setelah satu latihan selesai, hapus kodenya dan tulis ulang tanpa
+   melihat. Kalau tidak bisa, berarti belum paham, baru hafal.
+4. **Jelaskan dengan kata sendiri.** Tulis di jurnal seolah menjelaskan ke teman. Kalau tidak bisa
+   menjelaskannya, kamu belum memahaminya.
+5. **Ulangi yang lama.** Seminggu setelah satu bab selesai, kerjakan lagi Level 2-nya dari nol tanpa
+   melihat jawabanmu yang lama.
+6. **Bongkar dengan alat, bukan menebak acak.** DevTools, `console.log`, debugger. Tulis dugaan, uji,
+   catat hasilnya.
 
 ## Aturan memakai AI
 
@@ -49,10 +70,15 @@ terlihat hanya yang sedang dipelajari.
 3. **Setelah soal selesai dan jalan: boleh.** Minta review, minta kasus tepi yang terlewat, atau minta
    dijelaskan beda versimu dengan kunci.
 
+## Setiap sesi
+
+1. Buka [latihan-saya/JURNAL.md](latihan-saya/JURNAL.md), baca baris **Mulai dari** di entri terakhir.
+2. Kerjakan bab berikutnya.
+3. Commit, lalu tulis entri jurnal baru di paling atas.
+
 ## Hal lain di repo ini
 
-- `latihan-saya/`: jurnal dan latihan yang bukan bagian Kelas HTML (catatan Git, latihan Inggris).
-- `level-*` selain yang disebut di tabel, `modul-*`: bahan untuk nanti atau referensi. Tidak perlu dibuka
-  sekarang.
-- `_arsip/`: file lama yang sudah digantikan (materi HTML lama, jadwal 12 minggu, peta-peta lama). Tidak
-  dihapus, tapi tidak dipakai lagi.
+- `latihan-saya/`: jurnal dan latihan di luar kelas (catatan Git, latihan Inggris).
+- `materi-teori/`, `materi-praktikum/`, dan `tutorial/` di dalam setiap level: bahan lama yang sedang
+  dipindah ke kelas. Setiap folder kelas menyebut bahan lama mana yang dipakai. Setelah kelasnya selesai
+  dibuat, bahan lama itu dihapus.

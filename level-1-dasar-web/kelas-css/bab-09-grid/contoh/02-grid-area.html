@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid Template Areas</title>
+  <style>
+    .halaman {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      grid-template-rows: auto 1fr auto;
+      grid-template-areas:
+        "header header"
+        "nav    main"
+        "footer footer";
+      gap: 8px;
+      min-height: 100vh;
+    }
+
+    header { grid-area: header; }
+    nav    { grid-area: nav; }
+    main   { grid-area: main; }
+    footer { grid-area: footer; }
+
+    header, nav, main, footer {
+      padding: 16px;
+      background-color: #e0e7ff;
+    }
+  </style>
+</head>
+<body>
+  <div class="halaman">
+    <header>header</header>
+    <nav>nav</nav>
+    <main>main</main>
+    <footer>footer</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animasi</title>
+  <style>
+    @keyframes putar {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+
+    .pemuat {
+      width: 48px;
+      height: 48px;
+      border: 6px solid #cbd5e1;
+      border-top-color: #1d4ed8;
+      border-radius: 50%;
+      animation: putar 1s linear infinite;
+    }
+
+    /* hormati pengguna yang meminta gerakan dikurangi */
+    @media (prefers-reduced-motion: reduce) {
+      .pemuat {
+        animation-duration: 3s;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="pemuat" role="status" aria-label="Memuat"></div>
+</body>
+</html>
