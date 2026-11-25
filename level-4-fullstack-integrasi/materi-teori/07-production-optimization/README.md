@@ -1,5 +1,12 @@
 # Optimasi Fullstack untuk Production
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Aplikasi di production](01-aplikasi-di-production/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 Pada Level 4, bottleneck tidak boleh ditebak dari satu layer. Waktu yang terlihat
 pengguna adalah gabungan browser, network, edge, server, dependency, database, dan
 queue.

@@ -1,5 +1,8 @@
 # Mindset Security dan Performa
 
+> **Mulai dari teori fondasi:** [Pola pikir keamanan dan performa](01-fondasi-engineering/03-pola-pikir-keamanan-dan-performa/teori.md), versi yang lebih
+>  pelan dengan soal teori dan kunci jawaban. File ini adalah ringkasan referensi.
+
 Di Level 0, targetnya bukan menghafal tool pentest atau micro-optimization.
 Targetnya mengenali risiko, membangun hipotesis, dan mengukur sistem dengan aman.
 

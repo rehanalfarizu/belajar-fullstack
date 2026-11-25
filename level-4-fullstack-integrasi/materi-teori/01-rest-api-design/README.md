@@ -1,5 +1,13 @@
 # 📘 MATERI TEORI 01 — REST API Design
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Kontrak API: URL, status code, format response](01-kontrak-api-dan-format-response/teori.md)
+> 2. [Frontend memanggil API](02-frontend-memanggil-api/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 ## 1. Apa itu REST?
 
 REST (Representational State Transfer) = **konvensi/standar** desain API berbasis HTTP.

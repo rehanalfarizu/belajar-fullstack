@@ -1,5 +1,10 @@
 # Advanced Application Security
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)):
+> [Keamanan lanjutan](01-keamanan-lanjutan/teori.md), dengan soal teori dan kunci jawaban.
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 Level ini berfokus pada desain aman, supply chain, multi-tenant isolation, dan
 kemampuan mencegah serta menangani insiden. Tool scan membantu, tetapi tidak
 menggantikan reasoning tentang asset dan business abuse.

@@ -1,5 +1,10 @@
 # Observability dan Reliability
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)):
+> [Observability dan reliability](01-observability-dan-reliability/teori.md), dengan soal teori dan kunci jawaban.
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 Monitoring menjawab pertanyaan yang sudah diketahui. Observability membantu
 menyelidiki keadaan internal dari output sistem ketika pertanyaannya belum
 diketahui.

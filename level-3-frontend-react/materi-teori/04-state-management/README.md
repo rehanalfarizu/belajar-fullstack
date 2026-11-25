@@ -1,5 +1,12 @@
 # 📘 MATERI TEORI 04 — State Management
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Context dan berbagi state](01-context-dan-berbagi-state/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 ## 1. Kapan Butuh State Management?
 
 ```

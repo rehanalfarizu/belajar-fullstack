@@ -1,5 +1,12 @@
 # 📘 MATERI TEORI 01 — React & JSX
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Komponen, JSX, dan props](01-komponen-jsx-dan-props/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 ## 1. Apa itu React?
 
 React = **library JavaScript** untuk membangun **user interface** (UI) berbasis komponen.

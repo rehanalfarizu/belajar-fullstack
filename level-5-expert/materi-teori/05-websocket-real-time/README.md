@@ -1,5 +1,10 @@
 # 📘 MATERI TEORI 05 — WebSocket & Real-time
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)):
+> [WebSocket, Socket.IO, SSE](01-websocket-dan-socketio/teori.md), dengan soal teori dan kunci jawaban.
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 ## 1. HTTP vs WebSocket
 
 ```

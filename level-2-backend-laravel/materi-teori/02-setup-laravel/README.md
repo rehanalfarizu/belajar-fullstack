@@ -1,5 +1,12 @@
 # MATERI TEORI 02 — Setup Laravel
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Mengenal Laravel](01-mengenal-laravel/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 > Target: **Laravel 13** (rilis Maret 2026) dengan **PHP 8.3+**. Semua yang dibahas di
 > sini juga berlaku untuk Laravel 12. Kalau ada perbedaan, akan disebut.
 

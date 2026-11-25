@@ -7,7 +7,7 @@ engineering, Git, terminal, dan environment sebelum masuk ke web.
 
 ```
 LEVEL-0 STRUKTUR:
-├── materi-teori/      → CS fundamental, Git, software engineering, kode rapi
+├── materi-teori/      → cara berpikir programmer, CS fundamental, Git, kode rapi
 ├── materi-praktikum/  → latihan membaca dokumen (ERD, PRD, API) dan refactor kode rapi
 ├── materi-git-github/ → modul Git & GitHub lengkap (teori + 3 praktikum)
 ├── software/          → 10 panduan install & setup software
@@ -20,7 +20,12 @@ LEVEL-0 STRUKTUR:
 
 ## Urutan Belajar
 
+0. **Mulai dari sini:** [Cara berpikir programmer](materi-teori/00-cara-berpikir-programmer/README.md):
+   computational thinking, membaca kode, problem solving dan debugging, serta hal
+   wajib dalam programming. Setiap topik berisi teori, soal teori, dan kunci jawaban.
 1. [Fundamental ilmu komputer](materi-teori/01-computer-science-fundamental.md).
+   Versi teori dengan soal dan kunci jawaban: [fondasi engineering](materi-teori/01-fondasi-engineering/README.md)
+   (cara kerja komputer dan web, prinsip software engineering, pola pikir keamanan dan performa).
 2. [Git & GitHub](materi-teori/02-git-github-fundamental.md).
 3. [Software engineering & problem solving](materi-teori/03-software-engineering-principles.md).
 4. [Mindset security & performa](materi-teori/04-security-performance-mindset.md).

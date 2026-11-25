@@ -1,5 +1,10 @@
 # Materi Teori 00 — React Modern
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)):
+> [React modern](01-react-19-dan-pola-lanjutan/teori.md), dengan soal teori dan kunci jawaban.
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 Materi dasar React tetap penting, tetapi codebase modern perlu memahami fitur
 React 19 dan batas antara library, router, serta full-stack framework.
 

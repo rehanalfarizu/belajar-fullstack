@@ -1,5 +1,12 @@
 # React Performance dan Security
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Performa dan keamanan frontend](01-performa-dan-keamanan-frontend/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 React membantu menyusun UI; ia tidak otomatis membuat aplikasi cepat atau aman.
 Ukur user journey dan pahami boundary browser–server sebelum menambah memoization.
 

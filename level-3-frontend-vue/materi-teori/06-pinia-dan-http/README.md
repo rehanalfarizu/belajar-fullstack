@@ -1,5 +1,12 @@
 # Materi Teori 06 — Pinia dan HTTP
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Pinia dan HTTP](01-pinia-dan-http/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 > Versi: **Pinia 4.x** (rilis terbaru di npm). Untuk materi ini,
 > `createPinia`, `defineStore` (gaya setup), dan `storeToRefs` sama seperti
 > Pinia 2 dan 3. Perubahan Pinia 4 sifatnya teknis (hanya ESM, devtools

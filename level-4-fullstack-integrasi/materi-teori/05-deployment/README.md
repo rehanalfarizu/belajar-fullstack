@@ -1,5 +1,12 @@
 # 📘 MATERI TEORI 05 — Deployment
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Deployment: dari laptop ke internet](01-dari-laptop-ke-internet/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 ## 1. Build & Serve App
 
 ### Frontend (React/Vite)

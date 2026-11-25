@@ -1,5 +1,12 @@
 # 📘 MATERI TEORI 03 — Auth Fullstack (Frontend + Backend)
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Alur login fullstack](01-alur-login-fullstack/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 ## 1. Arsitektur Auth Fullstack
 
 ```

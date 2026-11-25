@@ -1,5 +1,12 @@
 # Materi Teori 02 — Reactivity: ref, reactive, computed, watch
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [ref, computed, dan watch](01-ref-computed-dan-watch/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 > Versi: **Vue 3.5.x**. Bab ini adalah "jantung" Vue. Kalau bab ini
 > nyantol, bab lain jauh lebih gampang.
 

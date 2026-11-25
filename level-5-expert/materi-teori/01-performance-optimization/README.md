@@ -1,5 +1,10 @@
 # 📘 MATERI TEORI 01 — Performance Optimization
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)):
+> [Mengukur dan mempercepat web](01-mengukur-dan-mempercepat-web/teori.md), dengan soal teori dan kunci jawaban.
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 ## 1. Core Web Vitals
 
 Metrik performa dari Google untuk UX:

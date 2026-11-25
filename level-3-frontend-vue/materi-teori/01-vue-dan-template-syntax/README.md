@@ -1,5 +1,12 @@
 # Materi Teori 01 — Vue dan Template Syntax
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Template dan directive](01-template-dan-directive/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 > Versi yang dipakai: **Vue 3.5.x** dengan Composition API dan `<script setup>`.
 > Kalau kamu baca tutorial lama yang pakai `data()` dan `methods`, itu
 > Options API. Masih jalan, tapi track ini fokus ke gaya modern.

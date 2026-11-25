@@ -1,5 +1,12 @@
 # Backend Quality, Performance, dan Security — Node/Express
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Keamanan dan performa backend](01-keamanan-dan-performa-backend/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 Target Level 2 adalah API yang benar di bawah input buruk, concurrent request,
 dependency lambat, dan pengguna yang tidak berhak.
 

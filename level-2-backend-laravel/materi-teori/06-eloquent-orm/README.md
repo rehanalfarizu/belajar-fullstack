@@ -1,5 +1,12 @@
 # MATERI TEORI 06 — Eloquent ORM
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Eloquent: relasi dan N+1](01-model-relasi-dan-n-plus-1/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 > Target: Laravel 13 (rilis Maret 2026) dengan PHP 8.3+. Semua contoh di sini juga
 > jalan di Laravel 12. Kalau ada gaya baru khusus Laravel 13, disebut terpisah.
 >

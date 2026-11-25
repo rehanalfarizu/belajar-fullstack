@@ -1,5 +1,12 @@
 # 📘 MATERI TEORI 06 — Security (OWASP Top 10)
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Berpikir seperti penyerang](01-berpikir-seperti-penyerang/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 ## 1. OWASP Top 10 — Risiko Keamanan Web
 
 OWASP = Open Web Application Security Project — daftar 10 risiko keamanan paling kritis.

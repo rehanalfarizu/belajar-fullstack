@@ -1,5 +1,12 @@
 # 📘 MATERI TEORI 01 — Node.js Fundamental
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Node.js, modul, dan npm](01-node-modul-dan-npm/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 ## 1. Apa itu Node.js?
 
 Node.js = **runtime JavaScript** yang berjalan di **sisi server** (bukan di browser).

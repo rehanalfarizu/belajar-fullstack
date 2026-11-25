@@ -1,5 +1,13 @@
 # 📘 MATERI TEORI 02 — Express.js & REST API
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [HTTP dan REST](01-http-dan-rest/teori.md)
+> 2. [Express: routing dan middleware](02-express-routing-dan-middleware/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 ## 1. Apa itu Express.js?
 
 Express.js = **web framework minimal** untuk Node.js — cara paling populer bikin web server & REST API.

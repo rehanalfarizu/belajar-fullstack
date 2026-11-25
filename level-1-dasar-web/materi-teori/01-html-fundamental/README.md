@@ -1,5 +1,15 @@
 # 📘 MATERI TEORI 01 — HTML Fundamental
 
+> **Mulai dari teori per topik.** Setiap topik berisi `teori.md`, `soal-teori.md`
+> (dijawab di kertas), dan `kunci-jawaban.md`, lalu tautan ke praktikumnya.
+>
+> 1. [Struktur dokumen dan teks](01-struktur-dokumen-dan-teks/teori.md)
+> 2. [Form dan input](02-form-dan-input/teori.md)
+> 3. [Media, tabel, dan aksesibilitas](03-media-tabel-dan-aksesibilitas/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap. Pakai sebagai kamus setelah teori
+> per topik dipahami.
+
 ## 1. Apa itu HTML?
 
 HTML = **HyperText Markup Language**. Bahasa untuk **struktur** halaman web.

@@ -1,5 +1,16 @@
 # 📘 MATERI TEORI 02 — CSS Fundamental
 
+> **Mulai dari teori per topik.** Setiap topik berisi `teori.md`, `soal-teori.md`
+> (dijawab di kertas), dan `kunci-jawaban.md`, lalu tautan ke praktikumnya.
+>
+> 1. [Selector, cascade, dan box model](01-selector-cascade-dan-box-model/teori.md)
+> 2. [Flexbox](02-flexbox/teori.md)
+> 3. [Responsive dan Grid](03-responsive-dan-grid/teori.md)
+> 4. [Positioning](04-positioning/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap. Pakai sebagai kamus setelah teori
+> per topik dipahami.
+
 ## 1. Apa itu CSS?
 
 CSS = **Cascading Style Sheets**. Bahasa untuk **styling** dan **layout** halaman web.

@@ -1,5 +1,12 @@
 # Materi Teori 04 — Lifecycle dan Composable
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Lifecycle dan composable](01-lifecycle-dan-composable/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 > Versi: **Vue 3.5.x**. Fitur baru 3.5 yang disinggung di sini:
 > `useTemplateRef` dan `onWatcherCleanup`.
 

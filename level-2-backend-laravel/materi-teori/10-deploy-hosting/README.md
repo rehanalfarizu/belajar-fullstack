@@ -1,5 +1,12 @@
 # MATERI TEORI 10 — Deploy dan Hosting Laravel
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Laravel di production](01-laravel-di-production/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 > Target: Laravel 13 (rilis Maret 2026) dan PHP 8.3+. Semua yang dibahas di
 > sini juga jalan di Laravel 12.
 

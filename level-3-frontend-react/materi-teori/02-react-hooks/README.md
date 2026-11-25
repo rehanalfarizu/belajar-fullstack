@@ -1,5 +1,14 @@
 # 📘 MATERI TEORI 02 — React Hooks
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [State dan event](01-state-dan-event/teori.md)
+> 2. [useEffect dan mengambil data](02-useeffect-dan-mengambil-data/teori.md)
+> 3. [useRef, useReducer, dan custom hook](03-useref-usereducer-dan-custom-hook/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 ## 1. Apa itu Hooks?
 
 Hooks = fungsi khusus React yang memungkinkan menggunakan **state** dan **fitur React** di dalam function component.

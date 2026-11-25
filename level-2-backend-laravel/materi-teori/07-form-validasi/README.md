@@ -1,5 +1,12 @@
 # MATERI TEORI 07 — Form Request & Validasi
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Validasi di server](01-validasi-di-server/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 > Target: Laravel 13 (rilis Maret 2026) dan PHP 8.3+. Semua contoh di sini juga
 > jalan di Laravel 12.
 

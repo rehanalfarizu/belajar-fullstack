@@ -1,5 +1,12 @@
 # TypeScript Fundamental
 
+> **Mulai dari teori per topik**, masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [TypeScript dasar](01-tipe-dasar/teori.md)
+> 2. [Unknown, narrowing, dan generic](02-unknown-narrowing-dan-generic/teori.md)
+>
+> Isi file ini di bawah adalah ringkasan referensi.
+
 TypeScript menambahkan pemeriksaan tipe statis di atas JavaScript. Tipe hilang saat
 runtime, jadi TypeScript tidak menggantikan validasi data dari network, form, file,
 atau database.

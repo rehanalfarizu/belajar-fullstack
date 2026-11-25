@@ -1,5 +1,9 @@
 # 📘 MATERI TEORI — Git & GitHub
 
+> **Mulai dari [teori per topik](00-mulai-di-sini.md)**: repository dan commit,
+> branch dan merge, GitHub dan pull request. Setiap topik punya soal teori dan kunci
+> jawaban. Isi file ini di bawah adalah referensi lengkap perintah Git.
+
 ## 1. Apa itu Git?
 
 Git = **Version Control System (VCS)**. Software untuk melacak perubahan kode.

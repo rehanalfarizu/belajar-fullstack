@@ -1,5 +1,10 @@
 # System Design untuk Fullstack Engineer
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)):
+> [Merancang sistem](01-merancang-sistem/teori.md), dengan soal teori dan kunci jawaban.
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 System design bukan lomba menggambar microservice. Tujuannya memilih arsitektur
 yang memenuhi requirement dengan kompleksitas dan biaya yang dapat dipertanggungjawabkan.
 

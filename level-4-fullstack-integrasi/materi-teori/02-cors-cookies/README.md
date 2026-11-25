@@ -1,5 +1,12 @@
 # 📘 MATERI TEORI 02 — CORS & Cookies
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [CORS dan cookie](01-cors-dan-cookie/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 ## 1. Same-Origin Policy (SOP)
 
 Browser **blokir request** dari origin A ke origin B kecuali server mengizinkannya.

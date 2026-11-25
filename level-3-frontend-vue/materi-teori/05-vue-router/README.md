@@ -1,5 +1,12 @@
 # Materi Teori 05 — Vue Router
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Vue Router](01-routing-dan-guard/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 > Versi: **Vue Router 5.x** (rilis terbaru di npm). Untuk semua API di bab
 > ini (`createRouter`, `createWebHistory`, `RouterLink`, `RouterView`,
 > `useRoute`, `useRouter`, navigation guard, lazy loading), **Router 4 dan 5

@@ -1,5 +1,8 @@
 # Fundamental Ilmu Komputer untuk Fullstack Developer
 
+> **Mulai dari teori fondasi:** [Cara kerja komputer dan web](01-fondasi-engineering/01-cara-kerja-komputer-dan-web/teori.md), versi yang lebih
+>  pelan dengan soal teori dan kunci jawaban. File ini adalah ringkasan referensi.
+
 Tujuan modul ini bukan menghafal definisi. Tujuannya membangun model mental agar
 kamu dapat menjelaskan apa yang terjadi dari tombol diklik sampai data tersimpan.
 

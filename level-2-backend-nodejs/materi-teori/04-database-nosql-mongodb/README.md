@@ -1,5 +1,12 @@
 # 📘 MATERI TEORI 04 — Database NoSQL (MongoDB)
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Konsep NoSQL dan MongoDB](01-konsep-nosql-dan-mongodb/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 ## 1. Apa itu MongoDB?
 
 MongoDB = database **document-oriented** — data disimpan sebagai **JSON-like documents** (BSON), bukan tabel.

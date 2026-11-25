@@ -1,5 +1,12 @@
 # MATERI TEORI 01 — PHP Dasar (PHP 8.3+)
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [PHP modern untuk yang sudah belajar JavaScript](01-php-modern/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 > Target: PHP 8.3 atau lebih baru. Laravel 13 butuh minimal PHP 8.3. Semua contoh di
 > sini juga jalan di PHP 8.4 dan 8.5.
 

@@ -1,5 +1,12 @@
 # Materi Teori 03 — Component, Props, Emit, Slot
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [Props, emit, dan slot](01-props-emit-dan-slot/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 > Versi: **Vue 3.5.x**, `<script setup>`. `defineProps`, `defineEmits`, dan
 > `defineModel` adalah *compiler macro*: tidak perlu di-import.
 

@@ -1,5 +1,13 @@
 # 📘 MATERI TEORI 03 — Database SQL (PostgreSQL)
 
+> **Mulai dari teori per topik** (urutan lengkap: [00-mulai-di-sini.md](../00-mulai-di-sini.md)),
+> masing-masing dengan soal teori dan kunci jawaban:
+>
+> 1. [SQL dasar](01-sql-dasar/teori.md)
+> 2. [Node dan PostgreSQL](02-node-dan-postgresql/teori.md)
+>
+> Isi file ini di bawah adalah referensi lengkap.
+
 ## 1. Apa itu Database SQL?
 
 SQL (Structured Query Language) = bahasa untuk mengelola **relational database** — data tersimpan dalam **tabel** yang saling berelasi.

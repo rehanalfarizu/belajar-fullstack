@@ -1,5 +1,8 @@
 # Prinsip Software Engineering dan Problem Solving
 
+> **Mulai dari teori fondasi:** [Prinsip software engineering](01-fondasi-engineering/02-prinsip-software-engineering/teori.md), versi yang lebih
+>  pelan dengan soal teori dan kunci jawaban. File ini adalah ringkasan referensi.
+
 Coding adalah bagian kecil dari engineering. Hasil yang baik harus benar, dapat
 diubah, aman, teruji, dapat diamati, dan sesuai kebutuhan pengguna.
 

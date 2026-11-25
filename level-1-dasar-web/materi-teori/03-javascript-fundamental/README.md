@@ -1,5 +1,10 @@
 # 📘 MATERI TEORI 03 — JavaScript Fundamental
 
+> **Mulai dari [teori per topik](00-mulai-di-sini.md)**: 11 topik (variabel sampai DOM),
+> masing-masing dengan soal teori dan kunci jawaban, berpasangan dengan soal praktikum 01–10
+> dan mini proyek Minggu 7. Isi file ini di bawah adalah ringkasan sintaks; pakai sebagai
+> kamus setelah teori per topik dipahami.
+
 ## 1. Apa itu JavaScript?
 
 JavaScript = bahasa pemrograman untuk **interaktivitas** halaman web.
