@@ -62,6 +62,8 @@ function walk(directory) {
 
 function validateJavaScript(filePath, text) {
   statistics.source += 1;
+  // File soal yang sengaja belum sah (latihan memperbaiki sintaks) diberi penanda ini.
+  if (text.includes("@sengaja-rusak")) return;
 
   try {
     parseJavaScript(text, {

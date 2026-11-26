@@ -1,6 +1,6 @@
 # Mengukur dan Mempercepat Web: Core Web Vitals
 
-> Waktu baca: 25 menit. Prasyarat: [performa frontend](../../../../level-3-frontend-react/materi-teori/06-frontend-performance-security/01-performa-dan-keamanan-frontend/teori.md)
+> Waktu baca: 25 menit. Prasyarat: [performa frontend](../../../../level-3-frontend-react/kelas-react/bab-11-performa-dan-keamanan/materi.md)
 > dan [aplikasi di production](../../../../level-4-fullstack-integrasi/materi-teori/07-production-optimization/01-aplikasi-di-production/teori.md).
 > Percobaan dijalankan di Chromium dan dengan `vite build`.
 

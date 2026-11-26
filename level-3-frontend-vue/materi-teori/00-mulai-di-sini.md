@@ -22,7 +22,7 @@ sudah dipahami.
 Semua soal praktikum ada di [materi-praktikum/TUGAS.md](../materi-praktikum/TUGAS.md).
 
 Jalur Vue biasanya dipasangkan dengan [Laravel](../../level-2-backend-laravel/materi-teori/00-mulai-di-sini.md).
-Konsep yang sama di React ada di [teori React](../../level-3-frontend-react/materi-teori/00-mulai-di-sini.md).
+Konsep yang sama di React ada di [teori React](../../level-3-frontend-react/kelas-react/README.md).
 Membandingkan keduanya membantu memisahkan konsep umum (state, komponen, efek samping) dari sintaks
 masing-masing framework.
 

@@ -2,7 +2,7 @@
 
 > Waktu baca: 20 menit. Prasyarat: aplikasi sudah di-deploy ([deployment](../../05-deployment/01-dari-laptop-ke-internet/teori.md)),
 > dan [performa backend](../../../../level-2-backend-nodejs/kelas-node/bab-15-proyek-latihan/tantangan.md)
-> serta [frontend](../../../../level-3-frontend-react/materi-teori/06-frontend-performance-security/01-performa-dan-keamanan-frontend/teori.md).
+> serta [frontend](../../../../level-3-frontend-react/kelas-react/bab-11-performa-dan-keamanan/materi.md).
 
 ## Kenapa ini penting
 

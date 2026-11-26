@@ -1,6 +1,6 @@
 # React Modern: Actions, Optimistic UI, Suspense, dan Pola Lanjutan
 
-> Waktu baca: 25 menit. Prasyarat: semua [teori React](../../../../level-3-frontend-react/materi-teori/00-mulai-di-sini.md)
+> Waktu baca: 25 menit. Prasyarat: semua [teori React](../../../../level-3-frontend-react/kelas-react/README.md)
 > dan [alur login fullstack](../../../../level-4-fullstack-integrasi/materi-teori/03-auth-fullstack/01-alur-login-fullstack/teori.md).
 > Semua contoh dijalankan di Chromium dengan React 19.
 

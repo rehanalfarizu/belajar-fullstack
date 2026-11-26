@@ -1,8 +1,8 @@
 # Alur Login Fullstack: Dari Form Login sampai Token Diperbarui
 
 > Waktu baca: 30 menit. Prasyarat: [hash password dan JWT](../../../../level-2-backend-nodejs/kelas-node/bab-10-autentikasi/materi.md),
-> [rute terlindungi](../../../../level-3-frontend-react/materi-teori/03-react-router/01-routing-dan-rute-terlindungi/teori.md),
-> [context](../../../../level-3-frontend-react/materi-teori/04-state-management/01-context-dan-berbagi-state/teori.md),
+> [rute terlindungi](../../../../level-3-frontend-react/kelas-react/bab-07-react-router/materi.md),
+> [context](../../../../level-3-frontend-react/kelas-react/bab-08-context-dan-reducer/materi.md),
 > dan [CORS dan cookie](../../02-cors-cookies/01-cors-dan-cookie/teori.md).
 
 ## Kenapa ini penting

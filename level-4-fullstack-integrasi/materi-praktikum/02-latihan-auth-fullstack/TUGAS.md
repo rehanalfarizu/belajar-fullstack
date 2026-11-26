@@ -82,7 +82,7 @@ VITE_API_URL=http://localhost:3001/api
 Ingat: semua variabel `VITE_*` **ikut masuk ke bundle** dan bisa dilihat siapa
 pun. Jangan pernah taruh secret di sana.
 
-Panduan Vite: [Install React dan Vite](../../../level-3-frontend-react/software/01-react-dan-vite-install.md).
+Panduan Vite: [Install React dan Vite](../../../level-3-frontend-react/kelas-react/bab-01-react-dan-jsx/materi.md).
 
 ---
 

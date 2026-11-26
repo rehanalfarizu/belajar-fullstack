@@ -1,7 +1,7 @@
 # Berpikir seperti Penyerang: Keamanan Aplikasi Fullstack
 
 > Waktu baca: 30 menit. Prasyarat: [keamanan backend](../../../../level-2-backend-nodejs/kelas-node/bab-15-proyek-latihan/tantangan.md),
-> [keamanan frontend](../../../../level-3-frontend-react/materi-teori/06-frontend-performance-security/01-performa-dan-keamanan-frontend/teori.md),
+> [keamanan frontend](../../../../level-3-frontend-react/kelas-react/bab-11-performa-dan-keamanan/materi.md),
 > dan [CORS dan cookie](../../02-cors-cookies/01-cors-dan-cookie/teori.md).
 
 ## Kenapa ini penting
@@ -148,7 +148,7 @@ secara menaik, dan tabel tetap utuh. Nilai yang tidak dikenal tidak pernah masuk
 ## 5. XSS dan CSRF
 
 **XSS** (menyisipkan script ke halaman orang lain) sudah dibahas di
-[keamanan frontend](../../../../level-3-frontend-react/materi-teori/06-frontend-performance-security/01-performa-dan-keamanan-frontend/teori.md):
+[keamanan frontend](../../../../level-3-frontend-react/kelas-react/bab-11-performa-dan-keamanan/materi.md):
 React meng-escape isi `{}`, dan `dangerouslySetInnerHTML` tidak boleh dipakai untuk input pengguna
 tanpa dibersihkan.
 
