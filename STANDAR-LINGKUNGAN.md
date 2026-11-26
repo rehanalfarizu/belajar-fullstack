@@ -23,7 +23,7 @@ XAMPP dan Laragon tidak dipakai.
 | VS Code | semua kelas | code.visualstudio.com, ekstensi: ESLint, Prettier, PostgreSQL |
 | Node.js LTS (22 atau lebih baru) | JavaScript, Node, React, Vue | nodejs.org, atau `brew install fnm` lalu `fnm install --lts` |
 | Docker Desktop | database untuk Node dan Laravel | docker.com/products/docker-desktop |
-| Laravel Herd | PHP, Composer, Laravel | herd.laravel.com |
+| PHP 8.5 + Composer | Laravel | Mac chip M (Apple Silicon), macOS 14.6+: Laravel Herd (herd.laravel.com). Mac Intel: `brew install php composer` (Herd tidak mendukung Intel). |
 | Chrome + React Developer Tools | frontend | Chrome Web Store |
 
 Tidak perlu memasang PostgreSQL, MySQL, Apache, XAMPP, atau Laragon.
@@ -58,7 +58,7 @@ sungguhan, password diambil dari variabel lingkungan atau layanan rahasia, tidak
 | Kelas | Pengaturan |
 |---|---|
 | Node | `.env`: `DATABASE_URL=postgres://belajar:belajar@localhost:5432/perpus` |
-| Laravel | `.env`: `DB_CONNECTION=pgsql`, `DB_HOST=127.0.0.1`, `DB_PORT=5432`, `DB_DATABASE=perpus_laravel`, `DB_USERNAME=belajar`, `DB_PASSWORD=belajar` |
+| Laravel | Cek dulu `php -v` minimal 8.5.13 (rilis keamanan November 2026). `.env`: `DB_CONNECTION=pgsql`, `DB_HOST=127.0.0.1`, `DB_PORT=5432`, `DB_DATABASE=perpus_laravel`, `DB_USERNAME=belajar`, `DB_PASSWORD=belajar` |
 | pgAdmin | Host `db` (nama layanan di dalam Docker), bukan `localhost` |
 
 ## Masalah yang sering terjadi
@@ -70,3 +70,5 @@ sungguhan, password diambil dari variabel lingkungan atau layanan rahasia, tidak
 | `ECONNREFUSED 127.0.0.1:5432` dari Node | Database belum menyala, atau belum "healthy". Cek `docker compose ps`. |
 | Perubahan di `infra/postgres/init/` tidak berlaku | Skrip init hanya jalan saat volume masih kosong. Jalankan `docker compose down -v` lalu `up -d` (data latihan dibuat ulang dengan `npm run seed`). |
 | Laptop terasa berat | Docker Desktop memakai RAM. `docker compose stop` saat tidak dipakai, atau kecilkan batas memori di pengaturan Docker Desktop. |
+| `Anda tidak dapat membuka aplikasi "Herd"` | Herd hanya untuk Mac chip M. Di Mac Intel pakai PHP dari Homebrew. |
+| `Errno::EEXIST ... homebrew/locks` saat `brew upgrade` | Sisa proses brew yang macet atau bug Homebrew di Mac Intel. Kosongkan `/usr/local/var/homebrew/locks/*`, lalu ulangi dengan `HOMEBREW_DOWNLOAD_CONCURRENCY=1 brew upgrade php`. |
