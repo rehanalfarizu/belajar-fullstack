@@ -10,7 +10,7 @@ backend untuk Kelas React.
 1. Node.js minimal v22.9 (`node --version`).
 2. Dari folder ini: `npm install`.
 3. Salin `.env.example` menjadi `.env`.
-4. Pasang PostgreSQL dan isi data latihan: lihat [bab 7.1](bab-07-sql-dasar/materi.md). Bab 1–6 belum
+4. Nyalakan PostgreSQL dengan Docker (`docker compose up -d` dari root repo) dan isi data latihan: lihat [bab 7.1](bab-07-sql-dasar/materi.md). Bab 1–6 belum
    butuh database.
 
 ## Isi setiap bab

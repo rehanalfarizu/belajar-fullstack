@@ -32,8 +32,9 @@ laravel --version
   berbeda.
 - Jangan commit `.env`.
 - Commit `.env.example` tanpa secret.
-- Jangan mengandalkan XAMPP sebagai satu-satunya cara memahami PHP; pahami juga
-  `php`, `composer`, web server, database, dan process secara terpisah.
+- Repo ini tidak memakai XAMPP/Laragon. PHP lewat Laravel Herd, database PostgreSQL lewat Docker
+  ([STANDAR-LINGKUNGAN.md](../../STANDAR-LINGKUNGAN.md)). Pahami `php`, `composer`, web server, database,
+  dan process sebagai bagian yang terpisah.
 
 Panduan instalasi resmi selalu menjadi sumber utama:
 [Laravel Installation](https://laravel.com/docs/13.x/installation).
@@ -49,7 +50,6 @@ Pilih **satu** jalur. Jangan campur-campur.
 | **Laravel Herd** (macOS/Windows) | Paling cepat, tanpa konfigurasi | Sudah termasuk PHP, Composer, web server lokal |
 | **PHP + Composer manual** | Ingin paham tiap komponen | `brew install php composer` (macOS), paket `php-cli` (Linux) |
 | **Laravel installer** | Terbiasa dengan `laravel new` | `composer global require laravel/installer` |
-| **Laragon / XAMPP** | Windows, sudah terbiasa | Pastikan versi PHP-nya 8.3+ |
 
 Jalur paling sederhana dan dipakai di seluruh praktikum ini hanya butuh PHP dan
 Composer:

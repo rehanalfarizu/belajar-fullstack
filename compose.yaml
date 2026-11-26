@@ -1,0 +1,47 @@
+# Layanan pengembangan lokal untuk semua kelas (standar repo ini).
+# Nyalakan:   docker compose up -d
+# Matikan:    docker compose stop          (data tetap ada)
+# Hapus total: docker compose down -v       (data ikut terhapus)
+#
+# Kredensial di bawah HANYA untuk laptop sendiri. Port hanya dibuka untuk 127.0.0.1,
+# jadi tidak bisa diakses dari komputer lain di jaringan yang sama.
+name: belajar-fullstack
+
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: belajar
+      POSTGRES_PASSWORD: belajar
+      POSTGRES_DB: perpus
+      TZ: Asia/Jakarta
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - data-postgres:/var/lib/postgresql/data
+      - ./infra/postgres/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U belajar -d perpus"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  pgadmin:
+    image: dpage/pgadmin4:9.19
+    environment:
+      PGADMIN_DEFAULT_EMAIL: belajar@lokal.dev
+      PGADMIN_DEFAULT_PASSWORD: belajar
+      PGADMIN_CONFIG_SERVER_MODE: "False"
+      PGADMIN_CONFIG_MASTER_PASSWORD_REQUIRED: "False"
+    ports:
+      - "127.0.0.1:5050:80"
+    volumes:
+      - data-pgadmin:/var/lib/pgadmin
+      - ./infra/pgadmin/servers.json:/pgadmin4/servers.json:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  data-postgres:
+  data-pgadmin:

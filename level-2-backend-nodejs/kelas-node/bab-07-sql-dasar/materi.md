@@ -7,36 +7,45 @@ Sampai bab 6, data hilang setiap server dimatikan, karena disimpan di array. Apl
 data di **database**. Kelas ini memakai **PostgreSQL**, database relasional yang paling banyak diminta di
 lowongan backend dan gratis.
 
-## 7.1 Memasang PostgreSQL di Mac (sekali saja)
+## 7.1 Menyalakan PostgreSQL dengan Docker (sekali saja)
 
-```bash
-brew install postgresql@17
-brew services start postgresql@17
-echo 'export PATH="/opt/homebrew/opt/postgresql@17/bin:$PATH"' >> ~/.zshrc
-source ~/.zshrc
-psql --version
-```
+Repo ini memakai standar yang sama dengan kebanyakan tim: layanan pendukung seperti database dijalankan
+dengan **Docker**, bukan dipasang langsung ke laptop (dan bukan lewat XAMPP/Laragon). Semua orang di tim
+mendapat versi database yang sama persis, dan laptop tetap bersih. Penjelasan lengkapnya di
+[STANDAR-LINGKUNGAN.md](../../../STANDAR-LINGKUNGAN.md).
 
-Buat pengguna dan database khusus latihan:
+1. Pasang **Docker Desktop** (docker.com/products/docker-desktop), buka aplikasinya sampai ikon paus di
+   menu bar berhenti bergerak.
+2. Dari **folder root repo** (yang berisi `compose.yaml`):
 
-```bash
-psql postgres -c "CREATE ROLE belajar LOGIN PASSWORD 'belajar' CREATEDB;"
-psql postgres -c "CREATE DATABASE perpus OWNER belajar;"
-```
+   ```bash
+   docker compose up -d
+   docker compose ps          # tunggu sampai db berstatus "healthy"
+   ```
 
-Isi `.env` di folder `kelas-node` (salinan `.env.example`) sudah cocok dengan nama dan password di atas.
-Lalu isi database dengan data latihan:
+3. Isi database dengan data latihan, dari folder `kelas-node` (salin `.env.example` menjadi `.env` dulu
+   kalau belum):
 
-```bash
-cd level-2-backend-nodejs/kelas-node
-npm run seed
-```
+   ```bash
+   cd level-2-backend-nodejs/kelas-node
+   npm run seed
+   ```
 
 Hasilnya: `Database siap: 12 buku, 6 anggota.` Jalankan `npm run seed` lagi kapan pun data latihan
 berantakan. Perintah itu menghapus dan membuat ulang semua tabel.
 
-Kalau lebih suka aplikasi bergrafis, Postgres.app (postgresapp.com) juga bisa. Untuk melihat isi tabel
-tanpa terminal, pakai TablePlus atau ekstensi PostgreSQL di VS Code.
+**pgAdmin** (tampilan grafis untuk database) ikut menyala di `http://localhost:5050`. Server "Lokal
+(Docker)" sudah terdaftar. Saat diminta password, isi `belajar`.
+
+| Perintah | Arti |
+|---|---|
+| `docker compose up -d` | Nyalakan database dan pgAdmin di latar belakang |
+| `docker compose stop` | Matikan (data tetap ada). Lakukan setelah belajar supaya RAM tidak terpakai. |
+| `docker compose logs db` | Lihat log database kalau ada masalah |
+| `docker compose down -v` | Hapus semuanya **termasuk data** |
+
+Kalau sudah terlanjur memasang PostgreSQL lewat Homebrew, matikan dulu (`brew services stop postgresql@17`),
+karena keduanya berebut port 5432.
 
 ## 7.2 Tabel, baris, kolom
 
@@ -69,9 +78,10 @@ kembar, `kategori` hanya tiga pilihan.
 
 ## 7.3 Membaca data: `SELECT`
 
-Cara mencoba: `psql "$DATABASE_URL"` (atau `psql postgres://belajar:belajar@localhost:5432/perpus`), lalu
-ketik query diakhiri `;`. Keluar dengan `\q`. Atau jalankan satu file:
-`psql "$DATABASE_URL" -a -f contoh/01-select.sql`.
+Cara mencoba: buka konsol database dengan `docker compose exec db psql -U belajar -d perpus` (dari root
+repo), lalu ketik query diakhiri `;`. Keluar dengan `\q`. Untuk menjalankan satu file (dari root repo):
+`docker compose exec -T db psql -U belajar -d perpus -a < level-2-backend-nodejs/kelas-node/bab-07-sql-dasar/contoh/01-select.sql`.
+Atau buka Query Tool di pgAdmin dan tempel isinya.
 
 Kode: `contoh/01-select.sql`. Hasilnya (`-a` menampilkan query sebelum hasilnya):
 
@@ -234,7 +244,7 @@ Kerjakan sampai semua uji lulus. Jangan ubah file `.test.mjs`. Jawaban yang buka
 
 File: [`latihan/00-pemanasan.sql`](latihan/00-pemanasan.sql)
 
-Pasang PostgreSQL, buat role dan database, jalankan `npm run seed`. Masuk ke `psql`, ketik `\dt` (daftar tabel) dan `\d buku` (struktur tabel buku), lalu ketik ulang semua query `contoh/01-select.sql` satu per satu.
+Nyalakan database dengan `docker compose up -d`, jalankan `npm run seed`. Masuk ke `psql` (`docker compose exec db psql -U belajar -d perpus`), ketik `\dt` (daftar tabel) dan `\d buku` (struktur tabel buku), lalu ketik ulang semua query `contoh/01-select.sql` satu per satu.
 
 **Selesai kalau:**
 - [ ] `npm run seed` menampilkan `Database siap: 12 buku, 6 anggota.`

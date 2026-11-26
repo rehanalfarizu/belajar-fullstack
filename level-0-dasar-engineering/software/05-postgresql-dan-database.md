@@ -1,5 +1,8 @@
 # 📦 Software 05 — PostgreSQL & Database Tools
 
+> Standar repo ini: database dijalankan dengan `docker compose up -d` dari root repo. Lihat
+> [STANDAR-LINGKUNGAN.md](../../STANDAR-LINGKUNGAN.md). Panduan di bawah adalah bahan lama.
+
 ## Apa itu PostgreSQL?
 
 **PostgreSQL** = Open-source relational database paling powerful. Favorit di kalangan production apps.

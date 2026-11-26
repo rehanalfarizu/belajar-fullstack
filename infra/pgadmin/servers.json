@@ -1,0 +1,13 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Lokal (Docker)",
+      "Group": "Belajar Fullstack",
+      "Host": "db",
+      "Port": 5432,
+      "MaintenanceDB": "postgres",
+      "Username": "belajar",
+      "SSLMode": "prefer"
+    }
+  }
+}

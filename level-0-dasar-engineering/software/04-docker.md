@@ -1,5 +1,8 @@
 # 📦 Software 04 — Docker
 
+> Standar repo ini: database dijalankan dengan `docker compose up -d` dari root repo. Lihat
+> [STANDAR-LINGKUNGAN.md](../../STANDAR-LINGKUNGAN.md). Panduan di bawah adalah bahan lama.
+
 ## Apa itu Docker?
 
 **Docker** = Platform untuk packaging aplikasi + environment-nya dalam **container**.

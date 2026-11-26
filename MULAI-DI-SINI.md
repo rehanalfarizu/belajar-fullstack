@@ -48,6 +48,13 @@ Jadwal per minggu ada di dokumen **Rencana 20 Minggu**
 ([buka](https://claude.ai/artifact/KaJhiJsPkxKhs5RMYqa5Zk)). Pindah langkah hanya kalau bukti lulus kelas
 itu sudah bisa kamu tunjukkan. Kalau terlambat, geser jadwalnya, jangan lompati buktinya.
 
+## Alat yang dipakai
+
+Semua kelas memakai satu standar: bahasa pemrograman dipasang di laptop, database dijalankan dengan
+Docker (`docker compose up -d` dari root repo), tanpa XAMPP/Laragon. Daftar alat, cara pasang, dan
+masalah yang sering terjadi ada di [STANDAR-LINGKUNGAN.md](STANDAR-LINGKUNGAN.md). Docker baru dibutuhkan
+mulai Kelas Node bab 7.
+
 ## Cara belajar supaya masuk ke otak
 
 1. **Tebak dulu, baru jalankan.** Sebelum membuka hasil di browser, tulis tebakanmu. Salah tebak adalah

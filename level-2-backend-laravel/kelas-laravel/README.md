@@ -5,6 +5,11 @@
 > `kunci.md`) **sebelum** kamu sampai di sini. Langkah alternatif 6 di [MULAI-DI-SINI.md](../../MULAI-DI-SINI.md),
 > setelah kelas TypeScript (atau langsung setelah JavaScript).
 
+## Alat
+
+Laravel Herd (PHP + Composer) dan PostgreSQL dari Docker (database `perpus_laravel`), tanpa XAMPP/Laragon.
+Lihat [STANDAR-LINGKUNGAN.md](../../STANDAR-LINGKUNGAN.md).
+
 ## Tujuan
 
 Jalur backend alternatif dengan PHP dan Laravel. Konsepnya sama dengan Node: routing, validasi, database, autentikasi. Pilih satu sebagai fokus pertama, yang lain belakangan.

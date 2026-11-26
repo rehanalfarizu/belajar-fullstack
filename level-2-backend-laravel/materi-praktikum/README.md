@@ -60,11 +60,11 @@ belajar-laravel/
 ├── php --version           # PHP 8.3+ (Laravel 13 dan 12)
 ├── composer --version      # Composer 2+
 ├── laravel --version       # Laravel installer (global)
-└── mysql --version         # atau MariaDB via XAMPP/Laragon
+└── docker compose ps       # PostgreSQL dari compose.yaml di root repo
 ```
 
 Download:
-- **PHP** — sudah include di XAMPP/Laragon/Herd
+- **PHP** — sudah termasuk di Laravel Herd (standar repo: [STANDAR-LINGKUNGAN.md](../../STANDAR-LINGKUNGAN.md))
 - **Composer** — https://getcomposer.org/
 - **Laravel Installer** — `composer global require laravel/installer`
 

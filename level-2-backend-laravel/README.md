@@ -213,7 +213,7 @@ Sebelum mulai level ini, pastikan kamu sudah:
 - [ ] Selesai **LEVEL 1** (HTML, CSS, JavaScript dasar)
 - [ ] Paham konsep **HTTP request/response** (METHOD, URL, header, body)
 - [ ] Paham konsep **database relasional** (tabel, kolom, primary key, foreign key) — pengantar ada di LEVEL 2 Node
-- [ ] XAMPP / Laragon / Herd terinstall (untuk local development)
+- [ ] Laravel Herd terinstall, dan database PostgreSQL menyala lewat Docker ([standar repo](../STANDAR-LINGKUNGAN.md))
 - [ ] Composer terinstall (package manager PHP)
 
 ---
