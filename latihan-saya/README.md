@@ -1,61 +1,31 @@
 # Latihan Saya
 
-Folder ini milikmu. Semua kode dan jawaban latihan ditulis di sini.
-Folder `LEVEL-*` adalah bahan: dibaca, tidak diedit. Dengan begitu bahan tetap
-bersih, dan riwayat Git di folder ini menunjukkan perjalanan belajarmu.
+Folder ini milikmu: jurnal belajar dan latihan yang **tidak** punya tempat di kelas.
+
+Latihan kelas dikerjakan langsung di folder `latihan/` setiap bab, karena file soal dan uji otomatisnya
+sudah disiapkan di sana (Kelas HTML, CSS, JavaScript, Node, React, dan kelas berikutnya). Jadi riwayat
+Git-mu tetap menunjukkan perjalanan belajar, di folder kelas maupun di sini.
 
 Panduan menulis kode dan menyusun folder:
 [Kode yang Rapi dan Folder yang Teratur](../level-0-dasar-engineering/materi-teori/06-kode-rapi-dan-struktur-folder.md).
 
 ## Struktur
 
-Folder dibuat sendiri saat minggunya tiba, bukan sekarang semuanya.
-
 ```text
 latihan-saya/
-├── README.md                ← kamu di sini
-├── JURNAL.md                ← satu entri setiap sesi
-├── .prettierrc.json         ← aturan format otomatis
-│
-├── 01-fondasi/              Minggu 1–2
-│   ├── minggu-01/
-│   │   └── catatan-git.md          perintah Git yang dicoba + hasilnya
-│   └── minggu-02/
-│
-├── 02-javascript/           Minggu 3–7
-│   ├── minggu-03/
-│   │   ├── 01-kalkulator-sederhana.js
-│   │   ├── 02-cek-bilangan.js
-│   │   └── 03-fizzbuzz.js
-│   ├── ...
-│   └── minggu-07/
-│       ├── todo-list-browser/      mini proyek = satu folder
-│       │   ├── index.html
-│       │   ├── style.css
-│       │   └── app.js
-│       └── kasir-rapi.js           soal refactor
-│
-├── 03-backend/              Minggu 8–11
-│   ├── minggu-08/ ... minggu-11/   latihan per soal
-│   └── api-catatan/                proyek yang tumbuh tiap minggu
-│
-├── 04-frontend/             Minggu 12–14
-│   ├── minggu-12/ ... minggu-14/
-│   └── web-catatan/
-│
-└── membaca-dokumen/         jawaban soal ERD/PRD (Minggu 10 dan 15)
+├── README.md          ← kamu di sini
+├── JURNAL.md          ← satu entri setiap sesi
+├── .prettierrc.json   ← aturan format otomatis
+├── 01-fondasi/        catatan Git dan latihan Level 0
+└── inggris-tmu/       latihan bahasa Inggris
 ```
 
-Proyek portofolio (Minggu 15–18) dibuat di **repo GitHub terpisah**, karena itu
-yang akan kamu tunjukkan ke perusahaan.
-
-**Pengecualian: HTML.** Latihan HTML dikerjakan langsung di folder `latihan/` setiap bab
-[Kelas HTML](../level-1-dasar-web/kelas-html/README.md), karena file soalnya sudah disiapkan di sana.
-Folder ini tetap dipakai untuk `JURNAL.md` dan latihan topik lain.
+Tambahkan folder baru di sini hanya untuk latihan di luar kelas, misalnya soal dari
+[modul logika](../modul-logika-problem-solving/README.md) yang ingin kamu ulang dari nol. Proyek portofolio
+dan proyek mandiri dibuat di **repo GitHub terpisah**, karena itu yang akan kamu tunjukkan ke perusahaan.
 
 ## Aturan penamaan
 
-- Folder minggu memakai dua digit: `minggu-03`, bukan `minggu3`.
 - Nama file latihan = nama file soalnya. `soal/03-fizzbuzz.md` dikerjakan di
   `03-fizzbuzz.js`. Jadi kamu selalu tahu file ini menjawab soal yang mana.
 - Satu soal = satu file. Mini proyek = satu folder.
@@ -67,10 +37,10 @@ Folder ini tetap dipakai untuk `JURNAL.md` dan latihan topik lain.
 
 1. Buka `JURNAL.md`, baca entri paling atas, terutama baris **Mulai dari**.
 2. Tulis dari ingatan apa yang kamu pelajari sesi kemarin (tanpa membuka file).
-3. Buat folder minggu kalau belum ada.
+3. Buka `MULAI-DI-SINI.md` dan bab yang sedang dikerjakan.
 
-**Inti sesi (75 menit)** — ikuti format di rencana 20 minggu: baca soal → tebak
-output → tulis kode dari file kosong → coba input aneh.
+**Inti sesi (75 menit)** — baca materi → tebak hasil → kerjakan latihan → jalankan uji →
+coba input aneh.
 
 **Menutup sesi (10 menit)**
 

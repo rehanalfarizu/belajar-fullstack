@@ -57,17 +57,19 @@ Setiap level sekarang memiliki latihan mandiri tanpa solusi:
 
 ## Arti folder
 
+Setiap level berisi satu atau dua **kelas**. Satu bab = satu folder:
+
 ```text
-materi-teori/       konsep dan model mental
-materi-praktikum/
-  soal/             requirement dan kasus yang harus diselesaikan
-  code/             starter; bagian TODO milik pelajar
-  contoh/           solusi referensi, bukan satu-satunya jawaban
-materi-tutorial/    proyek/integrasi bertahap
-tutorial/           panduan end-to-end
-software/           setup alat
-final-project/      capstone dan definition of done
+kelas-xxx/bab-NN-.../
+  materi.md     penjelasan, kode contoh, hasil asli saat kode dijalankan
+  contoh/       kode contoh untuk dijalankan dan diubah
+  latihan/      file soal siap diisi, sebagian besar dengan uji otomatis
+  kunci.md      kunci, dibuka terakhir
+  kunci-kode/   kunci yang panjang, dalam bentuk file
 ```
+
+Level yang kelasnya masih "kerangka" masih menyimpan bahan lama (`materi-teori/`, `materi-praktikum/`,
+`tutorial/`, `software/`). Bahan itu dipindah ke kelas lalu dihapus saat kelasnya dibuat.
 
 ## Standar belajar
 
