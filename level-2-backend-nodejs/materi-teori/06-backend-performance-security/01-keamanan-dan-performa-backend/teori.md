@@ -102,7 +102,7 @@ dan sering ditanyakan di interview.
 ### 4. Kerjakan yang bisa paralel secara bersamaan
 
 Dua query yang tidak saling bergantung: `Promise.all`, bukan dua `await` berurutan (lihat
-[async dan await](../../../../level-1-dasar-web/materi-teori/03-javascript-fundamental/08-async-dan-await/teori.md)).
+[async dan await](../../../../level-1-dasar-web/kelas-javascript/README.md)).
 
 ### 5. Ukur dulu, baru optimasi
 

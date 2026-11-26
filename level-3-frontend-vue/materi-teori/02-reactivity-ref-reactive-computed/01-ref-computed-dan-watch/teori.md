@@ -1,7 +1,7 @@
 # Reaktivitas: ref, reactive, computed, dan watch
 
 > Waktu baca: 25 menit. Prasyarat: [template dan directive](../../01-vue-dan-template-syntax/01-template-dan-directive/teori.md)
-> dan [array method](../../../../level-1-dasar-web/materi-teori/03-javascript-fundamental/04-array-dan-method-array/teori.md).
+> dan [array method](../../../../level-1-dasar-web/kelas-javascript/README.md).
 
 ## Kenapa ini penting
 

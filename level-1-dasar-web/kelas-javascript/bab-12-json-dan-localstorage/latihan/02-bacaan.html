@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Bab 12 Level 2: 02-bacaan</title>
+  <script src="02-bacaan.js" defer></script>
+</head>
+<body>
+  <!--
+    JavaScript Bab 12 · Level 2: Daftar bacaan tersimpan
+
+    Daftar bacaan pribadi: tambah judul lewat form, setiap judul punya checkbox "sudah dibaca"
+    dan tombol "Hapus". Data berupa array objek { id, judul, selesai } yang tersimpan di
+    localStorage. Pakai delegasi event untuk checkbox dan tombol, dan crypto.randomUUID() untuk
+    id. Tampilkan "3 dari 5 selesai".
+
+    Selesai kalau:
+    - Setelah dimuat ulang, judul dan status centang tetap.
+    - Hapus dan centang bekerja lewat delegasi.
+    - Ringkasan jumlah selesai benar.
+  -->
+
+  <form id="form">
+    <label for="judul">Judul</label>
+    <input type="text" id="judul" name="judul" required>
+    <button type="submit">Tambah</button>
+  </form>
+  <p id="ringkas" aria-live="polite"></p>
+  <ul id="daftar"></ul>
+</body>
+</html>

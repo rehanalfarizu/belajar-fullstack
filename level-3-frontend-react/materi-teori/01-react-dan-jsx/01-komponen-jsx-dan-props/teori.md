@@ -4,8 +4,8 @@
 > ([panduan setup](../../../software/01-react-dan-vite-install.md)) dan ketik contohnya di
 > `src/App.jsx`. Contoh di sini dicek dengan React 19 di browser Chromium.
 >
-> Prasyarat: [DOM dan event](../../../../level-1-dasar-web/materi-teori/03-javascript-fundamental/11-dom-dan-event/teori.md)
-> (terutama bagian "data → render") dan [object dan destructuring](../../../../level-1-dasar-web/materi-teori/03-javascript-fundamental/06-object-dan-destructuring/teori.md).
+> Prasyarat: [DOM dan event](../../../../level-1-dasar-web/kelas-javascript/README.md)
+> (terutama bagian "data → render") dan [object dan destructuring](../../../../level-1-dasar-web/kelas-javascript/README.md).
 
 ## Kenapa ini penting
 

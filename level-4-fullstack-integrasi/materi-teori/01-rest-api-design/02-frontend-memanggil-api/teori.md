@@ -1,6 +1,6 @@
 # Frontend Memanggil API: fetch, axios, dan Satu Pintu untuk Semua Request
 
-> Waktu baca: 20 menit. Prasyarat: [async dan await](../../../../level-1-dasar-web/materi-teori/03-javascript-fundamental/08-async-dan-await/teori.md),
+> Waktu baca: 20 menit. Prasyarat: [async dan await](../../../../level-1-dasar-web/kelas-javascript/README.md),
 > [useEffect dan mengambil data](../../../../level-3-frontend-react/materi-teori/02-react-hooks/02-useeffect-dan-mengambil-data/teori.md),
 > dan [kontrak API](../01-kontrak-api-dan-format-response/teori.md).
 

@@ -1,7 +1,7 @@
 # Node.js, Modul, dan npm: JavaScript di Luar Browser
 
 > Waktu baca: 25 menit. Prasyarat: semua topik JavaScript Fase 2, terutama
-> [async dan await](../../../../level-1-dasar-web/materi-teori/03-javascript-fundamental/08-async-dan-await/teori.md).
+> [async dan await](../../../../level-1-dasar-web/kelas-javascript/README.md).
 
 ## Kenapa ini penting
 

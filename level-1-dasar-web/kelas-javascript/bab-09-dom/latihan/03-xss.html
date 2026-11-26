@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Bab 9 Level 3: 03-xss</title>
+  <script src="03-xss.js" defer></script>
+</head>
+<body>
+  <!--
+    JavaScript Bab 9 · Level 3: Buktikan XSS, lalu tutup
+
+    File .js berisi data komentar yang salah satunya "jahat". Kodenya memakai innerHTML.
+    Jalankan dan catat di jawaban.md apa yang terjadi (perhatikan Console dan gambar yang
+    rusak). Lalu ubah kodenya dengan createElement dan textContent sehingga komentar jahat
+    tampil sebagai teks biasa. Ini hanya boleh diuji di halamanmu sendiri.
+
+    Selesai kalau:
+    - Sebelum diperbaiki: Console mencetak pesan dari komentar jahat.
+    - Sesudah: komentar jahat tampil sebagai teks, Console bersih.
+  -->
+
+  <h1>Komentar</h1>
+  <ul id="komentar"></ul>
+</body>
+</html>

@@ -254,6 +254,6 @@ Programmer yang bisa bekerja mandiri juga menguasai:
 
 ## Lanjut
 
-- Jalur JavaScript: [materi teori JavaScript](../../../../level-1-dasar-web/materi-teori/03-javascript-fundamental/README.md).
+- Jalur JavaScript: [materi teori JavaScript](../../../../level-1-dasar-web/kelas-javascript/README.md).
 - Jalur PHP: [materi teori PHP dasar](../../../../level-2-backend-laravel/materi-teori/01-php-dasar/README.md).
 - Latihan konsep dengan tes otomatis: [modul logika](../../../../modul-logika-problem-solving/README.md).

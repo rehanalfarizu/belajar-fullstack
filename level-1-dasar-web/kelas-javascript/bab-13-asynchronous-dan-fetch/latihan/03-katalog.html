@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Bab 13 Level 3: 03-katalog</title>
+  <script src="03-katalog.js" defer></script>
+</head>
+<body>
+  <!--
+    JavaScript Bab 13 · Level 3: Katalog dari JSON dengan empat keadaan
+
+    File buku.json di folder latihan berisi 8 buku. Buat halaman yang memuat data itu dengan
+    fetch saat halaman dibuka, menampilkan empat keadaan, dan punya pencarian (bab 10) yang
+    menyaring data yang sudah dimuat tanpa fetch ulang. Uji keadaan error dengan mengganti nama
+    file, keadaan kosong dengan membuat kosong.json berisi [], dan keadaan memuat dengan
+    DevTools → Network → Throttling "Slow 4G".
+
+    Selesai kalau:
+    - Keempat keadaan terlihat dan diuji.
+    - Pencarian tidak memanggil fetch lagi (cek tab Network).
+    - Tombol "Coba lagi" muncul saat error.
+  -->
+
+  <h1>Katalog</h1>
+  <label for="cari">Cari</label>
+  <input type="search" id="cari">
+  <p id="status" role="status"></p>
+  <ul id="daftar"></ul>
+</body>
+</html>

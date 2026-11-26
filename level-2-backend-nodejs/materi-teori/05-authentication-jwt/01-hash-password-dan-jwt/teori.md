@@ -180,7 +180,7 @@ app.delete("/api/produk/:id", wajibLogin, wajibPeran("admin"), hapusProduk);
 ```
 
 `wajibPeran` adalah fungsi yang mengembalikan middleware: pola fungsi pabrik dan closure dari
-[topik callback](../../../../level-1-dasar-web/materi-teori/03-javascript-fundamental/07-callback-dan-higher-order/teori.md).
+[topik callback](../../../../level-1-dasar-web/kelas-javascript/README.md).
 
 ### Otorisasi kepemilikan
 

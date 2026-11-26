@@ -11,7 +11,7 @@ Folder ini berisi panduan **tutorial step-by-step** untuk belajar HTML, CSS, dan
 | 01 | [Setup Workspace Web Developer](./01-setup-workspace.md) | Install semua software & konfigurasi VSCode |
 | 02 | HTML: pakai [Kelas HTML](../kelas-html/README.md) | Tutorial HTML lama sudah diganti kelas ini |
 | 03 | CSS: pakai [Kelas CSS](../kelas-css/README.md) | Tutorial CSS lama sudah diganti kelas ini |
-| 04 | [JavaScript Interaktif](./04-javascript-interaktif.md) | Tambah interaksi dengan JS |
+| 04 | [JavaScript Interaktif](../kelas-javascript/README.md) | Tambah interaksi dengan JS |
 | 05 | [Debug dengan Chrome DevTools](./05-debug-chrome-devtools.md) | Inspect element, read console, breakpoint |
 | 06 | [Project Pertama: Portfolio Sederhana](./06-project-portfolio.md) | Gabungkan HTML + CSS + JS |
 | 07 | [Git & GitHub Fundamental](../../level-0-dasar-engineering/tutorial/02-git-collaboration-workflow.md) | Version control dengan Git & GitHub |
@@ -23,7 +23,7 @@ Selain tabel di atas, folder ini punya tiga tutorial lain (penomoran awalnya tum
 
 - [Memulai Perjalanan Web Development](./01-memulai-perjalanan.md)
 - [Command Line Fundamental](../../level-0-dasar-engineering/tutorial/03-command-line-mastery.md)
-- [JavaScript untuk Pemula](./03-javascript-untuk-pemula.md)
+- [JavaScript untuk Pemula](../kelas-javascript/README.md)
 
 ---
 
@@ -43,7 +43,6 @@ Selain tabel di atas, folder ini punya tiga tutorial lain (penomoran awalnya tum
 ```
 tutorial/
 ├── 01-setup-workspace.md        → Teori + Langkah installasi
-├── 04-javascript-interaktif.md  → Teori + Praktik
 ├── 05-debug-chrome-devtools.md  → Teori + Praktik
 └── 06-project-portfolio.md      → Mini project menggabungkan semua
 ```

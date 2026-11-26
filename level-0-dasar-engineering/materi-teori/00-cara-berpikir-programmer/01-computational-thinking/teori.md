@@ -182,5 +182,5 @@ Lalu tulis pseudocode. Baru kemudian buka editor.
 - Pendalaman: [Cara berpikir saat memecahkan masalah](../../../../modul-logika-problem-solving/00-cara-berpikir.md)
   (langkah Pólya, tabel telusur, metode dua dugaan).
 - Praktik pertama: [soal logika 01, nilai huruf](../../../../modul-logika-problem-solving/soal/01-nilai-huruf.md)
-  dan [FizzBuzz](../../../../level-1-dasar-web/materi-praktikum/03-latihan-javascript/soal/03-fizzbuzz.md).
+  dan [FizzBuzz](../../../../level-1-dasar-web/kelas-javascript/bab-17-proyek-latihan/soal/03-fizzbuzz.md).
 - Topik berikutnya: [Membaca kode](../02-membaca-kode/teori.md).

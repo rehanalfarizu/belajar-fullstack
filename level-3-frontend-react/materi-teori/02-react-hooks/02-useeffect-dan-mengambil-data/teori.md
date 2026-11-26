@@ -1,7 +1,7 @@
 # useEffect dan Mengambil Data dari API
 
 > Waktu baca: 30 menit. Prasyarat: [state dan event](../01-state-dan-event/teori.md) dan
-> [async dan await](../../../../level-1-dasar-web/materi-teori/03-javascript-fundamental/08-async-dan-await/teori.md).
+> [async dan await](../../../../level-1-dasar-web/kelas-javascript/README.md).
 > Semua perilaku di bawah dicek dengan React 19 dan server API lokal.
 
 ## Kenapa ini penting

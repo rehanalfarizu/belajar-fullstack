@@ -1,6 +1,6 @@
 # PHP Modern untuk yang Sudah Belajar JavaScript
 
-> Waktu baca: 25 menit. Prasyarat: [JavaScript fundamental](../../../../level-1-dasar-web/materi-teori/03-javascript-fundamental/00-mulai-di-sini.md),
+> Waktu baca: 25 menit. Prasyarat: [JavaScript fundamental](../../../../level-1-dasar-web/kelas-javascript/README.md),
 > terutama fungsi, array method, class, dan error handling. Semua contoh di sini dijalankan
 > dengan PHP 8.3.
 

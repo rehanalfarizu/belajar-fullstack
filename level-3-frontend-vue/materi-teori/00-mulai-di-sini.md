@@ -6,8 +6,8 @@ sungguhan serta server lokal yang sengaja diperlambat untuk menguji request yang
 (Pengujian memakai komponen dengan template berupa teks. Perilakunya sama dengan file `.vue` di
 proyek Vite.)
 
-Sebelum mulai, pastikan topik [DOM dan event](../../level-1-dasar-web/materi-teori/03-javascript-fundamental/11-dom-dan-event/teori.md)
-dan [async dan await](../../level-1-dasar-web/materi-teori/03-javascript-fundamental/08-async-dan-await/teori.md)
+Sebelum mulai, pastikan topik [DOM dan event](../../level-1-dasar-web/kelas-javascript/README.md)
+dan [async dan await](../../level-1-dasar-web/kelas-javascript/README.md)
 sudah dipahami.
 
 | No | Topik | Soal praktikum pasangannya |

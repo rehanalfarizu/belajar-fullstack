@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Bab 9 Level 2: 02-tabel</title>
+  <style>
+    table, th, td { border: 1px solid #94a3b8; border-collapse: collapse; padding: 4px 8px; }
+    .terlambat { background-color: #fee2e2; }
+  </style>
+  <script src="02-tabel.js" defer></script>
+</head>
+<body>
+  <!--
+    JavaScript Bab 9 · Level 2: Tabel dari array objek
+
+    Render array peminjaman menjadi baris tbody tabel (kolom: Nama, Judul, Jatuh tempo). Baris
+    yang terlambat: true diberi class terlambat. Di tfoot, tampilkan jumlah yang terlambat.
+    Pakai pola fungsi render(data).
+
+    Selesai kalau:
+    - Empat baris tampil, dua bertanda terlambat.
+    - tfoot menampilkan Terlambat: 2.
+    - Tidak memakai innerHTML.
+  -->
+
+  <table>
+    <caption>Peminjaman aktif</caption>
+    <thead>
+      <tr><th scope="col">Nama</th><th scope="col">Judul</th><th scope="col">Jatuh tempo</th></tr>
+    </thead>
+    <tbody id="isi"></tbody>
+    <tfoot>
+      <tr><td colspan="3" id="ringkas"></td></tr>
+    </tfoot>
+  </table>
+</body>
+</html>

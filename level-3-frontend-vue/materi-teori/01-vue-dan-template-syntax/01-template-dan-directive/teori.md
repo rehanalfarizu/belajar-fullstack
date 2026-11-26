@@ -1,6 +1,6 @@
 # Vue: Template dan Directive
 
-> Waktu baca: 20 menit. Prasyarat: [DOM dan event](../../../../level-1-dasar-web/materi-teori/03-javascript-fundamental/11-dom-dan-event/teori.md).
+> Waktu baca: 20 menit. Prasyarat: [DOM dan event](../../../../level-1-dasar-web/kelas-javascript/README.md).
 > Contoh di jalur Vue diuji dengan Vue 3.5 di Chromium.
 
 ## Kenapa ini penting

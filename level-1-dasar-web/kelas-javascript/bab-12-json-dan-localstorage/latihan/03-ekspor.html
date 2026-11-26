@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Bab 12 Level 3: 03-ekspor</title>
+  <script src="03-ekspor.js" defer></script>
+</head>
+<body>
+  <!--
+    JavaScript Bab 12 · Level 3: Ekspor dan impor
+
+    Kembangkan Level 2 dengan tombol "Ekspor" yang menampilkan seluruh data sebagai teks JSON
+    rapi (JSON.stringify(data, null, 2)) di sebuah textarea, dan tombol "Impor" yang membaca
+    JSON dari textarea itu dan mengganti data. Impor harus menolak teks yang bukan JSON valid,
+    bukan array, atau berisi objek tanpa judul bertipe string, dengan pesan yang jelas, tanpa
+    merusak data yang ada.
+
+    Selesai kalau:
+    - Ekspor lalu impor menghasilkan data yang sama.
+    - Tiga jenis masukan salah ditolak dengan pesan berbeda.
+    - Data lama utuh setelah impor yang gagal.
+  -->
+
+  <!-- salin isi Level 2 ke sini, lalu tambahkan: -->
+  <label for="json">Data JSON</label>
+  <textarea id="json" rows="8" cols="50"></textarea>
+  <button type="button" id="ekspor">Ekspor</button>
+  <button type="button" id="impor">Impor</button>
+  <p id="pesan" aria-live="polite"></p>
+</body>
+</html>

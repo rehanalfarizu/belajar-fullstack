@@ -4,7 +4,7 @@ Setiap topik berisi `teori.md`, `soal-teori.md` (dijawab di kertas), dan `kunci-
 Contoh sudah dijalankan di browser Chromium dengan React 19 dan React Router 7, termasuk klik dan
 isian sungguhan serta server API lokal.
 
-Sebelum mulai, pastikan topik [DOM dan event](../../level-1-dasar-web/materi-teori/03-javascript-fundamental/11-dom-dan-event/teori.md)
+Sebelum mulai, pastikan topik [DOM dan event](../../level-1-dasar-web/kelas-javascript/README.md)
 sudah dipahami. React adalah jawaban untuk kerepotan di topik itu.
 
 | No | Topik | Praktikum pasangannya | Rencana |

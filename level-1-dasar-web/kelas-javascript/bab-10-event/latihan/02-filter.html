@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Bab 10 Level 2: 02-filter</title>
+  <script src="02-filter.js" defer></script>
+</head>
+<body>
+  <!--
+    JavaScript Bab 10 · Level 2: Filter kategori dan pencarian
+
+    Katalog berisi buku dengan kategori. Ada kotak pencarian dan select kategori ("semua",
+    "fiksi", "nonfiksi"). Daftar menampilkan buku yang cocok dengan keduanya. Simpan pilihan di
+    satu objek keadaan = { kata: "", kategori: "semua" }, ubah objek itu di setiap event, lalu
+    panggil render(). Kalau tidak ada yang cocok, tampilkan "Tidak ada buku yang cocok."
+
+    Selesai kalau:
+    - Pencarian dan kategori bekerja bersamaan.
+    - Pesan kosong muncul saat tidak ada yang cocok.
+  -->
+
+  <label for="cari">Cari</label>
+  <input type="search" id="cari">
+  <label for="kategori">Kategori</label>
+  <select id="kategori">
+    <option value="semua">Semua</option>
+    <option value="fiksi">Fiksi</option>
+    <option value="nonfiksi">Nonfiksi</option>
+  </select>
+  <ul id="hasil"></ul>
+  <p id="kosong"></p>
+</body>
+</html>

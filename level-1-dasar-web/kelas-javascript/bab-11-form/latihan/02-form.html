@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Bab 11 Level 2: 02-form</title>
+  <style>
+    .error { color: #b91c1c; }
+    [aria-invalid=true] { border: 2px solid #b91c1c; }
+  </style>
+  <script src="02-form.js" defer></script>
+</head>
+<body>
+  <!--
+    JavaScript Bab 11 · Level 2: Form peminjaman lengkap
+
+    Pakai fungsi validasiPinjam dari Level 1 (salin ke file .js ini). Tampilkan pesan error di
+    bawah setiap isian dengan aria-invalid dan aria-describedby, fokus ke isian pertama yang
+    salah. Kalau benar, tambahkan peminjaman ke daftar di bawah form (pola render) dan kosongkan
+    form.
+
+    Selesai kalau:
+    - Error tampil di bawah isian yang tepat.
+    - Peminjaman yang benar masuk daftar.
+    - Bisa dipakai sepenuhnya dengan keyboard.
+  -->
+
+  <form id="form" novalidate>
+    <div>
+      <label for="nama">Nama</label>
+      <input type="text" id="nama" name="nama" aria-describedby="nama-error">
+      <p id="nama-error" class="error"></p>
+    </div>
+    <div>
+      <label for="nim">NIM</label>
+      <input type="text" id="nim" name="nim" aria-describedby="nim-error">
+      <p id="nim-error" class="error"></p>
+    </div>
+    <div>
+      <label for="jumlah">Jumlah buku</label>
+      <input type="text" id="jumlah" name="jumlah" inputmode="numeric" aria-describedby="jumlah-error">
+      <p id="jumlah-error" class="error"></p>
+    </div>
+    <button type="submit">Pinjam</button>
+  </form>
+  <h2>Peminjaman</h2>
+  <ul id="daftar"></ul>
+</body>
+</html>

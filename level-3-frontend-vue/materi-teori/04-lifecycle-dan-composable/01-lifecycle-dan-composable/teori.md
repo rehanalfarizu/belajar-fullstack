@@ -1,7 +1,7 @@
 # Lifecycle dan Composable
 
 > Waktu baca: 25 menit. Prasyarat: [reaktivitas](../../02-reactivity-ref-reactive-computed/01-ref-computed-dan-watch/teori.md),
-> [async dan await](../../../../level-1-dasar-web/materi-teori/03-javascript-fundamental/08-async-dan-await/teori.md),
+> [async dan await](../../../../level-1-dasar-web/kelas-javascript/README.md),
 > dan [props dan emit](../../03-component-props-emit-slot/01-props-emit-dan-slot/teori.md).
 
 ## Kenapa ini penting

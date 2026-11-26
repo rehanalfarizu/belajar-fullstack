@@ -122,7 +122,7 @@ yang di-`push` masih alamat yang sama, jadi React menganggap tidak ada perubahan
 menggambar ulang. Lebih buruk lagi, isinya diam-diam sudah berubah: saat percobaan di atas,
 setelah tombol "Teh" ditekan, "Roti" yang tadi di-`push` ikut muncul.
 
-Pola dari [CRUD daftar objek](../../../../level-1-dasar-web/materi-teori/03-javascript-fundamental/05-crud-daftar-objek/teori.md)
+Pola dari [CRUD daftar objek](../../../../level-1-dasar-web/kelas-javascript/README.md)
 dipakai di sini apa adanya:
 
 | Operasi | Cara di state |
