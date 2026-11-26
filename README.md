@@ -48,7 +48,7 @@ Setiap level sekarang memiliki latihan mandiri tanpa solusi:
 
 - [Level 0](level-0-dasar-engineering/SELF_PROBLEM_SOLVING.md)
 - [Level 1](level-1-dasar-web/SELF_PROBLEM_SOLVING.md)
-- [Level 2 Node](level-2-backend-nodejs/SELF_PROBLEM_SOLVING.md) atau
+- [Level 2 Node](level-2-backend-nodejs/kelas-node/bab-15-proyek-latihan/tantangan.md) atau
   [Laravel](level-2-backend-laravel/SELF_PROBLEM_SOLVING.md)
 - [Level 3 React](level-3-frontend-react/SELF_PROBLEM_SOLVING.md) atau
   [Vue](level-3-frontend-vue/SELF_PROBLEM_SOLVING.md)

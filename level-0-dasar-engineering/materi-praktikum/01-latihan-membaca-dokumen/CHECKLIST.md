@@ -47,6 +47,6 @@ Pertanyaan terakhir itu inti dari otorisasi. Lanjutannya ada di
 Folder ini dikerjakan di dua waktu:
 
 - Selesai **Soal 01** (Minggu 10)? Kembali ke jalur backend:
-  [Latihan Auth](../../../level-2-backend-nodejs/materi-praktikum/04-latihan-auth/README.md).
+  [Latihan Auth](../../../level-2-backend-nodejs/kelas-node/bab-15-proyek-latihan/04-latihan-auth/README.md).
 - Selesai **Soal 02 dan 03** (Minggu 15)? Pakai format yang sama untuk menulis spesifikasi proyek
   portofoliomu, seperti yang diminta di akhir [Soal 03](soal/03-fitur-baru-kode-promo.md).

@@ -22,7 +22,7 @@ percayai yang terjadi di proyekmu beserta dokumentasi versi yang kamu pakai.
 | 10 | [Laravel di production](10-deploy-hosting/01-laravel-di-production/teori.md) | `10-deploy-hosting` soal 01–03 |
 
 Konsep yang sama di jalur Node (HTTP, SQL, hash password, keamanan) ada di
-[teori backend Node](../../level-2-backend-nodejs/materi-teori/00-mulai-di-sini.md). Membaca
+[teori backend Node](../../level-2-backend-nodejs/kelas-node/README.md). Membaca
 keduanya berdampingan membantu memisahkan konsep umum dari cara khas Laravel.
 
 File `README.md` di setiap folder topik, dan [02-performance-security.md](02-performance-security.md),

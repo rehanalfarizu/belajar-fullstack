@@ -1,7 +1,7 @@
 # Route, Controller, dan Middleware
 
 > Waktu baca: 25 menit. Prasyarat: [mengenal Laravel](../../02-setup-laravel/01-mengenal-laravel/teori.md)
-> dan [HTTP dan REST](../../../../level-2-backend-nodejs/materi-teori/02-express-rest-api/01-http-dan-rest/teori.md).
+> dan [HTTP dan REST](../../../../level-2-backend-nodejs/kelas-node/bab-04-express-routing/materi.md).
 
 ## Kenapa ini penting
 

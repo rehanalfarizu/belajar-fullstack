@@ -1,7 +1,7 @@
 # Kontrak API: URL, Status Code, dan Format Response
 
-> Waktu baca: 20 menit. Prasyarat: [HTTP dan REST](../../../../level-2-backend-nodejs/materi-teori/02-express-rest-api/01-http-dan-rest/teori.md)
-> dan [routing Express](../../../../level-2-backend-nodejs/materi-teori/02-express-rest-api/02-express-routing-dan-middleware/teori.md).
+> Waktu baca: 20 menit. Prasyarat: [HTTP dan REST](../../../../level-2-backend-nodejs/kelas-node/bab-04-express-routing/materi.md)
+> dan [routing Express](../../../../level-2-backend-nodejs/kelas-node/bab-04-express-routing/materi.md).
 
 ## Kenapa ini penting
 

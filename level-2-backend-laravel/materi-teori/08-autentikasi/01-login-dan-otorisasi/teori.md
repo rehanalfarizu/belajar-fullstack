@@ -2,7 +2,7 @@
 
 > Waktu baca: 25 menit. Prasyarat: [validasi di server](../../07-form-validasi/01-validasi-di-server/teori.md).
 > Konsep hash password dan perbedaan autentikasi/otorisasi juga dibahas di
-> [jalur Node](../../../../level-2-backend-nodejs/materi-teori/05-authentication-jwt/01-hash-password-dan-jwt/teori.md).
+> [jalur Node](../../../../level-2-backend-nodejs/kelas-node/bab-10-autentikasi/materi.md).
 
 ## Kenapa ini penting
 

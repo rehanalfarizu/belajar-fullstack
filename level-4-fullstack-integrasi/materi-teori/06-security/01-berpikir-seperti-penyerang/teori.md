@@ -1,6 +1,6 @@
 # Berpikir seperti Penyerang: Keamanan Aplikasi Fullstack
 
-> Waktu baca: 30 menit. Prasyarat: [keamanan backend](../../../../level-2-backend-nodejs/materi-teori/06-backend-performance-security/01-keamanan-dan-performa-backend/teori.md),
+> Waktu baca: 30 menit. Prasyarat: [keamanan backend](../../../../level-2-backend-nodejs/kelas-node/bab-15-proyek-latihan/tantangan.md),
 > [keamanan frontend](../../../../level-3-frontend-react/materi-teori/06-frontend-performance-security/01-performa-dan-keamanan-frontend/teori.md),
 > dan [CORS dan cookie](../../02-cors-cookies/01-cors-dan-cookie/teori.md).
 

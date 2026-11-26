@@ -43,6 +43,6 @@ dengan `isProduct` yang kamu tulis.
 ## Siap Lanjut?
 
 Kalau semua item di "Pemahaman Konsep" dan "Kemampuan Praktis" sudah tercentang, lanjut ke
-[Latihan Node.js](../../../level-2-backend-nodejs/materi-praktikum/01-latihan-nodejs/README.md).
+[Latihan Node.js](../../../level-2-backend-nodejs/kelas-node/bab-15-proyek-latihan/01-latihan-nodejs/README.md).
 Belum mengerjakan refactor kasir? Kerjakan dulu
 [Latihan Kode Rapi](../../../level-0-dasar-engineering/materi-praktikum/02-latihan-kode-rapi/README.md).

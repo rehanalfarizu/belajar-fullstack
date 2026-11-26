@@ -1,6 +1,6 @@
 # Migration, Foreign Key, dan Query Builder
 
-> Waktu baca: 25 menit. Prasyarat: [SQL dasar](../../../../level-2-backend-nodejs/materi-teori/03-database-sql-postgresql/01-sql-dasar/teori.md)
+> Waktu baca: 25 menit. Prasyarat: [SQL dasar](../../../../level-2-backend-nodejs/kelas-node/bab-07-sql-dasar/materi.md)
 > (konsepnya sama untuk MySQL, PostgreSQL, dan SQLite) dan [mengenal Laravel](../../02-setup-laravel/01-mengenal-laravel/teori.md).
 
 ## Kenapa ini penting
@@ -184,7 +184,7 @@ DB::table('books')->orderBy($kolom)->get();
 ```
 
 (Penjelasan lengkap kenapa `ORDER BY` tidak bisa memakai parameter ada di
-[Node dan PostgreSQL](../../../../level-2-backend-nodejs/materi-teori/03-database-sql-postgresql/02-node-dan-postgresql/teori.md).)
+[Node dan PostgreSQL](../../../../level-2-backend-nodejs/kelas-node/bab-07-sql-dasar/materi.md).)
 
 ## 6. Transaction: semua atau tidak sama sekali
 

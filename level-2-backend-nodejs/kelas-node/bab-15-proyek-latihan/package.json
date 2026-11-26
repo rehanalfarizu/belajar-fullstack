@@ -1,0 +1,15 @@
+{
+  "name": "proyek-latihan-node",
+  "private": true,
+  "type": "commonjs",
+  "description": "Soal latihan lama Kelas Node (CommonJS)",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.0",
+    "pg": "^8.16.0",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.0"
+  }
+}

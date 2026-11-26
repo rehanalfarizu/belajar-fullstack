@@ -41,4 +41,4 @@ Centang dengan jujur. "Bisa" artinya bisa tanpa melihat contoh atau bertanya ke 
 ## Siap Lanjut?
 
 Kalau semua item di "Pemahaman Konsep" dan "Kemampuan Praktis" sudah tercentang, lanjut ke jalur backend
-(Minggu 8): [Latihan Node.js](../../../level-2-backend-nodejs/materi-praktikum/01-latihan-nodejs/README.md).
+(Minggu 8): [Latihan Node.js](../../../level-2-backend-nodejs/kelas-node/bab-15-proyek-latihan/01-latihan-nodejs/README.md).

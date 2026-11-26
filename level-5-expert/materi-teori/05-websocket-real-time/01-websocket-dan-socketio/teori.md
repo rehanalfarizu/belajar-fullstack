@@ -1,6 +1,6 @@
 # Real-time: WebSocket, Socket.IO, dan SSE
 
-> Waktu baca: 25 menit. Prasyarat: [HTTP dan REST](../../../../level-2-backend-nodejs/materi-teori/02-express-rest-api/01-http-dan-rest/teori.md)
+> Waktu baca: 25 menit. Prasyarat: [HTTP dan REST](../../../../level-2-backend-nodejs/kelas-node/bab-04-express-routing/materi.md)
 > dan [alur login fullstack](../../../../level-4-fullstack-integrasi/materi-teori/03-auth-fullstack/01-alur-login-fullstack/teori.md).
 > Contoh dijalankan dengan Node 22, `ws` 8, Socket.IO 4, dan Chromium (untuk SSE).
 

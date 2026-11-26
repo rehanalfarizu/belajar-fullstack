@@ -36,7 +36,7 @@ Tiga bab terakhir setiap kelas adalah proyek:
 | 3 | [CSS](level-1-dasar-web/kelas-css/README.md) | siap |
 | 4 | [JavaScript](level-1-dasar-web/kelas-javascript/README.md), dengan [modul logika](modul-logika-problem-solving/) | siap |
 | 5 | [TypeScript](level-1-dasar-web/kelas-typescript/README.md) | kerangka |
-| 6 | [Backend Node.js + SQL](level-2-backend-nodejs/kelas-node/README.md), atau [Laravel](level-2-backend-laravel/kelas-laravel/README.md) | kerangka |
+| 6 | [Backend Node.js + SQL](level-2-backend-nodejs/kelas-node/README.md) (Laravel: [jalur alternatif](level-2-backend-laravel/kelas-laravel/README.md), kerangka) | siap |
 | 7 | [Frontend React](level-3-frontend-react/kelas-react/README.md), atau [Vue](level-3-frontend-vue/kelas-vue/README.md) | kerangka |
 | 8 | [Fullstack dan deploy](level-4-fullstack-integrasi/kelas-fullstack/README.md), dengan [modul keamanan](modul-keamanan-web/) | kerangka |
 | 9 | [Expert: kualitas dan skala](level-5-expert/kelas-expert/README.md) | kerangka |

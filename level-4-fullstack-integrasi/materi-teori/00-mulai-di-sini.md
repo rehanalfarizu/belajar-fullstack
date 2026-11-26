@@ -6,7 +6,7 @@ CORS dan cookie, axios 1, Zod 4, Helmet 8, express-rate-limit 8, Vite 8, dan Nex
 
 Di level ini, frontend dan backend yang kamu buat terpisah di Level 2 dan 3 mulai saling bicara,
 lalu dibawa ke internet. Pastikan topik [React](../../level-3-frontend-react/materi-teori/00-mulai-di-sini.md)
-dan [JWT backend](../../level-2-backend-nodejs/materi-teori/05-authentication-jwt/01-hash-password-dan-jwt/teori.md)
+dan [JWT backend](../../level-2-backend-nodejs/kelas-node/bab-10-autentikasi/materi.md)
 sudah dipahami.
 
 | No | Topik | Praktikum pasangannya |
