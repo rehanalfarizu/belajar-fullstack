@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:nodejs.org)",
+      "WebFetch(domain:repo.packagist.org)",
+      "WebFetch(domain:codeload.github.com)",
+      "WebFetch(domain:packagist.org)"
+    ]
+  }
+}
