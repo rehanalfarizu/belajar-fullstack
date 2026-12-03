@@ -1,0 +1,3 @@
+Aturan peminjaman:
+1. Maksimal 3 buku.
+2. Lama pinjam 7 hari.

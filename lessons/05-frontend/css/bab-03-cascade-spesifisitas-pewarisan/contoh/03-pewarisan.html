@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pewarisan</title>
+  <style>
+    article {
+      color: #1d4ed8;            /* diwariskan ke semua isi */
+      font-family: Georgia, serif; /* diwariskan */
+      border: 2px solid #94a3b8;  /* TIDAK diwariskan */
+      padding: 8px;               /* TIDAK diwariskan */
+    }
+
+    .biasa {
+      border: inherit;            /* paksa ambil nilai dari induk */
+      color: initial;             /* kembali ke nilai bawaan CSS */
+    }
+  </style>
+</head>
+<body>
+  <article>
+    <h2>Laskar Pelangi</h2>
+    <p>Ditulis oleh <strong>Andrea Hirata</strong>.</p>
+    <p class="biasa">Paragraf ini memakai <code>inherit</code> dan <code>initial</code>.</p>
+  </article>
+</body>
+</html>

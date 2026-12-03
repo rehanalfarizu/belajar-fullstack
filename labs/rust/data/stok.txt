@@ -1,0 +1,3 @@
+Bumi,3
+Pulang,0
+Laut,5

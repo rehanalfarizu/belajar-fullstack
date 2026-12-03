@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Bab 10 Level 1: 01-mode</title>
+  <style>
+    body.gelap { background-color: #0f172a; color: #e2e8f0; }
+  </style>
+  <script src="01-mode.js" defer></script>
+</head>
+<body>
+  <!--
+    JavaScript Bab 10 · Level 1: Tombol mode gelap
+
+    Satu tombol "Mode gelap" yang menambah/menghapus class gelap di body setiap diklik
+    (classList.toggle). Teks tombol berubah menjadi "Mode terang" saat mode gelap aktif, dan
+    atribut aria-pressed tombol ikut berubah true/false.
+
+    Selesai kalau:
+    - Klik berulang bergantian gelap dan terang.
+    - aria-pressed sesuai keadaan (cek di Elements).
+  -->
+
+  <h1>Perpustakaan</h1>
+  <button type="button" id="mode" aria-pressed="false">Mode gelap</button>
+</body>
+</html>

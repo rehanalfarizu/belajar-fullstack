@@ -1,0 +1,46 @@
+{
+  "folders": [
+    { "name": "Pahami dan coba", "path": "." },
+    { "name": "Kerjakan", "path": "progress/workspace" }
+  ],
+  "settings": {
+    "terminal.integrated.cwd": "${workspaceFolder:Pahami dan coba}",
+    "explorer.compactFolders": true,
+    "explorer.excludeGitIgnore": false,
+    "files.exclude": {
+      ".claude": true,
+      ".git": true,
+      ".gitignore": true,
+      ".htmlvalidate.json": true,
+      ".htmlvalidateignore": true,
+      ".prettierrc.json": true,
+      ".vscode": true,
+      "01-fondasi": true,
+      "academy": true,
+      "AGENTS.md": true,
+      "assessments": true,
+      "Belajar.code-workspace": true,
+      "career": true,
+      "compose.yaml": true,
+      "CURRICULUM.md": true,
+      "docs": true,
+      "JURNAL.md": true,
+      "labs": true,
+      "LEARNING-ROADMAP.md": true,
+      "LEARNING-RULES.md": true,
+      "lessons": true,
+      "LICENSE": true,
+      "logika": true,
+      "node_modules": true,
+      "package-lock.json": true,
+      "package.json": true,
+      "progress": true,
+      "projects": true,
+      "README.md": true,
+      "scripts": true,
+      "templates": true,
+      "tools": true,
+      "troubleshooting": true
+    }
+  }
+}

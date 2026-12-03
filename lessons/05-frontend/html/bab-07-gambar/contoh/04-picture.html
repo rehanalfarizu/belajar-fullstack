@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Picture</title>
+</head>
+<body>
+  <h1>Ubah lebar jendela browser</h1>
+  <picture>
+    <!-- layar minimal 700px: pakai gambar besar -->
+    <source media="(min-width: 700px)" srcset="gambar/gedung-besar.svg">
+    <!-- selain itu: img sebagai pilihan bawaan -->
+    <img src="gambar/gedung-kecil.svg" alt="Gedung perpustakaan" width="400" height="400" style="max-width: 100%; height: auto;">
+  </picture>
+</body>
+</html>

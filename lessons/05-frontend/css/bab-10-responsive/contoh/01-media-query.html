@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Media Query Mobile First</title>
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    /* 1. gaya dasar untuk layar kecil (HP) */
+    body { margin: 0; font-family: system-ui, sans-serif; }
+
+    .tata-letak {
+      display: grid;
+      gap: 16px;
+      padding: 16px;
+    }
+
+    .isi, .samping {
+      padding: 16px;
+      background-color: #f1f5f9;
+    }
+
+    /* 2. mulai lebar 768px: dua kolom */
+    @media (min-width: 768px) {
+      .tata-letak {
+        grid-template-columns: 2fr 1fr;
+        padding: 32px;
+      }
+    }
+
+    /* 3. mulai lebar 1200px: batasi lebar dan tengahkan */
+    @media (min-width: 1200px) {
+      .tata-letak {
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="tata-letak">
+    <article class="isi">
+      <h1>Berita Perpustakaan</h1>
+      <p>Isi utama artikel.</p>
+    </article>
+    <aside class="samping">
+      <h2>Artikel lain</h2>
+      <p>Daftar tautan.</p>
+    </aside>
+  </main>
+</body>
+</html>

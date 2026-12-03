@@ -1,0 +1,19 @@
+{
+  "name": "validasi-input-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lab untuk belajar validasi input",
+  "main": "02-server-validasi.js",
+  "scripts": {
+    "start": "node 02-server-validasi.js",
+    "test-schema": "node 03-zod-schema.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "zod": "^4.1.0"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}

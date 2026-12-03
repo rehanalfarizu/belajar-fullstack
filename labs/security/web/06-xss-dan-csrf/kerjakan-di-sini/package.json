@@ -1,0 +1,19 @@
+{
+  "name": "xss-csrf-lab",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Lab XSS dan CSRF - HANYA UNTUK BELAJAR DI LOCALHOST",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "xss": "node 02-xss-fix.js",
+    "cek-escape": "node 02-xss-fix.js --cek",
+    "csrf": "node 03-csrf-server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-session": "^1.19.0"
+  }
+}

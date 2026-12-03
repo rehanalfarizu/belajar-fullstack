@@ -33,6 +33,13 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Catatan akademi lokal dan hasil kompilasi Rust
+/progress/sesi.jsonl
+/progress/workspace/praktik/
+/labs/rust/target/
 
 # PHP / Laravel
 bootstrap/cache/*.php
@@ -47,3 +54,6 @@ storage/logs/*
 *.rar
 hs_err_pid*
 replay_pid*
+
+# Folder sementara untuk file yang akan dihapus
+_to_delete/

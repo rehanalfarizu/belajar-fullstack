@@ -1,0 +1,53 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Akademi: lanjut belajar",
+      "type": "process",
+      "command": "npm",
+      "args": ["run", "belajar"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Akademi: siapkan praktik",
+      "type": "process",
+      "command": "npm",
+      "args": ["run", "belajar", "--", "praktik", "${input:kegiatanFondasi}"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Akademi: uji praktik",
+      "type": "process",
+      "command": "npm",
+      "args": ["run", "belajar", "--", "uji", "${input:kegiatanFondasi}", "${input:tahapPraktik}"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Akademi: periksa kurikulum",
+      "type": "process",
+      "command": "npm",
+      "args": ["run", "validate"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": "test",
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "kegiatanFondasi",
+      "type": "pickString",
+      "description": "Pilih ID kegiatan",
+      "options": ["komputer", "berpikir", "javascript-pertama", "variabel", "kondisi", "perulangan", "fungsi", "koleksi", "fondasi"]
+    },
+    {
+      "id": "tahapPraktik",
+      "type": "pickString",
+      "description": "Pilih tahap yang ingin diuji",
+      "options": ["terbimbing", "mandiri", "debugging", "tantangan", "semua"]
+    }
+  ]
+}

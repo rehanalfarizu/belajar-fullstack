@@ -1,0 +1,21 @@
+{
+  "name": "kelas-node",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Latihan Kelas Node.js + SQL",
+  "scripts": {
+    "uji": "node alat/uji.mjs",
+    "seed": "node --env-file-if-exists=.env alat/seed.mjs"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.0",
+    "zod": "^4.1.0"
+  },
+  "engines": {
+    "node": ">=22.9.0"
+  }
+}

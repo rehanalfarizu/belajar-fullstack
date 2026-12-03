@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overflow</title>
+  <style>
+    .kotak {
+      width: 200px;
+      height: 60px;
+      border: 1px solid #64748b;
+      margin-bottom: 48px;
+    }
+
+    .visible { overflow: visible; } /* bawaan */
+    .hidden { overflow: hidden; }
+    .auto { overflow: auto; }
+  </style>
+</head>
+<body>
+  <div class="kotak visible">visible: teks yang terlalu panjang untuk kotak kecil ini akan keluar melewati batas bawahnya dan menimpa elemen di bawahnya.</div>
+  <div class="kotak hidden">hidden: teks yang terlalu panjang untuk kotak kecil ini akan dipotong dan bagian yang lewat tidak terlihat sama sekali.</div>
+  <div class="kotak auto">auto: teks yang terlalu panjang untuk kotak kecil ini membuat kotak punya scroll sendiri hanya kalau memang perlu.</div>
+</body>
+</html>

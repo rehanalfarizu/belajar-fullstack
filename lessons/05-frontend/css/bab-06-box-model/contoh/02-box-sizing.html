@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Box Sizing</title>
+  <style>
+    .kotak {
+      width: 200px;
+      padding: 20px;
+      border: 5px solid #1d4ed8;
+      margin-bottom: 10px;
+      background-color: #dbeafe;
+    }
+
+    .content-box { box-sizing: content-box; } /* bawaan browser */
+    .border-box { box-sizing: border-box; }
+  </style>
+</head>
+<body>
+  <div class="kotak content-box">content-box</div>
+  <div class="kotak border-box">border-box</div>
+</body>
+</html>

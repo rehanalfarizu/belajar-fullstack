@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colspan dan Rowspan</title>
+  <style>
+    table, th, td { border: 1px solid #64748b; border-collapse: collapse; padding: 4px 8px; }
+  </style>
+</head>
+<body>
+  <table>
+    <caption>Jadwal piket perpustakaan</caption>
+    <tr>
+      <th scope="col">Hari</th>
+      <th scope="col">Pagi</th>
+      <th scope="col">Siang</th>
+    </tr>
+    <tr>
+      <th scope="row">Senin</th>
+      <!-- satu sel selebar dua kolom -->
+      <td colspan="2">Sari (seharian)</td>
+    </tr>
+    <tr>
+      <th scope="row">Selasa</th>
+      <td>Dodi</td>
+      <!-- satu sel setinggi dua baris -->
+      <td rowspan="2">Rina</td>
+    </tr>
+    <tr>
+      <th scope="row">Rabu</th>
+      <td>Budi</td>
+      <!-- kolom Siang hari Rabu sudah diisi rowspan dari atas -->
+    </tr>
+  </table>
+</body>
+</html>

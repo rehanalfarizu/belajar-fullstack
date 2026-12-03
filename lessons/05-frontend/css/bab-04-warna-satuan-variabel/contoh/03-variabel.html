@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Variabel CSS</title>
+  <style>
+    :root {
+      --warna-utama: #1d4ed8;
+      --warna-teks: #1e293b;
+      --jarak: 16px;
+    }
+
+    body {
+      color: var(--warna-teks);
+    }
+
+    h1 {
+      color: var(--warna-utama);
+    }
+
+    button {
+      background-color: var(--warna-utama);
+      color: white;
+      padding: calc(var(--jarak) / 2) var(--jarak);
+    }
+
+    /* variabel bisa ditimpa di dalam bagian tertentu */
+    .gelap {
+      --warna-utama: #f59e0b;
+      background-color: #0f172a;
+      padding: var(--jarak);
+    }
+  </style>
+</head>
+<body>
+  <h1>Perpustakaan Kampus</h1>
+  <p>Pinjam buku dengan kartu mahasiswa.</p>
+  <button type="button">Pinjam</button>
+  <section class="gelap">
+    <h2>Bagian gelap</h2>
+    <button type="button">Pinjam</button>
+  </section>
+</body>
+</html>

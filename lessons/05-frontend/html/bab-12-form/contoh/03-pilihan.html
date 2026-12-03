@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pilihan</title>
+</head>
+<body>
+  <form action="https://httpbin.org/get" method="get">
+    <label for="prodi">Program studi</label>
+    <select id="prodi" name="prodi">
+      <option value="">-- pilih --</option>
+      <option value="if">Informatika</option>
+      <option value="si">Sistem Informasi</option>
+      <option value="ti">Teknologi Informasi</option>
+    </select>
+
+    <fieldset>
+      <legend>Jenis anggota</legend>
+      <input type="radio" id="mhs" name="jenis" value="mahasiswa" checked>
+      <label for="mhs">Mahasiswa</label>
+      <input type="radio" id="dosen" name="jenis" value="dosen">
+      <label for="dosen">Dosen</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Minat bacaan</legend>
+      <input type="checkbox" id="novel" name="minat" value="novel">
+      <label for="novel">Novel</label>
+      <input type="checkbox" id="komik" name="minat" value="komik">
+      <label for="komik">Komik</label>
+      <input type="checkbox" id="teknologi" name="minat" value="teknologi">
+      <label for="teknologi">Teknologi</label>
+    </fieldset>
+
+    <button type="submit">Kirim</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar dengan Flexbox</title>
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body { margin: 0; font-family: system-ui, sans-serif; }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 24px;
+      background-color: #1e3a8a;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .logo { font-weight: 700; font-size: 1.25rem; }
+
+    .menu {
+      display: flex;
+      gap: 24px;
+      list-style: none;   /* hilangkan titik daftar */
+      margin: 0;
+      padding: 0;
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#">Perpustakaan</a>
+    <nav>
+      <ul class="menu">
+        <li><a href="#">Katalog</a></li>
+        <li><a href="#">Pinjam</a></li>
+        <li><a href="#">Tentang</a></li>
+      </ul>
+    </nav>
+  </header>
+</body>
+</html>

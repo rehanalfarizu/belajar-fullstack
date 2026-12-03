@@ -1,0 +1,10 @@
+[
+  { "id": 1, "judul": "Laskar Pelangi", "penulis": "Andrea Hirata", "stok": 3 },
+  { "id": 2, "judul": "Sang Pemimpi", "penulis": "Andrea Hirata", "stok": 0 },
+  { "id": 3, "judul": "Bumi Manusia", "penulis": "Pramoedya Ananta Toer", "stok": 1 },
+  { "id": 4, "judul": "Anak Semua Bangsa", "penulis": "Pramoedya Ananta Toer", "stok": 2 },
+  { "id": 5, "judul": "Sapiens", "penulis": "Yuval Noah Harari", "stok": 2 },
+  { "id": 6, "judul": "Filosofi Teras", "penulis": "Henry Manampiring", "stok": 4 },
+  { "id": 7, "judul": "Negeri 5 Menara", "penulis": "Ahmad Fuadi", "stok": 0 },
+  { "id": 8, "judul": "Ronggeng Dukuh Paruk", "penulis": "Ahmad Tohari", "stok": 1 }
+]

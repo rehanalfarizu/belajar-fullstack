@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gambar dan Huruf Fleksibel</title>
+  <style>
+    img {
+      max-width: 100%;   /* tidak pernah lebih lebar dari wadahnya */
+      height: auto;      /* tinggi mengikuti, tidak gepeng */
+    }
+
+    h1 {
+      /* minimal 1.75rem, ideal 5% lebar layar, maksimal 3rem */
+      font-size: clamp(1.75rem, 5vw, 3rem);
+    }
+  </style>
+</head>
+<body>
+  <h1>Judul yang menyesuaikan layar</h1>
+  <img src="sampul.svg" alt="Sampul buku berwarna biru" width="800" height="400">
+</body>
+</html>

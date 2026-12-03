@@ -13,6 +13,7 @@ const ignoredDirectories = new Set([
   "build",
   "coverage",
   "vendor",
+  "target",
   // Arsip berisi materi lama yang tidak dipakai; tautannya boleh rusak.
   "_arsip",
 ]);
@@ -50,6 +51,7 @@ function walk(directory) {
     if (entry.isDirectory() && ignoredDirectories.has(entry.name)) continue;
 
     const absolute = path.join(directory, entry.name);
+    if (absolute === path.join(root, "progress", "workspace", "praktik")) continue;
     if (entry.isDirectory()) {
       files.push(...walk(absolute));
     } else if (entry.isFile()) {
@@ -62,6 +64,8 @@ function walk(directory) {
 
 function validateJavaScript(filePath, text) {
   statistics.source += 1;
+  // File soal yang sengaja belum sah (latihan memperbaiki sintaks) diberi penanda ini.
+  if (text.includes("@sengaja-rusak")) return;
 
   try {
     parseJavaScript(text, {
@@ -187,43 +191,37 @@ function validateUnexpectedCharacters(filePath, text) {
 }
 
 function validateCurriculumDirectories() {
-  for (const level of fs.readdirSync(root, { withFileTypes: true })) {
-    if (!level.isDirectory() || !level.name.startsWith("LEVEL-")) continue;
-
-    const levelPath = path.join(root, level.name);
-    const emptyDirectories = [];
-
-    function findEmptyDirectories(directory) {
-      const entries = fs.readdirSync(directory, { withFileTypes: true });
-      const visibleEntries = entries.filter(
-        (entry) => !ignoredDirectories.has(entry.name),
-      );
-
-      if (visibleEntries.length === 0) {
-        emptyDirectories.push(relative(directory));
-        return;
-      }
-
-      for (const entry of visibleEntries) {
-        if (entry.isDirectory()) {
-          findEmptyDirectories(path.join(directory, entry.name));
-        }
-      }
+  const required = [
+    "START-HERE.md", "CURRICULUM.md", "LEARNING-ROADMAP.md", "LEARNING-RULES.md",
+    "academy/curriculum/catalog.json", "academy/prerequisites/README.md",
+    "academy/learning-paths/README.md", "academy/assessments/README.md",
+    "docs/README.md", "lessons/README.md", "labs/README.md", "projects/README.md",
+    "assessments/README.md", "troubleshooting/README.md", "templates/README.md",
+    "career/README.md", "progress/README.md", "tools/README.md",
+  ];
+  for (const entry of required) {
+    if (!fs.statSync(path.join(root, entry), { throwIfNoEntry: false })?.isFile()) {
+      errors.push(entry + " — berkas utama akademi tidak ditemukan");
     }
-
-    findEmptyDirectories(levelPath);
-    if (emptyDirectories.length > 0) {
-      warnings.push(
-        `${level.name} — ${emptyDirectories.length} folder kosong: ${emptyDirectories.join(", ")}`,
-      );
+  }
+  for (const entry of fs.readdirSync(root, { withFileTypes: true })) {
+    if (entry.isDirectory() && /^(?:level-[0-5]-|modul-)/.test(entry.name)) {
+      errors.push(entry.name + " — materi harus berada di struktur akademi");
     }
   }
 }
+
+const binaryExtensions = new Set([
+  ".png", ".jpg", ".jpeg", ".gif", ".webp", ".avif", ".ico",
+  ".mp3", ".mp4", ".webm", ".ogg", ".wav", ".pdf", ".zip", ".gz",
+]);
 
 const files = walk(root);
 
 for (const filePath of files) {
   const extension = path.extname(filePath).toLowerCase();
+  // file media (gambar, audio, video) bukan teks, jangan dibaca sebagai UTF-8
+  if (binaryExtensions.has(extension)) continue;
   const text = fs.readFileSync(filePath, "utf8");
 
   statistics.files += 1;
@@ -243,23 +241,23 @@ for (const filePath of files) {
 
 validateCurriculumDirectories();
 
-console.log("Validasi kurikulum fullstack");
+console.log("Validasi Akademi Rekayasa Perangkat Lunak");
 console.log(
-  `Files: ${statistics.files} | Lines: ${statistics.lines} | Markdown: ${statistics.markdown} | Scripts: ${statistics.source} | Vue: ${statistics.vue} | HTML: ${statistics.html}`,
+  `Berkas: ${statistics.files} | Baris: ${statistics.lines} | Markdown: ${statistics.markdown} | Skrip: ${statistics.source} | Vue: ${statistics.vue} | HTML: ${statistics.html}`,
 );
 
 if (errors.length > 0) {
-  console.error(`\nERROR (${errors.length})`);
+  console.error(`\nGALAT (${errors.length})`);
   errors.forEach((error) => console.error(`- ${error}`));
 }
 
 if (warnings.length > 0 && (verbose || errors.length === 0)) {
-  console.warn(`\nWARNING (${warnings.length})`);
+  console.warn(`\nPERINGATAN (${warnings.length})`);
   warnings.forEach((warning) => console.warn(`- ${warning}`));
 }
 
 if (errors.length === 0) {
-  console.log(`\nPASS — tidak ada error struktural.`);
+  console.log("\nLULUS — tidak ada galat struktural.");
 }
 
 process.exitCode = errors.length > 0 ? 1 : 0;

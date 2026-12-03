@@ -1,0 +1,1 @@
+{"root":true,"extends":["html-validate:recommended"],"rules":{"no-inline-style":"off","form-dup-name":"off","no-autoplay":"off","prefer-tbody":"off"}}

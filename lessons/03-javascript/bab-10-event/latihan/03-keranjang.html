@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Bab 10 Level 3: 03-keranjang</title>
+  <script src="03-keranjang.js" defer></script>
+</head>
+<body>
+  <!--
+    JavaScript Bab 10 · Level 3: Keranjang pinjam
+
+    Daftar buku masing-masing dengan tombol "Pinjam". Klik menambah buku ke keranjang (maksimal
+    3, dan buku yang sama tidak boleh dua kali). Keranjang menampilkan daftar dengan tombol
+    "Batal" per buku. Pakai delegasi (satu listener untuk daftar buku, satu untuk keranjang) dan
+    pola render. Tombol "Pinjam" buku yang sudah di keranjang menjadi disabled. Tampilkan pesan
+    di elemen aria-live saat keranjang penuh.
+
+    Selesai kalau:
+    - Maksimal 3 buku, tidak ada yang dobel.
+    - Batal mengembalikan tombol Pinjam menjadi aktif.
+    - Hanya dua addEventListener di seluruh kode.
+  -->
+
+  <h2>Katalog</h2>
+  <ul id="katalog"></ul>
+  <h2>Keranjang</h2>
+  <ul id="keranjang"></ul>
+  <p id="pesan" aria-live="polite"></p>
+</body>
+</html>

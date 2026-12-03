@@ -2,11 +2,13 @@
   "name": "belajar-fullstack-curriculum",
   "version": "1.0.0",
   "private": true,
-  "description": "Kurikulum belajar fullstack dari fundamental hingga expert",
+  "description": "Kurikulum pengembangan aplikasi fullstack dari dasar hingga mahir",
   "scripts": {
-    "validate": "node scripts/validate-curriculum.mjs && npm run validate:html && npm run validate:types",
-    "validate:html": "html-validate \"level-1-dasar-web/**/*.html\"",
-    "validate:types": "tsc --strict --noEmit --lib ES2023,DOM \"level-1-dasar-web/materi-praktikum/04-latihan-typescript/code/01-product-catalog.ts\" \"level-1-dasar-web/materi-praktikum/04-latihan-typescript/contoh/01-product-catalog.ts\"",
+    "validate": "node scripts/validate-curriculum.mjs && npm run validate:html && npm run validate:types && npm run uji:akademi",
+    "belajar": "node scripts/belajar.mjs",
+    "uji:akademi": "node scripts/belajar.mjs periksa && node --test scripts/belajar.test.mjs \"labs/**/uji-acuan.test.mjs\"",
+    "validate:html": "html-validate \"lessons/05-frontend/*/*/contoh/**/*.html\" \"lessons/05-frontend/*/*/kunci-kode/*.html\" \"lessons/03-javascript/*/contoh/**/*.html\" \"lessons/03-javascript/*/kunci-kode/*.html\" \"projects/beginner/*/contoh/**/*.html\" \"projects/beginner/*/kunci-kode/*.html\" \"projects/beginner/*/starter/**/*.html\"",
+    "validate:types": "tsc --strict --noEmit --lib ES2023,DOM \"labs/programming/typescript/code/01-product-catalog.ts\" \"labs/programming/typescript/contoh/01-product-catalog.ts\"",
     "audit": "node scripts/validate-curriculum.mjs --verbose"
   },
   "engines": {
