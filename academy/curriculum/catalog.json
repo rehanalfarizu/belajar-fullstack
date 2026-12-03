@@ -1,0 +1,504 @@
+[
+  {
+    "id": "komputer",
+    "domain": "A",
+    "type": "pelajaran",
+    "title": "Komputer, berkas, proses, dan terminal",
+    "requires": [],
+    "path": "labs/fundamentals/siklus/komputer/README.md",
+    "evidence": "Jalankan program dari akar repositori. Jelaskan beda berkas, mesin eksekusi, proses, dan keluaran.",
+    "practice": true
+  },
+  {
+    "id": "git",
+    "domain": "A",
+    "type": "lab",
+    "title": "Riwayat perubahan dengan Git",
+    "requires": [
+      "komputer"
+    ],
+    "path": "lessons/00-computing-fundamentals/git/README.md",
+    "evidence": "Tunjukkan satu perubahan dari diff ke commit dan jelaskan cara membaca riwayatnya."
+  },
+  {
+    "id": "berpikir",
+    "domain": "A",
+    "type": "pelajaran",
+    "title": "Dekomposisi, pseudocode, dan tabel telusur",
+    "requires": [
+      "komputer"
+    ],
+    "path": "labs/fundamentals/siklus/berpikir/README.md",
+    "evidence": "Tulis masukan, aturan, keluaran, pseudocode, dan tiga kasus yang dapat diuji.",
+    "practice": true
+  },
+  {
+    "id": "javascript-pertama",
+    "domain": "A",
+    "type": "pelajaran",
+    "title": "Menjalankan JavaScript dan membaca hasil",
+    "requires": [
+      "berpikir"
+    ],
+    "path": "labs/fundamentals/siklus/javascript-pertama/README.md",
+    "evidence": "Jalankan contoh dengan Node.js dan di peramban. Jelaskan tempat keluaran dan pesan galat muncul.",
+    "practice": true
+  },
+  {
+    "id": "variabel",
+    "domain": "A",
+    "type": "pelajaran",
+    "title": "Variabel, tipe, dan konversi",
+    "requires": [
+      "javascript-pertama"
+    ],
+    "path": "labs/fundamentals/siklus/variabel/README.md",
+    "evidence": "Prediksi hasil dari dua tipe masukan dan jelaskan kapan konversi terjadi.",
+    "practice": true
+  },
+  {
+    "id": "kondisi",
+    "domain": "A",
+    "type": "pelajaran",
+    "title": "Percabangan dan aturan",
+    "requires": [
+      "variabel"
+    ],
+    "path": "labs/fundamentals/siklus/kondisi/README.md",
+    "evidence": "Selesaikan satu aturan dengan dua nilai batas dan jelaskan cabang yang dipilih.",
+    "practice": true
+  },
+  {
+    "id": "perulangan",
+    "domain": "A",
+    "type": "pelajaran",
+    "title": "Perulangan dan akumulator",
+    "requires": [
+      "kondisi"
+    ],
+    "path": "labs/fundamentals/siklus/perulangan/README.md",
+    "evidence": "Prediksi nilai akumulator per putaran, lalu jalankan contoh dan bandingkan.",
+    "practice": true
+  },
+  {
+    "id": "fungsi",
+    "domain": "A",
+    "type": "pelajaran",
+    "title": "Fungsi, nilai kembali, dan scope",
+    "requires": [
+      "perulangan"
+    ],
+    "path": "labs/fundamentals/siklus/fungsi/README.md",
+    "evidence": "Tulis fungsi tanpa contoh, uji hasilnya, dan jelaskan beda return dengan console.log.",
+    "practice": true
+  },
+  {
+    "id": "koleksi",
+    "domain": "A",
+    "type": "pelajaran",
+    "title": "Array dan objek",
+    "requires": [
+      "fungsi"
+    ],
+    "path": "labs/fundamentals/siklus/koleksi/README.md",
+    "evidence": "Telusuri array objek secara manual dan jelaskan nilai yang dibaca atau diubah.",
+    "practice": true
+  },
+  {
+    "id": "algoritma",
+    "domain": "A",
+    "type": "lab",
+    "title": "Algoritma dan kasus tepi",
+    "requires": [
+      "koleksi"
+    ],
+    "path": "labs/fundamentals/stock-summary/README.md",
+    "evidence": "Lulus uji ringkasan stok dengan masukan kosong, stok nol, dan beberapa kategori."
+  },
+  {
+    "id": "baca-kode",
+    "domain": "A",
+    "type": "pelajaran",
+    "title": "Membaca kode dan membuat tabel telusur",
+    "requires": [
+      "fungsi"
+    ],
+    "path": "lessons/01-computational-thinking/konsep/02-membaca-kode/teori.md",
+    "evidence": "Telusuri satu fungsi baris demi baris, prediksi nilai dan keluaran, lalu periksa tebakan."
+  },
+  {
+    "id": "debug",
+    "domain": "A",
+    "type": "lab",
+    "title": "Membaca kode dan melacak galat",
+    "requires": [
+      "baca-kode"
+    ],
+    "path": "labs/programming/debugging/README.md",
+    "evidence": "Reproduksi galat, uji dua dugaan, perbaiki penyebabnya, dan jalankan uji regresi."
+  },
+  {
+    "id": "fondasi",
+    "domain": "A",
+    "type": "penilaian",
+    "title": "Uji mandiri fondasi",
+    "requires": [
+      "algoritma",
+      "debug"
+    ],
+    "path": "labs/fundamentals/siklus/fondasi/README.md",
+    "evidence": "Kerjakan dari berkas kosong, lulus rubrik, dan sertakan tabel telusur serta hasil uji.",
+    "practice": true
+  },
+  {
+    "id": "html",
+    "domain": "B",
+    "type": "pelajaran",
+    "title": "HTML semantik dan aksesibilitas",
+    "requires": [],
+    "path": "lessons/05-frontend/html/README.md",
+    "evidence": "Buat satu halaman dengan struktur semantik dan periksa navigasinya dengan papan ketik."
+  },
+  {
+    "id": "css",
+    "domain": "B",
+    "type": "pelajaran",
+    "title": "CSS dan tata letak responsif",
+    "requires": [
+      "html"
+    ],
+    "path": "lessons/05-frontend/css/README.md",
+    "evidence": "Buktikan halaman dapat dipakai pada ukuran sempit dan lebar."
+  },
+  {
+    "id": "dom",
+    "domain": "B",
+    "type": "pelajaran",
+    "title": "DOM, event, formulir, dan penyimpanan lokal",
+    "requires": [
+      "html",
+      "fungsi",
+      "koleksi"
+    ],
+    "path": "lessons/03-javascript/bab-09-dom/materi.md",
+    "evidence": "Hubungkan formulir ke tampilan dan beri respons untuk masukan tidak valid."
+  },
+  {
+    "id": "asinkron",
+    "domain": "B",
+    "type": "pelajaran",
+    "title": "Promise dan pengambilan data",
+    "requires": [
+      "dom"
+    ],
+    "path": "lessons/03-javascript/bab-13-asynchronous-dan-fetch/materi.md",
+    "evidence": "Peragakan keadaan memuat, kosong, berhasil, dan gagal."
+  },
+  {
+    "id": "typescript",
+    "domain": "B",
+    "type": "lab",
+    "title": "TypeScript dan pemodelan data",
+    "requires": [
+      "fungsi",
+      "koleksi"
+    ],
+    "path": "lessons/04-typescript/README.md",
+    "evidence": "Lulus pemeriksaan tipe strict dan jelaskan bagaimana tipe union menangani beberapa keadaan."
+  },
+  {
+    "id": "react",
+    "domain": "B",
+    "type": "proyek",
+    "title": "Aplikasi perpustakaan dengan React",
+    "requires": [
+      "css",
+      "asinkron",
+      "typescript"
+    ],
+    "path": "lessons/05-frontend/react/bab-12-proyek-perpustakaan/materi.md",
+    "evidence": "Buktikan alur pencarian dan peminjaman melalui pengujian komponen."
+  },
+  {
+    "id": "node-http",
+    "domain": "B",
+    "type": "pelajaran",
+    "title": "Node.js, HTTP, permintaan, dan respons",
+    "requires": [
+      "fungsi",
+      "koleksi"
+    ],
+    "path": "lessons/06-backend/nodejs/bab-03-http-tanpa-framework/materi.md",
+    "evidence": "Jelaskan metode, URL, header, badan, dan status pada satu pertukaran HTTP."
+  },
+  {
+    "id": "express",
+    "domain": "B",
+    "type": "pelajaran",
+    "title": "Express dan middleware",
+    "requires": [
+      "node-http"
+    ],
+    "path": "lessons/06-backend/nodejs/bab-04-express-routing/materi.md",
+    "evidence": "Implementasikan endpoint dengan status berhasil, data salah, dan sumber daya tidak ditemukan."
+  },
+  {
+    "id": "postgresql",
+    "domain": "B",
+    "type": "pelajaran",
+    "title": "SQL, relasi, dan transaksi PostgreSQL",
+    "requires": [
+      "node-http"
+    ],
+    "path": "lessons/07-databases/README.md",
+    "evidence": "Buktikan constraint, satu JOIN, dan perubahan yang dibatalkan ketika transaksi gagal."
+  },
+  {
+    "id": "api-perpustakaan",
+    "domain": "B",
+    "type": "proyek",
+    "title": "API perpustakaan, autentikasi, dan otorisasi",
+    "requires": [
+      "express",
+      "postgresql",
+      "validasi"
+    ],
+    "path": "lessons/06-backend/nodejs/bab-14-proyek-perpustakaan/materi.md",
+    "evidence": "Jalankan uji API dan tunjukkan pemeriksaan hak akses pada data pinjaman."
+  },
+  {
+    "id": "next",
+    "domain": "B",
+    "type": "pelajaran",
+    "title": "Next.js dan batas server–klien",
+    "requires": [
+      "react",
+      "node-http"
+    ],
+    "path": "lessons/05-frontend/nextjs/README.md",
+    "evidence": "Jelaskan tempat data dibaca dan kapan HTML dihasilkan pada dua halaman."
+  },
+  {
+    "id": "laravel",
+    "domain": "B",
+    "type": "pelajaran",
+    "title": "Backend alternatif dengan kontrak API yang sama",
+    "requires": [
+      "react",
+      "api-perpustakaan"
+    ],
+    "path": "docs/backend/laravel/README.md",
+    "evidence": "Tunjukkan satu perbandingan respons API Laravel dan Node dari antarmuka yang sama."
+  },
+  {
+    "id": "vue",
+    "domain": "B",
+    "type": "pelajaran",
+    "title": "Frontend alternatif dengan Vue",
+    "requires": [
+      "css",
+      "asinkron"
+    ],
+    "path": "docs/frontend/vue/teori/README.md",
+    "evidence": "Bandingkan satu komponen dengan state dan peristiwa di dua kerangka kerja."
+  },
+  {
+    "id": "rust-dasar",
+    "domain": "C",
+    "type": "pelajaran",
+    "title": "Cargo, tipe, dan ekspresi Rust",
+    "requires": [
+      "fondasi"
+    ],
+    "path": "lessons/09-rust/01-tipe-dan-cargo.md",
+    "evidence": "Jalankan contoh Cargo, prediksi hasilnya, dan jelaskan nilai hasil ekspresi tanpa titik koma."
+  },
+  {
+    "id": "rust-ownership",
+    "domain": "C",
+    "type": "pelajaran",
+    "title": "Ownership, borrowing, dan lifetime",
+    "requires": [
+      "rust-dasar"
+    ],
+    "path": "lessons/09-rust/02-kepemilikan-pinjaman-dan-lifetime.md",
+    "evidence": "Jelaskan move, pinjaman bersama, pinjaman mutabel, dan masa hidup referensi dengan contoh sendiri."
+  },
+  {
+    "id": "rust-result",
+    "domain": "C",
+    "type": "pelajaran",
+    "title": "Result, Option, dan pemrosesan berkas",
+    "requires": [
+      "rust-ownership"
+    ],
+    "path": "lessons/09-rust/03-galat-dan-berkas.md",
+    "evidence": "Gunakan Result untuk membedakan berkas gagal dibaca dari isi berkas yang tidak valid."
+  },
+  {
+    "id": "rust-cli",
+    "domain": "C",
+    "type": "proyek",
+    "title": "Program baris perintah untuk ringkasan stok",
+    "requires": [
+      "rust-result"
+    ],
+    "path": "labs/rust/README.md",
+    "evidence": "Uji masukan valid, kosong, serta baris rusak dengan Cargo dan peragakan program di terminal."
+  },
+  {
+    "id": "rust-thread",
+    "domain": "C",
+    "type": "lab",
+    "title": "Thread, message passing, dan urutan hasil",
+    "requires": [
+      "rust-cli"
+    ],
+    "path": "lessons/10-systems-programming/konkurensi.md",
+    "evidence": "Jelaskan bagaimana pekerjaan dibagi, bagaimana galat dikembalikan, dan kapan hasil dapat diurutkan."
+  },
+  {
+    "id": "arsitektur",
+    "domain": "D",
+    "type": "pelajaran",
+    "title": "Batas modul, kontrak, dan keputusan desain",
+    "requires": [
+      "api-perpustakaan"
+    ],
+    "path": "lessons/11-architecture/README.md",
+    "evidence": "Buat catatan keputusan arsitektur mengenai batas logika bisnis dan penyimpanan, beserta uji dampaknya."
+  },
+  {
+    "id": "desain-sistem",
+    "domain": "D",
+    "type": "proyek",
+    "title": "Desain sistem dan perkiraan kapasitas",
+    "requires": [
+      "arsitektur",
+      "pengujian"
+    ],
+    "path": "labs/systems/desain-sistem/README.md",
+    "evidence": "Susun desain dengan proyeksi beban, titik gagal, target tingkat layanan, dan strategi pemulihan."
+  },
+  {
+    "id": "validasi",
+    "domain": "E",
+    "type": "lab",
+    "title": "Validasi masukan dan penanganan galat",
+    "requires": [
+      "kondisi"
+    ],
+    "path": "labs/security/validasi/README.md",
+    "evidence": "Lulus uji kontrak masukan dan pastikan pesan publik tidak mengandung nilai yang ditolak."
+  },
+  {
+    "id": "audit-aman",
+    "domain": "E",
+    "type": "penilaian",
+    "title": "Tinjauan defensif dan bukti perbaikan",
+    "requires": [
+      "api-perpustakaan",
+      "pengujian"
+    ],
+    "path": "assessments/keamanan.md",
+    "evidence": "Catat aset dan risiko, verifikasi kontrol, perbaiki satu temuan di kode sendiri, dan simpan uji regresi."
+  },
+  {
+    "id": "docker",
+    "domain": "F",
+    "type": "pelajaran",
+    "title": "Container, konfigurasi, dan kesehatan layanan",
+    "requires": [
+      "komputer",
+      "node-http"
+    ],
+    "path": "lessons/13-devops/docker/README.md",
+    "evidence": "Jelaskan proses utama container dan buktikan layanan sehat pada lingkungan lokal."
+  },
+  {
+    "id": "ci",
+    "domain": "F",
+    "type": "pelajaran",
+    "title": "Integrasi berkelanjutan dan rilis",
+    "requires": [
+      "git",
+      "docker",
+      "pengujian"
+    ],
+    "path": "lessons/13-devops/ci-cd/README.md",
+    "evidence": "Tunjukkan uji otomatis pada perubahan dan prosedur kembali ke versi sebelumnya."
+  },
+  {
+    "id": "operasi",
+    "domain": "F",
+    "type": "pelajaran",
+    "title": "Pemantauan, cadangan, dan pemulihan",
+    "requires": [
+      "ci"
+    ],
+    "path": "lessons/13-devops/operasi/README.md",
+    "evidence": "Latih pemulihan cadangan pada data uji dan catat indikator kesehatan layanan."
+  },
+  {
+    "id": "pengujian",
+    "domain": "G",
+    "type": "pelajaran",
+    "title": "Uji unit, integrasi, dan regresi",
+    "requires": [
+      "fungsi",
+      "debug"
+    ],
+    "path": "lessons/08-software-engineering/testing/README.md",
+    "evidence": "Tunjukkan uji yang gagal sebelum perbaikan, lalu lulus setelah penyebab diperbaiki."
+  },
+  {
+    "id": "uji-frontend",
+    "domain": "G",
+    "type": "lab",
+    "title": "Uji komponen dan alur pengguna",
+    "requires": [
+      "react",
+      "pengujian"
+    ],
+    "path": "labs/frontend/pengujian/README.md",
+    "evidence": "Uji satu alur utama dan satu keadaan gagal melalui perilaku yang dilihat pengguna."
+  },
+  {
+    "id": "ai-evaluasi",
+    "domain": "H",
+    "type": "lab",
+    "title": "Evaluasi keluaran AI dan batas kepercayaan",
+    "requires": [
+      "arsitektur",
+      "validasi"
+    ],
+    "path": "labs/ai-engineering/evaluasi/README.md",
+    "evidence": "Jalankan pengujian pada respons tiruan dan jelaskan kapan keputusan harus dialihkan ke manusia."
+  },
+  {
+    "id": "portofolio",
+    "domain": "I",
+    "type": "penilaian",
+    "title": "Portofolio, wawancara, dan tinjauan kode",
+    "requires": [
+      "fondasi"
+    ],
+    "path": "lessons/15-career/README.md",
+    "evidence": "Siapkan demo, satu catatan keputusan, dan penjelasan kode program tanpa bantuan langsung."
+  },
+  {
+    "id": "proyek-akhir",
+    "domain": "I",
+    "type": "proyek",
+    "title": "Proyek akhir untuk kebutuhan usaha nyata",
+    "requires": [
+      "next",
+      "desain-sistem",
+      "audit-aman",
+      "operasi",
+      "portofolio"
+    ],
+    "path": "projects/capstone/README.md",
+    "evidence": "Tunjukkan alur pengguna, uji, keamanan, pemulihan, dokumentasi, dan pertanggungjawaban keputusan."
+  }
+]

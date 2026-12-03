@@ -1,110 +1,35 @@
-# Belajar Fullstack Development
+# Akademi Rekayasa Perangkat Lunak
 
-Repository ini adalah kurikulum praktik dari fundamental ilmu komputer sampai
-fullstack engineering lanjutan. Isinya mencakup teori, soal, starter code,
-contoh solusi, tutorial, pilihan stack, security, delivery, system design, dan
-reliability.
+Buka [START-HERE.md](START-HERE.md) di VS Code. Sesi pertama membantumu
+menjalankan sebuah program, memprediksi keluarannya, dan menyimpan bukti
+bahwa kamu memahami hasilnya. Setelah fondasi terbukti, lanjutkan ke web
+atau jalur paralel Rust sesuai prasyarat.
 
-Ini bukan satu aplikasi monolitik yang dijalankan dengan satu perintah. Banyak
-file adalah snippet atau starter latihan yang perlu ditempatkan dalam proyek
-sesuai README modul.
+| Yang ingin kamu lakukan | Buka |
+|---|---|
+| Mengetahui apa yang harus dikerjakan sekarang | [Mulai di sini](START-HERE.md) |
+| Memilih urutan dan jalur | [Peta belajar](LEARNING-ROADMAP.md) |
+| Melihat seluruh kegiatan, prasyarat, dan bukti | [Kurikulum](CURRICULUM.md) |
+| Membaca materi sebuah topik | [Pelajaran](lessons/README.md) |
+| Mengerjakan soal yang dapat diuji | [Laboratorium](labs/README.md) |
+| Membangun sesuatu untuk pengguna | [Proyek](projects/README.md) |
+| Mengukur kemampuan secara mandiri | [Penilaian](assessments/README.md) |
+| Mengulang sesi berikutnya dari bukti terakhir | [Kemajuan](progress/README.md) |
+| Mencari penyebab galat atau membaca rujukan | [Pemecahan masalah](troubleshooting/README.md) dan [dokumentasi](docs/README.md) |
 
-## Mulai di sini
+## Cara menjalankan
 
-Buka **[MULAI-DI-SINI.md](MULAI-DI-SINI.md)**. Isinya langkah yang sedang dikerjakan, urutan
-keseluruhan, dan aturan memakai AI. Itu satu-satunya file yang perlu dibuka untuk tahu harus
-mengerjakan apa.
-
-Pemeriksaan repository (opsional, butuh Node.js 22.18 atau lebih baru):
-
-```bash
-npm install
-npm run validate
-```
-
-## Peta kurikulum
-
-| Tahap | Fokus | Bukti kelulusan |
-|---|---|---|
-| [Level 0](level-0-dasar-engineering/) | CS, terminal, Git, problem solving, engineering | mampu menelusuri request end-to-end dan melakukan debugging berbasis hipotesis |
-| [Level 1](level-1-dasar-web/) | HTML, CSS, JavaScript, TypeScript | website accessible/responsive dan program typed tanpa `any` |
-| [Level 2 Node](level-2-backend-nodejs/) | Node, Express, SQL, MongoDB, auth | REST API tervalidasi, teruji, memakai transaction dan authorization |
-| [Level 2 Laravel](level-2-backend-laravel/) | PHP, Laravel, Blade, Eloquent, API | alternatif backend; pilih ini atau Node sebagai fokus pertama |
-| [Level 3 React](level-3-frontend-react/) | component, hooks, router, state, form | SPA dengan loading/error/empty state, accessibility, dan test |
-| [Level 3 Vue](level-3-frontend-vue/) | Composition API, Router, Pinia, HTTP | alternatif frontend; pilih ini atau React sebagai fokus pertama |
-| [Level 4](level-4-fullstack-integrasi/) | contract, cookies/CORS, auth, Next.js, deployment, security | aplikasi end-to-end dengan cookie `HttpOnly`, CI, migration, dan rollback |
-| [Level 5](level-5-expert/) | performance, testing, Docker, CI/CD, realtime, design, reliability | proyek terukur dengan SLO, observability, load test, runbook, dan threat model |
-
-| [Modul Keamanan Web](modul-keamanan-web/) | OWASP Top 10, validasi, SQL injection, auth, XSS/CSRF, konfigurasi | audit keamanan aplikasi sendiri + laporan temuan dan perbaikan |
-
-Modul keamanan dikerjakan paralel mulai Level 2: modul 01–03 setelah kamu bisa
-membuat endpoint Express pertama, modul 04–07 bersamaan dengan Level 2–4, dan
-modul 08 (audit) untuk proyek portofolio Level 4–5.
-
-Selesaikan satu backend dan satu frontend lebih dahulu. Mempelajari dua framework
-sekaligus sering memberi ilusi kemajuan tetapi mengurangi kedalaman.
-
-Setiap level sekarang memiliki latihan mandiri tanpa solusi:
-
-- [Level 0](level-0-dasar-engineering/SELF_PROBLEM_SOLVING.md)
-- [Level 1](level-1-dasar-web/SELF_PROBLEM_SOLVING.md)
-- [Level 2 Node](level-2-backend-nodejs/kelas-node/bab-15-proyek-latihan/tantangan.md) atau
-  [Laravel](level-2-backend-laravel/SELF_PROBLEM_SOLVING.md)
-- [Level 3 React](level-3-frontend-react/kelas-react/bab-13-proyek-latihan/tantangan.md) atau
-  [Vue](level-3-frontend-vue/SELF_PROBLEM_SOLVING.md)
-- [Level 4](level-4-fullstack-integrasi/SELF_PROBLEM_SOLVING.md)
-- [Level 5](level-5-expert/SELF_PROBLEM_SOLVING.md)
-
-## Arti folder
-
-Setiap level berisi satu atau dua **kelas**. Satu bab = satu folder:
-
-```text
-kelas-xxx/bab-NN-.../
-  materi.md     penjelasan, kode contoh, hasil asli saat kode dijalankan
-  contoh/       kode contoh untuk dijalankan dan diubah
-  latihan/      file soal siap diisi, sebagian besar dengan uji otomatis
-  kunci.md      kunci, dibuka terakhir
-  kunci-kode/   kunci yang panjang, dalam bentuk file
-```
-
-Level yang kelasnya masih "kerangka" masih menyimpan bahan lama (`materi-teori/`, `materi-praktikum/`,
-`tutorial/`, `software/`). Bahan itu dipindah ke kelas lalu dihapus saat kelasnya dibuat.
-
-## Standar belajar
-
-Jangan menilai kemajuan dari jumlah file yang dibaca. Untuk setiap topik, kamu
-harus dapat:
-
-- menjelaskan konsep dengan kata sendiri;
-- memprediksi output sebelum menjalankan kode;
-- membuat implementasi tanpa melihat solusi;
-- menangani happy path, invalid input, empty state, timeout, dan permission;
-- menulis bukti otomatis yang gagal sebelum bug diperbaiki;
-- menjelaskan trade-off, risiko, dan cara rollback;
-- menemukan jawaban dari dokumentasi resmi.
-
-## Pemeriksaan kualitas
+Pakai Node.js 22.18 atau lebih baru. Dari folder utama:
 
 ```bash
-npm run audit          # sintaks JS/JSX/TS/Vue, JSON/YAML, link, struktur
-npm run validate:html  # validitas dan aksesibilitas dasar HTML
-npm run validate:types # TypeScript strict
-npm run validate       # seluruh pemeriksaan di atas
+npm run belajar
 ```
 
-Validator mencegah kerusakan struktural, tetapi tidak membuktikan semua snippet
-benar secara bisnis atau aman untuk langsung dipakai di production. Setiap proyek
-tetap memerlukan dependency sendiri, test runtime, database, dan threat model.
+Untuk memeriksa repositori setelah mengubah materi atau contoh, pasang
+dependensi pemeriksaan dengan `npm install`, lalu jalankan `npm run validate`.
+Ikuti [standar lingkungan](docs/computer-science/standar-lingkungan.md) saat
+kegiatan memerlukan alat tambahan.
 
-## Prinsip keamanan
-
-- Jangan commit `.env`, secret, credential, atau data pribadi.
-- Jangan simpan token autentikasi browser di `localStorage`; untuk pola sesi web
-  gunakan cookie `HttpOnly`, `Secure` di production, dan mitigasi CSRF.
-- Validasi dan authorize setiap input di server; validasi frontend hanya UX.
-- Gunakan query berparameter, least privilege, dependency audit, HTTPS, timeout,
-  rate limiting, logging yang tidak membocorkan secret, dan backup yang diuji.
-- Contoh kode vulnerable hanya untuk latihan security dan harus diberi label jelas.
-
-Urutan belajar dan langkah yang sedang dikerjakan ada di [MULAI-DI-SINI.md](MULAI-DI-SINI.md).
+[Arsitektur akademi](academy/README.md) menjelaskan struktur fisik,
+pencatatan sesi, dan tahap pengembangan. [Aturan belajar](LEARNING-RULES.md)
+menjelaskan cara berlatih dan memakai tutor AI.

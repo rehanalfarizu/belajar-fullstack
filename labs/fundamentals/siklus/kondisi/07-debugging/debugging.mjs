@@ -1,0 +1,11 @@
+import { pathToFileURL } from "node:url";
+
+export function solve(minute) {
+  return minute <= 960 ? "terima" : "tolak";
+
+}
+
+// Bagian ini menjalankan contoh hanya saat berkas dibuka langsung dengan Node.js.
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  console.log(solve(959));
+}

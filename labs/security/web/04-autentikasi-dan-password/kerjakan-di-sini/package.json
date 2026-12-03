@@ -1,0 +1,20 @@
+{
+  "name": "autentikasi-password-lab",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Lab hash password dan session login - HANYA UNTUK BELAJAR DI LOCALHOST",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "cek-hash": "node 01-hash-password.js",
+    "start": "node 02-auth-server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.7.5",
+    "express-session": "^1.19.0"
+  }
+}
