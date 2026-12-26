@@ -1,5 +1,10 @@
 # Bab 8. String, Angka, dan Tanggal
 
+**Tujuan.** Rapikan teks dari pengguna, tampilkan uang dalam format Indonesia, dan hitung selisih hari.
+
+**Bukti belajar.** Tebak hasil satu baris dari setiap contoh sebelum menjalankannya, lalu jelaskan satu
+tebakan yang salah.
+
 > Prasyarat: [Bab 7](../bab-07-objek/materi.md). Kode contoh di folder [`contoh/`](contoh/), file latihan di
 > [`latihan/`](latihan/).
 
@@ -45,9 +50,9 @@ Laskar
 | `trim()` | Buang spasi di awal dan akhir. **Selalu** untuk isian pengguna. |
 | `toUpperCase()` / `toLowerCase()` | Huruf besar / kecil |
 | `includes`, `startsWith`, `endsWith` | Mengandung / diawali / diakhiri. **Membedakan** huruf besar-kecil. |
-| `split(pemisah)` | Pecah menjadi array |
+| `split(pemisah)` | Pecah menjadi array di setiap pemisah. Dua spasi berurutan menghasilkan teks kosong di antaranya. |
 | `join(penyambung)` | Kebalikan: gabung array menjadi string |
-| `slice(awal, akhir)` | Ambil sebagian |
+| `slice(awal, akhir)` | Ambil dari posisi `awal` sampai **sebelum** `akhir`. Posisi dimulai dari 0, jadi `slice(0, 6)` mengambil posisi 0 sampai 5. |
 | `replaceAll(a, b)` | Ganti semua `a` dengan `b` |
 
 Untuk pencarian yang tidak membedakan huruf besar-kecil, ubah **keduanya** ke huruf kecil dulu, seperti
@@ -82,7 +87,8 @@ Rp 1.250.000
 ```
 
 - `0.1 + 0.2` bukan `0.3`. Komputer menyimpan desimal dalam bentuk biner yang tidak selalu tepat. Untuk
-  tampilan, bulatkan dengan `toFixed`. Untuk uang, simpan dalam **satuan terkecil** (Rupiah tidak punya
+  tampilan, bulatkan dengan `toFixed`. Hasil `toFixed` berupa **teks**, jadi pakai di langkah terakhir, bukan sebelum
+  dihitung lagi. Untuk uang, simpan dalam **satuan terkecil** (Rupiah tidak punya
   sen, jadi bilangan bulat sudah aman).
 - `Math.round` membulatkan ke terdekat, `floor` ke bawah, `ceil` ke atas.
 - `Intl.NumberFormat("id-ID", ...)` memformat sesuai kebiasaan Indonesia: titik untuk ribuan. Spasi antara

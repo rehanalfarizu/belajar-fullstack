@@ -6,18 +6,23 @@
 npm run belajar -- praktik fungsi
 ```
 
-Kerjakan kode di `progress/workspace/praktik/fungsi/`. Mulai dari baris
-pertama dan simpan tebakan sebelum menjalankan contoh.
+Kerjakan kode di `progress/workspace/praktik/fungsi/`. Perintah di atas
+membuatkan berkasnya dan tidak menimpa pekerjaan yang sudah ada.
 
-| Langkah | Berkas | Hasil kerja |
+| Langkah | Berkas | Yang kamu lakukan |
 |---|---|---|
-| Pelajari | [Teori inti](01-teori.md) | Jelaskan konsep dengan satu contoh buatanmu |
-| Baca dan telusuri | [Contoh](02-contoh/contoh.mjs) dan [bacaan](03-baca-kode/bacaan.mjs) | Tandai nilai dan urutan operasi |
-| Prediksi dan jalankan | [Lembar prediksi](04-prediksi-output.md) | Bandingkan tebakan dengan keluaran asli |
-| Tulis | [Terbimbing](05-latihan-terbimbing/README.md) lalu [mandiri](06-latihan-mandiri/README.md) | Isi kedua berkas kerja dan uji |
-| Diagnosis | [Debugging](07-debugging/README.md) | Tangkap satu kegagalan sebelum memperbaikinya |
-| Bangun dan periksa | [Tantangan](08-challenge/README.md) dan [uji kontrak](09-tests/kontrak.test.mjs) | Tunjukkan konsep yang sama dalam soal berbeda |
-| Rapikan, jelaskan, tinjau risiko | [Refleksi](11-refleksi.md) dan [diagnosis](10-troubleshooting.md) | Simpan bukti dan cara bantuan |
+| 1. Pelajari | [Teori](01-teori.md) | Baca, lalu jawab bagian **Cek paham** |
+| 2. Tebak | [Lembar prediksi](04-prediksi-output.md) | Tulis tebakan untuk [contoh](02-contoh/contoh.mjs) dan [bacaan](03-baca-kode/bacaan.mjs), baru jalankan |
+| 3. Dibimbing | [Latihan terbimbing](05-latihan-terbimbing/README.md) | Isi bagian yang kosong sampai uji lulus |
+| 4. Mandiri | [Latihan mandiri](06-latihan-mandiri/README.md) | Tulis fungsinya sendiri |
+| 5. Perbaiki | [Mencari kesalahan](07-debugging/README.md) | Temukan dan perbaiki kode yang salah |
+| 6. Tantangan | [Tantangan](08-challenge/README.md) | Pakai konsep yang sama di soal lain |
+| 7. Hasil nyata | bagian **Hasil nyata** di [teori](01-teori.md) | Tambahkan ke program pemantau suhumu |
+| 8. Catat | [Refleksi](11-refleksi.md) | Jelaskan dengan kata sendiri |
+
+Tidak harus selesai dalam satu sesi. Berhenti setelah satu langkah selesai, lalu
+lanjutkan dari langkah berikutnya. Kalau uji gagal, buka
+[panduan mencari kesalahan](10-troubleshooting.md).
 
 Jalankan `npm run belajar -- uji fungsi` untuk memeriksa semua tahap.
 [Catat aspek penguasaan](../../../../progress/README.md) setelah mencoba.

@@ -1,15 +1,59 @@
-# Latihan mandiri — kemasan utuh dan sisa
+# Latihan mandiri — kemasan penuh dan sisa
 
-Kembalikan objek { full, remaining }. full adalah jumlah kemasan penuh dan remaining jumlah barang yang tersisa. Sebelum mengetik, tulis pseudocode dan tabel untuk 9, 8, dan 0.
+Barang dimasukkan ke kemasan. Kamu perlu tahu berapa kemasan yang penuh dan berapa barang yang belum masuk kemasan penuh.
 
-| Panggilan | Hasil yang diharapkan |
+## Yang diterima dan dihasilkan
+
+| Masukan | Arti |
 |---|---|
-| `solve(9, 4)` | `{"full":2,"remaining":1}` |
-| `solve(8, 4)` | `{"full":2,"remaining":0}` |
+| `total` | jumlah semua barang |
+| `capacity` | isi satu kemasan |
 
-Mulai dengan dua kasus tulis tangan. Tentukan parameter, keluaran, dan data yang harus tetap utuh. Isi fungsi sendiri di berkas kerja.
+**Hasil:** objek `{ full, remaining }`, diserahkan dengan `return`.
 
-Buka `progress/workspace/praktik/berpikir/mandiri.mjs` di VS Code.
-Jalankan `node progress/workspace/praktik/berpikir/mandiri.mjs`
-untuk mencoba contoh di berkas. Periksa seluruh kontrak dengan
-`npm run belajar -- uji berpikir mandiri`.
+## Aturan
+
+- `full` adalah jumlah kemasan yang terisi penuh.
+- `remaining` adalah jumlah barang yang tersisa.
+- Tulis pseudocode dan tabel untuk 9, 8, dan 0 barang sebelum membuat kode.
+
+## Contoh
+
+| Panggilan | Hasil |
+|---|---|
+| `solve(9, 4)` | `{ full: 2, remaining: 1 }` |
+| `solve(8, 4)` | `{ full: 2, remaining: 0 }` |
+| `solve(0, 4)` | `{ full: 0, remaining: 0 }` |
+
+## Langkah
+
+1. Kerjakan dua contoh dengan tangan, termasuk satu yang tepat di batas atau kosong.
+2. Tulis langkahnya dalam bahasa Indonesia sebagai komentar di dalam fungsi.
+3. Ubah setiap langkah menjadi kode, lalu hapus baris `throw new Error(...)`.
+
+<details>
+<summary>Petunjuk 1</summary>
+
+Pakai dua alat dari teori: satu untuk pembulatan ke bawah, satu untuk sisa bagi.
+
+</details>
+
+<details>
+<summary>Petunjuk 2</summary>
+
+Hitung kedua nilai lebih dulu, lalu gabungkan menjadi satu objek.
+
+</details>
+
+## Memeriksa hasil
+
+Kerjakan di `progress/workspace/praktik/berpikir/mandiri.mjs`. Jalankan dari folder utama repo.
+
+```bash
+node progress/workspace/praktik/berpikir/mandiri.mjs
+npm run belajar -- uji berpikir mandiri
+```
+
+Perintah pertama mencoba satu contoh. Perintah kedua memeriksa semua contoh di tabel.
+
+**Selesai kalau** uji menampilkan `fail 0` dan kamu mengerjakannya tanpa melihat jawaban lain.

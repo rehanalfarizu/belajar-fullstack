@@ -2,7 +2,7 @@
 
 Tulis jawaban yang bukan kode di sini: tebakan, penjelasan, catatan percobaan. Tulis **sebelum** membuka kunci.
 
-## Level 1: Jumlah dan rata-rata
+## Level 1: Jumlah dari 1 sampai n
 
 
 

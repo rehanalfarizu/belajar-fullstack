@@ -6,12 +6,14 @@ Prediksi contoh dengan copies bernilai 10, 8, dan 0. Untuk bacaan, prediksi saat
 |---|---|---|---|
 | | | | |
 
-Dari akar repositori, jalankan dua berkas ini setelah mencatat tebakan.
-Untuk variasi nilai yang ditentukan di dalam kode, coba pada salinan di ruang kerja.
+Tulis tebakanmu di tabel dulu. Setelah itu, jalankan dua berkas ini dari folder
+utama repo. Untuk mencoba nilai lain, salin berkasnya ke `progress/workspace/praktik/`
+dan ubah salinannya, supaya contoh aslinya tetap utuh.
 
 ```bash
 node labs/fundamentals/siklus/berpikir/02-contoh/contoh.mjs
 node labs/fundamentals/siklus/berpikir/03-baca-kode/bacaan.mjs
 ```
 
-Jika tebakan berbeda, catat operasi pertama yang menghasilkan nilai berbeda.
+Kalau tebakanmu berbeda, cari baris **pertama** yang hasilnya tidak sesuai. Tulis
+kenapa kamu menebak begitu, dan apa yang sebenarnya terjadi.

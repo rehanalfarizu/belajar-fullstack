@@ -1,15 +1,62 @@
-# Tantangan penerapan — ambil jumlah dalam rentang
+# Tantangan — jumlah dalam batas
 
-Terima teks digit desimal dan batas maksimum bilangan bulat aman nonnegatif. Kembalikan angka dari teks bila aman dan tidak melebihi batas. Kembalikan null untuk masukan salah, nilai kosong, atau nilai terlalu besar.
+Pembeli mengetik jumlah barang. Jumlahnya tidak boleh melewati batas per orang.
 
-| Panggilan | Hasil yang diharapkan |
+## Yang diterima dan dihasilkan
+
+| Masukan | Arti |
+|---|---|
+| `raw` | jumlah yang diketik, seharusnya teks |
+| `max` | batas tertinggi berupa angka |
+
+**Hasil:** angka, atau `null` kalau tidak sah, diserahkan dengan `return`.
+
+## Aturan
+
+- `raw` harus memenuhi aturan latihan terbimbing.
+- Angka yang sama dengan `max` masih boleh.
+- Angka di atas `max` menghasilkan `null`.
+
+## Contoh
+
+| Panggilan | Hasil |
 |---|---|
 | `solve("04", 4)` | `4` |
 | `solve("5", 4)` | `null` |
+| `solve("0", 0)` | `0` |
+| `solve("", 2)` | `null` |
+| `solve("-1", 2)` | `null` |
 
-Pertahankan uji yang sudah lulus. Tambahkan satu kasusmu sendiri dan jelaskan bagaimana aturan berubah dari soal mandiri.
+## Langkah
 
-Buka `progress/workspace/praktik/variabel/tantangan.mjs` di VS Code.
-Jalankan `node progress/workspace/praktik/variabel/tantangan.mjs`
-untuk mencoba contoh di berkas. Periksa seluruh kontrak dengan
-`npm run belajar -- uji variabel tantangan`.
+1. Kerjakan dua contoh dengan tangan, termasuk satu yang tepat di batas atau kosong.
+2. Tulis langkahnya dalam bahasa Indonesia sebagai komentar di dalam fungsi.
+3. Ubah setiap langkah menjadi kode, lalu hapus baris `throw new Error(...)`.
+4. Setelah lulus, buat satu contoh sendiri dan tebak hasilnya sebelum menjalankan.
+
+<details>
+<summary>Petunjuk 1</summary>
+
+Mulai dari langkah latihan terbimbing, lalu tambahkan satu pemeriksaan.
+
+</details>
+
+<details>
+<summary>Petunjuk 2</summary>
+
+Bandingkan setelah menjadi angka, bukan saat masih teks.
+
+</details>
+
+## Memeriksa hasil
+
+Kerjakan di `progress/workspace/praktik/variabel/tantangan.mjs`. Jalankan dari folder utama repo.
+
+```bash
+node progress/workspace/praktik/variabel/tantangan.mjs
+npm run belajar -- uji variabel tantangan
+```
+
+Perintah pertama mencoba satu contoh. Perintah kedua memeriksa semua contoh di tabel.
+
+**Selesai kalau** uji menampilkan `fail 0` dan kamu bisa menjelaskan bedanya dengan soal mandiri.

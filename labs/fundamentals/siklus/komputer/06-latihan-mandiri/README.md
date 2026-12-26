@@ -1,15 +1,58 @@
 # Latihan mandiri — sapaan terminal
 
-Kembalikan Halo, NAMA. dengan satu spasi setelah koma. Buang spasi di tepi nama. Pakai Pelajar bila argumennya kosong atau hanya spasi.
+Program menyapa pengguna. Orang sering tidak sengaja mengetik spasi berlebih.
 
-| Panggilan | Hasil yang diharapkan |
+## Yang diterima dan dihasilkan
+
+| Masukan | Arti |
+|---|---|
+| `name` | nama pengguna, atau `undefined` kalau tidak diberikan |
+
+**Hasil:** teks berpola `Halo, NAMA.`, diserahkan dengan `return`.
+
+## Aturan
+
+- Spasi di awal dan akhir nama dibuang.
+- Kalau nama tidak diberikan, kosong, atau hanya berisi spasi, pakai `Pelajar`.
+- Ada satu spasi setelah koma dan satu titik di akhir.
+
+## Contoh
+
+| Panggilan | Hasil |
 |---|---|
 | `solve(" Nisa ")` | `"Halo, Nisa."` |
 | `solve()` | `"Halo, Pelajar."` |
+| `solve("   ")` | `"Halo, Pelajar."` |
 
-Mulai dengan dua kasus tulis tangan. Tentukan parameter, keluaran, dan data yang harus tetap utuh. Isi fungsi sendiri di berkas kerja.
+## Langkah
 
-Buka `progress/workspace/praktik/komputer/mandiri.mjs` di VS Code.
-Jalankan `node progress/workspace/praktik/komputer/mandiri.mjs Nisa`
-untuk mencoba contoh di berkas. Periksa seluruh kontrak dengan
-`npm run belajar -- uji komputer mandiri`.
+1. Kerjakan dua contoh dengan tangan, termasuk satu yang tepat di batas atau kosong.
+2. Tulis langkahnya dalam bahasa Indonesia sebagai komentar di dalam fungsi.
+3. Ubah setiap langkah menjadi kode, lalu hapus baris `throw new Error(...)`.
+
+<details>
+<summary>Petunjuk 1</summary>
+
+`trim()` hanya bisa dipakai pada teks. Apa yang terjadi kalau `name` bernilai `undefined`?
+
+</details>
+
+<details>
+<summary>Petunjuk 2</summary>
+
+Ubah dulu `undefined` menjadi teks kosong, buang spasinya, lalu periksa apakah hasilnya kosong.
+
+</details>
+
+## Memeriksa hasil
+
+Kerjakan di `progress/workspace/praktik/komputer/mandiri.mjs`. Jalankan dari folder utama repo.
+
+```bash
+node progress/workspace/praktik/komputer/mandiri.mjs Nisa
+npm run belajar -- uji komputer mandiri
+```
+
+Perintah pertama mencoba satu contoh. Perintah kedua memeriksa semua contoh di tabel.
+
+**Selesai kalau** uji menampilkan `fail 0` dan kamu mengerjakannya tanpa melihat jawaban lain.

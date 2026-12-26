@@ -162,6 +162,55 @@ console.log(keranjang.jumlah(), keranjang.isi);
 Fungsi yang menjadi properti objek disebut **method**. Di dalamnya, `this` berarti "objek ini". Pola
 objek dengan method dikembangkan menjadi `class` di bab 15.
 
+## 7.5 Tiga hal yang sering tertukar
+
+Kode: `contoh/05-salinan-dan-nol.js`
+
+```js
+const asli = { nama: "Sari", stok: 0 };
+
+const namaKedua = asli;          // bukan salinan
+const salinan = { ...asli };     // salinan
+
+namaKedua.stok = 5;
+console.log(asli.stok, salinan.stok);
+
+// nilai 0 berbeda dengan properti yang tidak ada
+console.log(salinan.stok, salinan.harga);
+console.log(salinan.stok ?? "belum diisi", salinan.harga ?? "belum diisi");
+
+// nama properti yang tersimpan di variabel
+const kolom = "nama";
+console.log(salinan[kolom], salinan.kolom);
+```
+
+### Hasilnya
+
+```
+5 0
+0 undefined
+0 belum diisi
+Sari undefined
+```
+
+**1. Nama kedua dan salinan.** Tanda `=` pada objek tidak menyalin isinya.
+
+```
+asli ─────────┐
+              ├──► { nama: "Sari", stok: 5 }
+namaKedua ────┘
+
+salinan ─────────► { nama: "Sari", stok: 0 }
+```
+
+Mengubah lewat `namaKedua` ikut mengubah `asli`, karena keduanya menunjuk objek yang sama. `salinan` tidak terpengaruh.
+
+**2. Nol dan tidak ada.** Stok 0 berarti datanya ada dan jumlahnya nol. `undefined` berarti propertinya tidak pernah
+diisi. Tanda `??` memakai nilai pengganti **hanya** untuk `null` dan `undefined`, sehingga 0 tetap 0.
+
+**3. Titik dan kurung siku.** `salinan[kolom]` membaca properti yang namanya **tersimpan di** `kolom`, yaitu `nama`.
+`salinan.kolom` mencari properti yang benar-benar bernama `kolom`, dan itu tidak ada.
+
 ## Kesalahan umum
 
 - Lupa koma antarproperti.

@@ -1,15 +1,58 @@
-# Latihan mandiri — saring buku yang bisa dipinjam
+# Latihan mandiri — buku yang bisa dipinjam
 
-Kembalikan array judul hanya untuk buku yang stoknya positif, dalam urutan awal. Jangan ubah array atau objek asal.
+Pengunjung hanya ingin melihat buku yang stoknya masih ada.
 
-| Panggilan | Hasil yang diharapkan |
+## Yang diterima dan dihasilkan
+
+| Masukan | Arti |
 |---|---|
-| `solve([{"title":"A","stock":0},{"title":"B","stock":2},{"title":"C","stock":1}])` | `["B","C"]` |
+| `books` | array buku berbentuk `{ title, stock }` |
+
+**Hasil:** array judul, diserahkan dengan `return`.
+
+## Aturan
+
+- Ambil judul buku yang stoknya lebih dari 0.
+- Urutannya sama dengan data asal.
+- Jangan mengubah data asal.
+
+## Contoh
+
+| Panggilan | Hasil |
+|---|---|
+| `solve([{ title: "A", stock: 0 }, { title: "B", stock: 2 }, { title: "C", stock: 1 }])` | `["B", "C"]` |
 | `solve([])` | `[]` |
+| `solve([{ title: "A", stock: 0 }])` | `[]` |
 
-Mulai dengan dua kasus tulis tangan. Tentukan parameter, keluaran, dan data yang harus tetap utuh. Isi fungsi sendiri di berkas kerja.
+## Langkah
 
-Buka `progress/workspace/praktik/koleksi/mandiri.mjs` di VS Code.
-Jalankan `node progress/workspace/praktik/koleksi/mandiri.mjs`
-untuk mencoba contoh di berkas. Periksa seluruh kontrak dengan
-`npm run belajar -- uji koleksi mandiri`.
+1. Kerjakan dua contoh dengan tangan, termasuk satu yang tepat di batas atau kosong.
+2. Tulis langkahnya dalam bahasa Indonesia sebagai komentar di dalam fungsi.
+3. Ubah setiap langkah menjadi kode, lalu hapus baris `throw new Error(...)`.
+
+<details>
+<summary>Petunjuk 1</summary>
+
+Mulai dari cara kerja latihan terbimbing, lalu tambahkan satu syarat.
+
+</details>
+
+<details>
+<summary>Petunjuk 2</summary>
+
+Syaratnya memeriksa stok, tetapi yang dimasukkan ke hasil adalah judul.
+
+</details>
+
+## Memeriksa hasil
+
+Kerjakan di `progress/workspace/praktik/koleksi/mandiri.mjs`. Jalankan dari folder utama repo.
+
+```bash
+node progress/workspace/praktik/koleksi/mandiri.mjs
+npm run belajar -- uji koleksi mandiri
+```
+
+Perintah pertama mencoba satu contoh. Perintah kedua memeriksa semua contoh di tabel.
+
+**Selesai kalau** uji menampilkan `fail 0` dan kamu mengerjakannya tanpa melihat jawaban lain.

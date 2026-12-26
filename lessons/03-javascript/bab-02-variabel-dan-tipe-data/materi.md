@@ -79,6 +79,9 @@ console.log(typeof null);
 
 Masih ada tipe `object` dan array (bab 6–7).
 
+`console.log` boleh menerima beberapa nilai yang dipisah koma. Nilainya dicetak dalam satu baris dengan spasi di
+antaranya.
+
 ### Hasilnya
 
 ```
@@ -146,6 +149,33 @@ false false true true
 | `Number("15")` | Ubah teks menjadi angka. Kalau bukan angka, hasilnya `NaN` (*Not a Number*). |
 | `String(42)` | Ubah ke teks |
 | `Boolean(x)` | Ubah ke `true`/`false`. Yang menjadi `false`: `0`, `""`, `null`, `undefined`, `NaN`, dan `false`. Selain itu `true`, termasuk `"0"`. |
+
+### Kapan JavaScript mengubah tipe sendiri
+
+Kode: `contoh/05-konversi-otomatis.js`
+
+```js
+console.log("8" / "2");
+console.log("8" - 3);
+console.log(5 + 1 + "2");
+console.log("2" + 5 + 1);
+```
+
+### Hasilnya
+
+```
+4
+5
+62
+251
+```
+
+- `-`, `*`, dan `/` hanya punya arti berhitung, jadi teks diubah menjadi angka.
+- `+` punya dua arti. Kalau salah satu sisinya teks, hasilnya **disambung**.
+- Perhitungan berjalan dari kiri. Pada baris ketiga, `5 + 1` menjadi 6 dulu, baru disambung dengan `"2"`. Pada baris
+  keempat, `"2" + 5` sudah menjadi teks `"25"`, sehingga 1 ikut disambung.
+
+Jangan mengandalkan perubahan otomatis ini. Pakai `Number()` supaya maksud kodemu jelas.
 
 Kenapa penting: **semua isian form dan data dari URL berbentuk string**. Lupa mengubahnya ke angka adalah
 penyebab bug "total belanja jadi 1000050000".

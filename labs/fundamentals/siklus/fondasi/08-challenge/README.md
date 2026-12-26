@@ -1,15 +1,60 @@
-# Tantangan penerapan — pindahkan aturan ke daftar pesanan
+# Tantangan — pesanan yang diterima
 
-Orders berisi objek { id, units }. Kembalikan { accepted, total } untuk pesanan dengan units lebih besar dari nol dan paling banyak maxUnits. Accepted memuat ID dalam urutan awal dan total adalah jumlah unitnya.
+Toko menerima pesanan selama jumlahnya masuk akal.
 
-| Panggilan | Hasil yang diharapkan |
+## Yang diterima dan dihasilkan
+
+| Masukan | Arti |
 |---|---|
-| `solve([{"id":"A","units":0},{"id":"B","units":2},{"id":"C","units":3}], 2)` | `{"accepted":["B"],"total":2}` |
-| `solve([], 5)` | `{"accepted":[],"total":0}` |
+| `orders` | array pesanan berbentuk `{ id, units }` |
+| `maxUnits` | jumlah tertinggi per pesanan |
 
-Pertahankan uji yang sudah lulus. Tambahkan satu kasusmu sendiri dan jelaskan bagaimana aturan berubah dari soal mandiri.
+**Hasil:** objek `{ accepted, total }`, diserahkan dengan `return`.
 
-Buka `progress/workspace/praktik/fondasi/tantangan.mjs` di VS Code.
-Jalankan `node progress/workspace/praktik/fondasi/tantangan.mjs`
-untuk mencoba contoh di berkas. Periksa seluruh kontrak dengan
-`npm run belajar -- uji fondasi tantangan`.
+## Aturan
+
+- Pesanan diterima kalau `units` lebih dari 0 dan paling banyak `maxUnits`.
+- `accepted` adalah array `id` yang diterima, urutannya sama dengan data asal.
+- `total` adalah jumlah `units` dari pesanan yang diterima.
+
+## Contoh
+
+| Panggilan | Hasil |
+|---|---|
+| `solve([{ id: "A", units: 0 }, { id: "B", units: 2 }, { id: "C", units: 3 }], 2)` | `{ accepted: ["B"], total: 2 }` |
+| `solve([], 5)` | `{ accepted: [], total: 0 }` |
+| `solve([{ id: "B", units: 2 }, { id: "A", units: 1 }], 2)` | `{ accepted: ["B", "A"], total: 3 }` |
+
+## Langkah
+
+1. Kerjakan dua contoh dengan tangan, termasuk satu yang tepat di batas atau kosong.
+2. Tulis langkahnya dalam bahasa Indonesia sebagai komentar di dalam fungsi.
+3. Ubah setiap langkah menjadi kode, lalu hapus baris `throw new Error(...)`.
+4. Setelah lulus, buat satu contoh sendiri dan tebak hasilnya sebelum menjalankan.
+
+<details>
+<summary>Petunjuk 1</summary>
+
+Terjemahkan "paling banyak" dengan tabel di teori.
+
+</details>
+
+<details>
+<summary>Petunjuk 2</summary>
+
+Polanya sama dengan soal yang mengembalikan dua hasil di materi `koleksi`.
+
+</details>
+
+## Memeriksa hasil
+
+Kerjakan di `progress/workspace/praktik/fondasi/tantangan.mjs`. Jalankan dari folder utama repo.
+
+```bash
+node progress/workspace/praktik/fondasi/tantangan.mjs
+npm run belajar -- uji fondasi tantangan
+```
+
+Perintah pertama mencoba satu contoh. Perintah kedua memeriksa semua contoh di tabel.
+
+**Selesai kalau** uji menampilkan `fail 0` dan kamu bisa menjelaskan bedanya dengan soal mandiri.

@@ -8,7 +8,8 @@ HTML. Saat ada galat, temukan berkas, nomor baris, dan operasi yang gagal.
 [menjalankan program dari terminal](../../00-computing-fundamentals/terminal.md).
 Prediksi satu baris keluaran sebelum menekan Enter.
 
-> Prasyarat: [Kelas CSS](../../05-frontend/css/README.md). Kode contoh di folder [`contoh/`](contoh/), file latihan di
+> Prasyarat: bisa menjalankan `node` dari terminal. Belum belajar HTML? Lewati bagian 1.2 dan Level 2
+> dulu, lalu kembali setelah [Kelas HTML](../../05-frontend/html/README.md). Kode contoh di folder [`contoh/`](contoh/), file latihan di
 > [`latihan/`](latihan/).
 
 HTML = isi, CSS = tampilan, **JavaScript = perilaku**: menghitung, memeriksa isian, menyimpan data,
@@ -121,6 +122,16 @@ Cara membaca:
 
 Di browser, pesan yang sama muncul merah di Console, dengan tautan ke baris yang salah.
 
+### Dua waktu munculnya error
+
+| Jenis | Kapan ditemukan | Akibatnya |
+|---|---|---|
+| Error penulisan: `SyntaxError` | **Sebelum** program jalan, saat Node membaca seluruh file | **Tidak ada** baris yang jalan, termasuk baris pertama |
+| Error saat berjalan: `TypeError`, `ReferenceError` | Saat baris yang salah dijalankan | Baris di atasnya sudah jalan, baris di bawahnya tidak |
+
+Contoh `SyntaxError` adalah lupa menutup kurung atau tanda kutip. Karena itu, `SyntaxError` di baris terakhir
+muncul lebih dulu daripada `TypeError` di baris kedua.
+
 **Kebiasaan terpenting di kelas ini: baca pesan error sampai habis sebelum mengubah apa pun.** Hampir
 selalu pesan itu sudah memberi tahu masalahnya.
 
@@ -128,8 +139,8 @@ selalu pesan itu sudah memberi tahu masalahnya.
 
 - Lupa tanda kutip pada teks: `console.log(Halo)` menghasilkan `ReferenceError: Halo is not defined`.
 - `<script>` tanpa `defer` di `head`, lalu kode tidak menemukan elemen halaman (bab 9).
-- Menjalankan `node` dari folder yang salah: `Cannot find module`. Cek folder dengan `pwd` (Mac/Linux)
-  atau `cd` (Windows).
+- Menjalankan `node` dari folder yang salah: `Cannot find module`. Cek folder dengan `pwd`. Perintah
+  ini berlaku di PowerShell, Mac, dan Linux.
 - Langsung mengubah kode secara acak saat error, tanpa membaca pesannya.
 
 ## Latihan
@@ -192,6 +203,7 @@ console.log("Akhir";
 
 - JavaScript berjalan di browser (`<script defer>`) dan di Node (`node file.js`).
 - `console.log` untuk melihat isi program.
-- Error: baca jenis, pesan, dan nomor barisnya. Program berhenti di error pertama.
+- Error: baca jenis, pesan, dan nomor barisnya. Program berhenti di error pertama, dan `SyntaxError`
+  mencegah seluruh program jalan.
 
 Berikutnya: [Bab 2. Variabel dan tipe data](../bab-02-variabel-dan-tipe-data/materi.md)

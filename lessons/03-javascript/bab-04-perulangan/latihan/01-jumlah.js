@@ -1,5 +1,5 @@
 /*
-  JavaScript Bab 4 · Level 1: Jumlah dan rata-rata
+  JavaScript Bab 4 · Level 1: Jumlah dari 1 sampai n
 
   Lengkapi jumlahSampai(n) yang mengembalikan 1 + 2 + ... + n memakai for. Kalau n kurang dari
   1, kembalikan 0.

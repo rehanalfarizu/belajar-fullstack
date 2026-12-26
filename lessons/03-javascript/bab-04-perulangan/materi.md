@@ -154,7 +154,28 @@ Ketemu: Negeri 5 Menara
 
 - `for (const j of judul)` mengambil setiap isi array satu per satu (array dibahas di bab 6). Lebih jelas
   daripada `for` dengan indeks kalau tidak butuh nomornya.
-- `break` keluar dari perulangan saat itu juga. `continue` melompat ke putaran berikutnya.
+- `j.startsWith("Negeri")` bernilai `true` kalau teksnya diawali `Negeri`.
+- `break` keluar dari perulangan saat itu juga. Judul keempat tidak pernah diperiksa.
+
+`continue` hanya melewati **satu putaran**, lalu perulangan tetap berjalan:
+
+Kode: `contoh/05-continue.js`
+
+```js
+for (const stok of [3, 0, 5]) {
+  if (stok === 0) continue;
+  console.log("Tersedia:", stok);
+}
+console.log("Selesai");
+```
+
+### Hasilnya
+
+```
+Tersedia: 3
+Tersedia: 5
+Selesai
+```
 
 ## Kesalahan umum
 
@@ -182,7 +203,7 @@ Ketik ulang `contoh/02-akumulator.js`, lalu ubah supaya menjumlah angka **ganjil
 **Selesai kalau:**
 - [ ] Hasilnya 2500. Kamu bisa menjelaskan kenapa.
 
-### Level 1: Jumlah dan rata-rata
+### Level 1: Jumlah dari 1 sampai n
 
 File: [`latihan/01-jumlah.js`](latihan/01-jumlah.js)
 

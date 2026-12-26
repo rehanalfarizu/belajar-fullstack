@@ -92,7 +92,19 @@ console.log(harga);
 [ 85000, 120000, 45000, 99000 ]
 ```
 
-Ketiganya menerima **fungsi** (bab 5) yang dijalankan untuk setiap isi:
+Ketiganya menerima **fungsi** ([bab 5.5](../bab-05-fungsi/materi.md)) yang dijalankan untuk setiap isi.
+
+**Dari mana `h` berasal?** Kamu tidak pernah mengisinya sendiri. `h` adalah parameter, dan `map` yang mengisinya
+dengan isi array satu per satu. Namanya bebas: `h`, `harga`, atau `nilai` memberi hasil yang sama.
+
+| Putaran | `h` diisi | `map`: `h * 0.9` | `filter`: `h < 100000` |
+|---|---|---|---|
+| 1 | 85000 | 76500 | `true`, disimpan |
+| 2 | 120000 | 108000 | `false`, dilewati |
+| 3 | 45000 | 40500 | `true`, disimpan |
+| 4 | 99000 | 89100 | `true`, disimpan |
+
+Perhatikan bedanya: hasil `map` adalah nilai yang **dihitung**, sedangkan hasil `filter` adalah isi **aslinya**.
 
 | Method | Fungsi mengembalikan | Hasil method |
 |---|---|---|

@@ -140,6 +140,59 @@ undefined
 Variabel yang dibuat di dalam `{ }` (fungsi, `if`, `for`) hanya ada di dalam kurung kurawal itu. Ini hal
 yang baik: fungsi tidak saling mengganggu variabel fungsi lain.
 
+Contoh memakai `typeof ruang` supaya program tidak berhenti. Kalau kamu menulis `console.log(ruang)` di luar fungsi,
+hasilnya `ReferenceError: ruang is not defined`.
+
+## 5.5 Fungsi sebagai nilai
+
+Fungsi bisa diperlakukan seperti angka atau teks: disimpan di variabel, dikirim ke fungsi lain, dan dikembalikan
+dengan `return`.
+
+Kode: `contoh/05-fungsi-sebagai-nilai.js`
+
+```js
+// fungsi disimpan di variabel, lalu dikirim sebagai argumen
+const beriTanda = (teks) => `${teks}!`;
+
+function pakaiDuaKali(teks, aksi) {
+  return aksi(aksi(teks));
+}
+
+console.log(pakaiDuaKali("Halo", beriTanda));
+
+// fungsi yang mengembalikan fungsi baru
+function buatPenyapa(salam) {
+  return (nama) => `${salam}, ${nama}`;
+}
+
+const sapaPagi = buatPenyapa("Selamat pagi");
+const sapaMalam = buatPenyapa("Selamat malam");
+console.log(sapaPagi("Sari"));
+console.log(sapaMalam("Dodi"));
+```
+
+### Hasilnya
+
+```
+Halo!!
+Selamat pagi, Sari
+Selamat malam, Dodi
+```
+
+**Mengirim fungsi.** `beriTanda` dikirim **tanpa** tanda kurung, karena yang dikirim adalah fungsinya, bukan hasilnya:
+
+| Penulisan | Artinya |
+|---|---|
+| `beriTanda` | fungsinya sendiri, belum dijalankan |
+| `beriTanda("Halo")` | hasil menjalankan fungsinya, yaitu `"Halo!"` |
+
+`pakaiDuaKali` menerima fungsi itu dengan nama `aksi`, lalu memutuskan kapan menjalankannya. Fungsi yang dikirim
+seperti ini disebut ***callback***. Kamu akan memakainya terus di bab 6 (`map`, `filter`) dan bab 10 (event).
+
+**Mengembalikan fungsi.** `buatPenyapa("Selamat pagi")` menghasilkan fungsi baru yang masih menunggu `nama`.
+`buatPenyapa` sudah selesai, tetapi fungsi baru itu tetap ingat isi `salam`. Kemampuan mengingat variabel dari tempat
+fungsi dibuat disebut ***closure***. `sapaPagi` dan `sapaMalam` punya ingatan masing-masing.
+
 ## Fungsi yang baik
 
 1. **Satu fungsi, satu tugas.** `hitungDenda` menghitung, tidak sekaligus mencetak dan menyimpan.
@@ -222,6 +275,7 @@ Jalankan: `node lessons/03-javascript/bab-05-fungsi/latihan/03-ulangi.js`
 
 - `function nama(parameter) { return hasil; }`, dipanggil dengan `nama(argumen)`.
 - `return` menyerahkan hasil, `console.log` hanya mencetak.
+- Fungsi bisa dikirim ke fungsi lain (*callback*) dan bisa mengingat variabel tempatnya dibuat (*closure*).
 - Arrow function `(x) => ...` untuk fungsi singkat. Variabel di dalam `{ }` tidak terlihat di luar.
 
 Berikutnya: [Bab 6. Array](../bab-06-array/materi.md)

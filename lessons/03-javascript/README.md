@@ -1,6 +1,7 @@
 # Kelas JavaScript
 
-Langkah setelah [Kelas CSS](../05-frontend/css/README.md). Ini kelas terpenting di seluruh jalur: kemampuan memecah
+Bab 1–8 bisa dikerjakan tanpa Kelas HTML dan CSS, karena dijalankan di terminal. Mulai bab 9 kamu
+membutuhkan dasar [HTML](../05-frontend/html/README.md) dan [CSS](../05-frontend/css/README.md). Ini kelas terpenting di seluruh jalur: kemampuan memecah
 masalah dibangun di sini, bukan di framework. Kerjakan bab demi bab, jangan dipercepat.
 
 ## Isi setiap bab
@@ -15,7 +16,7 @@ bab-06-array/
 
 Dua jenis file latihan:
 
-- **`.js` saja** (bab 1–8, 13–15): dijalankan dengan Node dari folder repo, misalnya
+- **`.js` saja** (hampir semua soal bab 1–8, serta bab 13–15): dijalankan dengan Node dari folder repo, misalnya
   `node lessons/03-javascript/bab-06-array/latihan/01-nilai.js`. Di bagian bawah file ada **uji
   otomatis**. Kerjakan sampai semua baris menampilkan `LULUS`.
 - **`.html` + `.js`** (bab 9–12, sebagian bab 13): dibuka dengan Live Server, soal ada di komentar HTML,
