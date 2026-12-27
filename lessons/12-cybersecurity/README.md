@@ -7,7 +7,9 @@ harus dapat meninjau suatu perubahan.
 
 1. Kerjakan [validasi masukan](../../labs/security/validasi/README.md).
 2. Pada API sendiri, telusuri identitas dan keputusan hak akses secara terpisah.
-3. Setelah memahami pengujian, lakukan
+3. Kerjakan [modul keamanan dan arsitektur](../../labs/security/keamanan-arsitektur/README.md)
+   secara bertahap. Bab 01 sudah bisa dimulai setelah `kondisi`.
+4. Setelah memahami pengujian, lakukan
    [penilaian keamanan defensif](../../assessments/keamanan.md).
 
 Bukti yang dinilai adalah uji yang menunjukkan hak akses sah bekerja,

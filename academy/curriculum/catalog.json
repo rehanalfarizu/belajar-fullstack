@@ -392,6 +392,18 @@
     "evidence": "Lulus uji kontrak masukan dan pastikan pesan publik tidak mengandung nilai yang ditolak."
   },
   {
+    "id": "keamanan-arsitektur",
+    "domain": "E",
+    "type": "lab",
+    "title": "Modul keamanan dan arsitektur software",
+    "requires": [
+      "asinkron",
+      "postgresql"
+    ],
+    "path": "labs/security/keamanan-arsitektur/README.md",
+    "evidence": "Lulus uji 13 bab, lalu serahkan laporan audit, dua catatan keputusan arsitektur, dan bukti sebelum serta sesudah perbaikan."
+  },
+  {
     "id": "audit-aman",
     "domain": "E",
     "type": "penilaian",

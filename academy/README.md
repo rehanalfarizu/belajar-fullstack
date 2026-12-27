@@ -8,7 +8,7 @@ Gunakan [panduan sesi](../START-HERE.md) untuk belajar. Gunakan
 README.md                   pengantar dan navigasi
 START-HERE.md               kegiatan pertama dan cara melanjutkan
 LEARNING-ROADMAP.md          urutan utama dan jalur paralel
-CURRICULUM.md                indeks 43 kegiatan dan bukti
+CURRICULUM.md                indeks 44 kegiatan dan bukti
 LEARNING-RULES.md            cara berlatih dan memakai AI
 academy/
   curriculum/               katalog kegiatan

@@ -65,6 +65,7 @@ Setiap baris punya ID untuk pencatatan kemajuan. Prasyarat dianggap terpenuhi ke
 | ID dan aktivitas | Jenis | Prasyarat | Bukti yang ditunjukkan |
 |---|---|---|---|
 | `validasi` · [Validasi masukan dan penanganan galat](labs/security/validasi/README.md) | Laboratorium | `kondisi` | Lulus uji kontrak masukan dan pastikan pesan publik tidak mengandung nilai yang ditolak. |
+| `keamanan-arsitektur` · [Modul keamanan dan arsitektur software](labs/security/keamanan-arsitektur/README.md) | Laboratorium | `asinkron`, `postgresql` | Lulus uji 13 bab, lalu serahkan laporan audit, dua catatan keputusan arsitektur, dan bukti sebelum serta sesudah perbaikan. |
 | `audit-aman` · [Tinjauan defensif dan bukti perbaikan](assessments/keamanan.md) | Penilaian | `api-perpustakaan`, `pengujian` | Catat aset dan risiko, verifikasi kontrol, perbaiki satu temuan di kode sendiri, dan simpan uji regresi. |
 
 ## F. DevOps, cloud, dan infrastruktur

@@ -9,6 +9,7 @@ galat yang perlu diperbaiki, dan uji kontrak.
 | `algoritma` | [Ringkasan stok dengan JavaScript](fundamentals/stock-summary/README.md) | 3 · Mandiri |
 | `debug` | [Lacak galat rata-rata stok](programming/debugging/README.md) | 2 · Dengan petunjuk |
 | `validasi` | [Validasi masukan pelanggan](security/validasi/README.md) | 3 · Mandiri |
+| `keamanan-arsitektur` | [Modul keamanan dan arsitektur software, 13 bab](security/keamanan-arsitektur/README.md) | 2–4 · Bertahap |
 | `rust-cli` | [Ringkasan stok dari berkas dengan Rust](rust/README.md) | 4 · Tantangan rekayasa |
 | `ai-evaluasi` | [Evaluasi keluaran AI tiruan](ai-engineering/evaluasi/README.md) | 3 · Mandiri |
 

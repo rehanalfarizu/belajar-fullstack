@@ -48,4 +48,6 @@ Temukan tempat aturan peminjaman diperiksa dan tempat data ditulis.
 Jika aturan muncul di beberapa lapisan, cari sumber keputusan yang
 digunakan semua jalur. Standar lulusnya adalah alur dapat ditelusuri, masalah
 ditangani di lapisan yang berwenang, dan uji sesuai dengan batas yang dipilih.
+Untuk latihan bertahap dengan uji otomatis, kerjakan bab 02, 10, dan 11 di
+[modul keamanan dan arsitektur](../../labs/security/keamanan-arsitektur/README.md).
 Lanjut ke [desain sistem](../../labs/systems/desain-sistem/README.md).
