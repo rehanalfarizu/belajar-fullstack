@@ -1,5 +1,8 @@
 # Mulai di sini
 
+Halaman ini adalah sesi pertama, yaitu langkah 1. Untuk melihat semua langkah secara
+berurutan, buka [00-MULAI-DI-SINI](00-MULAI-DI-SINI/README.md).
+
 ## Langkah sekarang
 
 Sesi pertama tentang **argumen terminal**. Targetnya adalah menjelaskan

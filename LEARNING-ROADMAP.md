@@ -1,5 +1,8 @@
 # Peta belajar
 
+Ingin langsung mengikuti langkah bernomor? Buka [00-MULAI-DI-SINI](00-MULAI-DI-SINI/README.md).
+Halaman ini menjelaskan alasan urutannya dan jalur tambahan.
+
 Mulai dari [status sesi](START-HERE.md#langkah-sekarang). Jika baru belajar
 memprogram, kerjakan fondasi di bawah. Jika sedang mengerjakan suatu bab, selesaikan
 satu latihan dari bab itu dan gunakan hasilnya untuk menentukan konsep yang perlu diulang.

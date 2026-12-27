@@ -50,6 +50,9 @@ untuk proyek akhir. Angka itu perkiraan, jadi sesuaikan dengan kecepatanmu.
 | [12](12-perangkat/teori.md) | Pesan perangkat IoT yang aman | Keduanya | bab 06 dan 07 |
 | [13](13-proyek-audit/teori.md) | Proyek akhir: audit dan perbaikan | Keduanya | bab 01 sampai 09 |
 
+Kalau mengikuti [jalur utama](../../../00-MULAI-DI-SINI/README.md), cukup ikuti nomor
+langkah di sana. Bab modul ini sudah disisipkan di tempat yang tepat.
+
 Tabel ini mengikuti urutan pengerjaan. Karena itu nomornya melompat. Arti setiap syarat
 ada di [kurikulum](../../../CURRICULUM.md).
 
